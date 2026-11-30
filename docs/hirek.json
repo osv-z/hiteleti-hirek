@@ -1,88 +1,16 @@
 {
-  "datum": "2026-11-29",
-  "generalva": "2026-11-29T14:43+01:00",
+  "datum": "2026-11-30",
+  "generalva": "2026-11-30T17:04+01:00",
   "hazai": [
     {
-      "cim": "Éljen Krisztus Király! – Megmozdulnak a képek (8.)",
-      "lead": "Sokszor előfordul velem, hogy egy-egy filmet, sorozatot nézve eszembe jut valami. „Megmozdulnak a képek”, a gondolatok pedig mocorogni kezdenek bennem.",
+      "cim": "Leó pápa a Szent Ágoston-konferencia résztvevőihez: Keressétek a mindenki szívét vonzó Igazságot!",
+      "lead": "November 28-án, szombaton délben fogadta Leó pápa a Kelemen teremben a Vallásközi Párbeszéd Dikasztériuma és az Augustinianum patrisztikus intézet által szervezett nemzetközi konferencia száztíz résztvevőjét, akik „Az igazság keresése: Szent Ágoston lelkisége, híd a vallásközi párbeszédhez” mottóval tartottak…",
       "forrasok": [
         {
           "nev": "Magyar Kurír",
-          "cim": "Éljen Krisztus Király! – Megmozdulnak a képek (8.)",
-          "url": "https://magyarkurir.hu/hirek/eljen-krisztus-kiraly-megmozdulnak-kepek-8"
-        }
-      ]
-    },
-    {
-      "cim": "„Ő nem távolodik el tőlünk” – Advent első vasárnapja a Szent István-bazilikában",
-      "lead": "Erdő Péter bíboros, prímás volt az ünnepi szentmise főcelebránsa a budapesti Szent István-bazilikában advent első vasárnapján, november 29-én. A homíliát Mohos Gábor esztergom-budapesti segédpüspök, a bazilika plébánosa mondta. Izajás próféta fohászát felidézve arról beszélt, hogy bár az ember a bűneivel eltávolodik…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "„Ő nem távolodik el tőlünk” – Advent első vasárnapja a Szent István-bazilikában",
-          "url": "https://magyarkurir.hu/hirek/-o-nem-tavolodik-el-tolunk-advent-elso-vasarnapja-szent-istvan-bazilikaban"
-        }
-      ]
-    },
-    {
-      "cim": "Leó pápa liturgikus programjai a karácsonyi ünnepkörben",
-      "lead": "A Pápai Liturgikus Szertartások Hivatala november 24-én közzétette XIV. Leó liturgikus programját a karácsonyi ünnepkörre, amely december 24-től 2027. január 10-ig, az Úr megkeresztelkedése ünnepéig tart.",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Leó pápa liturgikus programjai a karácsonyi ünnepkörben",
-          "url": "https://magyarkurir.hu/hirek/leo-papa-liturgikus-programjai-karacsonyi-unnepkorben"
-        }
-      ]
-    },
-    {
-      "cim": "Isten személyre szólóan keres téged – Adventi ráhangoló",
-      "lead": "Advent első vasárnapján az éber várakozás jelentőségére irányítja figyelmünket Riesz Domonkos atya, a Kispesti Nagyboldogasszony Főplébánia káplánja, az Esztergom-Budapesti Főegyházmegye ifjúsági referense. Az Adventi ráhangoló első részében arra keresi a választ, hogyan készülhetünk az Úrral való találkozásra, miként…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "Isten személyre szólóan keres téged – Adventi ráhangoló",
-          "url": "https://zarandok.ma/isten-szemelyre-szoloan-keres-teged-adventi-rahangolo/"
-        }
-      ]
-    },
-    {
-      "cim": "333. nap: Péter kiszabadul a börtönből",
-      "lead": "Korszak: Az Egyház Ima Mennyei Atyánk, dicsőítünk téged. Nagyon hálásak vagyunk neked. Köszönjük, Urunk, hogy meghívtál minket. Köszönjük, hogy nemcsak magadhoz hívtál, hanem megtérésre is hívtál. Köszönjük, hogy elhívsz bennünket a bűneinktől, vissza hozzád: vissza a szívedhez, vissza a szeretetedhez, vissza az…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "333. nap: Péter kiszabadul a börtönből",
-          "url": "https://zarandok.ma/333-nap-peter-kiszabadul-a-bortonbol/"
-        }
-      ]
-    },
-    {
-      "cim": "Napi ráhangoló: A szentmise útja a bűnbánattól a hálaadásig",
-      "lead": "Advent 1. vasárnapja Iz 63,16b-17.19b;64,1.2b.3-8; 1Kor 1,3-9; Mk 13,33-37 „Legyetek tehát éberek; nem tudjátok ugyanis, mikor jön el a ház ura, este-e vagy éjfélkor, kakasszókor vagy reggel; hogy amikor váratlanul eljön, alva ne találjon benneteket.” Ahhoz, hogy lelkileg éberek tudjunk maradni, nagyon hasznos, sőt…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "Napi ráhangoló: A szentmise útja a bűnbánattól a hálaadásig",
-          "url": "https://zarandok.ma/napi-rahangolo-a-szentmise-utja-a-bunbanattol-a-halaadasig/"
-        }
-      ]
-    },
-    {
-      "cim": "Leó pápa az Olasz Tengerészeti Katonai Parancsnoksághoz: felelősen és figyelemmel",
-      "lead": "November 28-án szombaton délelőtt az Áldások termében fogadta a Szentatya az Olasz Tengerészeti Katonai Parancsnokság Hadtestének 700 tagját, akik családtagjaikkal együtt érkeztek a kihallgatásra. „Ez az esemény lehetőséget ad arra, hogy felidézzük azt a felbecsülhetetlen szolgálatot, amelyet nap, mint nyújt a…",
-      "forrasok": [
-        {
-          "nev": "Vatican News (magyar)",
-          "cim": "Leó pápa az Olasz Tengerészeti Katonai Parancsnoksághoz: felelősen és figyelemmel",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-11/papa-olasz-haditengereszet-felelosseg-torodes-beke.html"
-        }
-      ]
-    },
-    {
-      "cim": "Leó pápa a Szent Ágoston konferenciához: Keressétek a mindenki szívét vonzó Igazságot!",
-      "lead": "November 28-án szombaton délben fogadta Leó pápa a Kelemen-teremben a Vallásközi Párbeszéd Dikasztériuma és az Augustinianum Pápai Patrisztikus Intézet által szervezett nemzetközi konferencia 110 résztvevőjét, akik „Az igazság keresése: Szent Ágoston lelkisége, híd a vallásközi párbeszédhez” mottó jegyében…",
-      "forrasok": [
+          "cim": "Leó pápa a Szent Ágoston-konferencia résztvevőihez: Keressétek a mindenki szívét vonzó Igazságot!",
+          "url": "https://magyarkurir.hu/hirek/leo-papa-szent-agoston-konferencia-resztvevoihez-keressetek-mindenki-szivet-vonzo-igazsagot"
+        },
         {
           "nev": "Vatican News (magyar)",
           "cim": "Leó pápa a Szent Ágoston konferenciához: Keressétek a mindenki szívét vonzó Igazságot!",
@@ -91,66 +19,136 @@
       ]
     },
     {
-      "cim": "A Csodatevő Szűzanyáról elnevezett római templomba látogatott Leó pápa",
-      "lead": "A Csodás érem ünnepén, november 27-én, péntek este XIV. Leó pápa, a Csodatévő Szűzanya szentélyét őrző Sant Andrea della Fratte római templomba látogatott. A Szentatya idén a római egyházmegye öt plébániáját keresi fel az adventi készülődés időszakában, ez a volt a látogatás-sorozatának első állomása. Olvasd el mindet",
+      "cim": "Virrasszunk, hogy szívünkben meghalljuk Isten hangját – Úrangyala ima",
+      "lead": "Az adventi időszak a virrasztás ideje, amikor felkészülünk Szent Karácsony ünnepére az imádság, az Eucharisztiában való részvétel, a gyónás, Isten Igéjének meghallgatása és a jótékony szeretet cselekedetei révén – tanította XIV. Leó pápa vasárnap délben, az Úrangyala elimádkozása előtt mondott katekézisében. Olvasd el…",
       "forrasok": [
         {
           "nev": "Vatican News (magyar)",
-          "cim": "A Csodatevő Szűzanyáról elnevezett római templomba látogatott Leó pápa",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-11/papa-andrea-delle-fratte-csodatevo-maria-latogatas-plebania.html"
+          "cim": "Virrasszunk, hogy szívünkben meghalljuk Isten hangját – Úrangyala ima",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-11/papa-urangyala-ima-advent-virrasztas-meghallani-sziv-jezus-hang.html"
+        },
+        {
+          "nev": "Zarándok.ma",
+          "cim": "Virrasszunk, hogy szívünkben meghalljuk Isten hangját – Leó pápa Úrangyala imája",
+          "url": "https://zarandok.ma/virrasszunk-hogy-szivunkben-meghalljuk-isten-hangjat-leo-papa-urangyala-imaja/"
         }
       ]
     },
     {
-      "cim": "„Még előadás közben is imádkozom” – Rajka Zoltán a Szín-Vallás podcastben",
-      "lead": "A Szín – Vallás podcast sorozat vendége ezúttal Rajkai Zoltán, a Katona József Színház társulatának színművésze volt, aki az erények mentén vallott hitéről, belső küzdelmeiről, hivatásáról és arról a folyamatról, amelyben az isteni szeretet, a bölcsesség és a remény nem elvont eszmévé, hanem mindennapi gyakorlattá…",
+      "cim": "„Bátorság! Én vagyok, ne féljetek!” – Ifjúsági lelkigyakorlatot tartottak a Kaposvári Egyházmegyében",
+      "lead": "Negyedszerre rendezték meg a Kaposvári Egyházmegye ifjúsági lelkigyakorlatát Bárdudvarnokon, a Porta Pacis Lelkigyakorlatos Házban, Hivatásunk Krisztusban címmel. A november 27. és 29. között megrendezett programot a kaposvári Plébániai Unió papjai, Antal Zsolt, Kisiván Csaba és Vörös Péter szervezték.",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "„Bátorság! Én vagyok, ne féljetek!” – Ifjúsági lelkigyakorlatot tartottak a Kaposvári Egyházmegyében",
+          "url": "https://magyarkurir.hu/hirek/-batorsag-en-vagyok-ne-feljetek-ifjusagi-lelkigyakorlatot-tartottak-kaposvari-egyhazmegyeben"
+        }
+      ]
+    },
+    {
+      "cim": "Mindannyiunknak helye van Isten szeretetének mozaikjában – Hivatások adventje a pesti ferenceseknél",
+      "lead": "„Gyere, hogy Krisztushoz érkezz!” – ezzel a mottóval várják a hivatáskeresőket és az érdeklődőket advent négy vasárnapján a budapest-belvárosi Alkantarai Szent Péter-templomba (pesti ferences templom). A Hivatások adventje című programsorozat keretében szerzetesek és egyházmegyés papok osztják meg gondolataikat a…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Mindannyiunknak helye van Isten szeretetének mozaikjában – Hivatások adventje a pesti ferenceseknél",
+          "url": "https://magyarkurir.hu/hirek/mindannyiunknak-helye-van-isten-szeretetenek-mozaikjaban-hivatasok-adventje-pesti-ferenceseknel"
+        }
+      ]
+    },
+    {
+      "cim": "Az egyház eleven templom – Szentmise a székesfehérvári székesegyház felszentelésének évfordulóján",
+      "lead": "Püspöki szentmisével ünnepelték november 25-én a Szent István király székesegyház felszentelésének 160. évfordulóját. A szép liturgiában kapták meg az újonnan végzett lelkipásztori munkatársak megbízólevelüket, megkezdhetik szolgálatukat a plébániákon. A plébániák küldötteit elkísérték a plébánosok és számos…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Az egyház eleven templom – Szentmise a székesfehérvári székesegyház felszentelésének évfordulóján",
+          "url": "https://magyarkurir.hu/hirek/az-egyhaz-eleven-templom-szentmise-szekesfehervari-szekesegyhaz-felszentelesenek-evfordulojan"
+        }
+      ]
+    },
+    {
+      "cim": "Egy mondat, amely a legjobb és legnehezebb napodon is igaz",
+      "lead": "Te mitől függesz? A kapcsolatoktól, a pénztől, az elismeréstől, a like-októl? Ezek mind egy pillanat alatt elveszhetnek – de van egyetlen függés, ami szabaddá tesz. Te mitől, kitől függesz? Akkor tartod magad valakinek, ha van párkapcsolatod, ha valaki választottja vagy? Akkor vagy valaki, ha sok a pénzed? Ha megvan…",
       "forrasok": [
         {
           "nev": "777",
-          "cim": "„Még előadás közben is imádkozom” – Rajka Zoltán a Szín-Vallás podcastben",
-          "url": "https://777blog.hu/2026/11/27/meg-eloadas-kozben-is-imadkozom-rajka-zoltan-a-szin-vallas-podcastben/"
+          "cim": "Egy mondat, amely a legjobb és legnehezebb napodon is igaz",
+          "url": "https://777blog.hu/2026/11/30/egy-mondat-amely-a-legjobb-es-legnehezebb-napodon-is-igaz/"
+        }
+      ]
+    },
+    {
+      "cim": "A szelídség nem gyengeség, hanem erő – Lelkesítő",
+      "lead": "A világ gyakran a törtetést, az erőfölényt és a hatalom megszerzését tekinti a siker kulcsának, Jézus azonban egészen más utat mutat nekünk. A Lelkesítő legújabb epizódja a Szentlélek egyik gyümölcséről, a szelídségről szól, amely advent idején különösen is önvizsgálatra és megtérésre hív bennünket. Bartha Angéla…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "A szelídség nem gyengeség, hanem erő – Lelkesítő",
+          "url": "https://zarandok.ma/a-szelidseg-nem-gyengeseg-hanem-ero-lelkesito/"
+        }
+      ]
+    },
+    {
+      "cim": "Adventben tegyenek konkrét lépéseket a béke felé, ahol háború dúl – Leó pápa felhívása",
+      "lead": "Advent első vasárnapján, az Úrangyala elimádkozása után Leó pápa felidézte a XX. századi spanyol vallásüldözés boldoggá avatott vértanúinak példáját, majd imára buzdított: kérjük az Urat, hogy tegyenek konkrét lépéseket a béke felé minden háború által sújtott térségben. Olvasd el mindet",
+      "forrasok": [
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "Adventben tegyenek konkrét lépéseket a béke felé, ahol háború dúl – Leó pápa felhívása",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-11/papa-angelus-felhivas-haboru-cselekves-boldogaavatas-spanyol.html"
+        }
+      ]
+    },
+    {
+      "cim": "Leó pápa adventi homíliája: az ima megváltoztatja a szívet, a virrasztás hűségessé tesz",
+      "lead": "Apostoli tervének megfelelően Leó pápa – Róma püspökeként – november 29-én, Advent első vasárnapján délután lelkipásztori látogatást tett az egyházmegyéje déli részén fekvő Acilia előváros Sezzei Szent Károly modern plébániáján, melyet a hívek kezdeményezésére 1987-ben alapítottak. Homíliájában az adventi időszak két…",
+      "forrasok": [
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "Leó pápa adventi homíliája: az ima megváltoztatja a szívet, a virrasztás hűségessé tesz",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-11/papa-szent-karoly-sezze-plebania-advent-eberseg-virrasztas.html"
+        }
+      ]
+    },
+    {
+      "cim": "Ha Zalában jön el a Messiás – Hodász András kritikája Bödőcs Tibor Jézus-könyvéről",
+      "lead": "Jézus a hegyen címmel jelent meg a humorista új paródiakötete, melyben a szerző a Szentírást, azonban belül is az evangéliumokat parafrazeálja. A Szemlélek az egykori katolikus papot, Hodász Andrást kérte meg, hogy olvassa el a művet, és írjon véleményt róla. A Ha Zalában jön el a Messiás – Hodász András kritikája…",
+      "forrasok": [
+        {
+          "nev": "Szemlélek",
+          "cim": "Ha Zalában jön el a Messiás – Hodász András kritikája Bödőcs Tibor Jézus-könyvéről",
+          "url": "https://szemlelek.net/ha-zalaban-jon-el-a-messias-hodasz-andras-kritikaja-bodocs-tibor-jezus-konyverol/"
         }
       ]
     }
   ],
   "nemzetkozi": [
     {
-      "cim": "El Greco’s St. Andrew and the words for Advent",
-      "lead": "I love how the feast of St. Andrew each November 30 stands guard over the beginning of Advent. St. Andrew is the first follower of Christ and is the one who goes to his brother Peter to tell him, “Come and see!” I think of the feast of St. Andrew as an invitation each Advent. Christ is coming to find us. The Christ…",
+      "cim": "Pope: Full Christian communion calls for shared profession",
+      "lead": "In a message for the feast of St. Andrew, Pope Leo XIV encourages continued theological dialogue between Catholics and Orthodox, and asks the faithful to pray for Christian unity as a gift of the Holy Spirit. Read all",
       "forrasok": [
         {
-          "nev": "Aleteia",
-          "cim": "El Greco’s St. Andrew and the words for Advent",
-          "url": "https://aleteia.org/2026/11/29/el-grecos-st-andrew-and-the-words-for-advent/"
+          "nev": "Vatican News",
+          "cim": "Pope: Full Christian communion calls for shared profession",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-message-patriarch-bartholomew-communion-fatih.html"
+        },
+        {
+          "nev": "Catholic Herald",
+          "cim": "Pope Leo calls cardinals to consistory in February",
+          "url": "https://thecatholicherald.com/article/pope-calls-cardinals-to-consistory-in-february"
         }
       ]
     },
     {
-      "cim": "When I Go to the Crib this Advent: Reflections from Dorothy Day",
-      "lead": "In his September 2015 speech to the United States Congress, Pope Francis praised American journalist Dorothy Day (1897–1980), cofounder of the Catholic Worker movement, for her deep faith and social activism. Day’s devotion to her Catholic faith and its traditions reverberated through a series of four reflections…",
+      "cim": "What Pope Leo wants for Advent",
+      "lead": "After praying the midday Angelus on this first Sunday of Advent, November 29, the Pope offered a brief exhortation. It is his invitation for the Advent prayers of the faithful. As we begin the season of Advent, let us pray to the Lord, through the intercession of the Virgin Mary, that this time leading up to Christmas…",
       "forrasok": [
         {
           "nev": "Aleteia",
-          "cim": "When I Go to the Crib this Advent: Reflections from Dorothy Day",
-          "url": "https://aleteia.org/2026/11/29/when-i-go-to-the-crib-this-advent-reflections-from-dorothy-day/"
-        }
-      ]
-    },
-    {
-      "cim": "From their graves, he’s found their stories",
-      "lead": "Appearing on All Hallow’s Eve on EWTN’s YouTube Podcast Bear Woznick Spirit of Adventure, Fr. Edward Looney admitted having been an unusual child, visiting cemeteries from a very young age. This practice, which began in the company of his grandmother, has turned into a kind of personal mission to document and share…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "From their graves, he’s found their stories",
-          "url": "https://aleteia.org/2026/11/29/remembering-the-dead-through-their-lives/"
-        }
-      ]
-    },
-    {
-      "cim": "Pope at Angelus: Advent invites us to listen to God’s voice in silence",
-      "lead": "At the Sunday Angelus prayer, Pope Leo XIV reflects on the First Sunday of Advent and invites Christians to train ourselves to hear the Lord’s voice, welcome His presence, and bring peace to places torn by war. Read all",
-      "forrasok": [
+          "cim": "What Pope Leo wants for Advent",
+          "url": "https://aleteia.org/2026/11/29/what-pope-leo-wants-for-advent/"
+        },
         {
           "nev": "Vatican News",
           "cim": "Pope at Angelus: Advent invites us to listen to God’s voice in silence",
@@ -159,68 +157,90 @@
       ]
     },
     {
-      "cim": "‘The people who walked in darkness have seen a great light’",
-      "lead": "From the calling of St Andrew to the preaching of St John the Baptist, this week’s ‘Magificat’ readings and meditations guide us through the opening days of Advent",
+      "cim": "Starting Seven: November 30, 2026",
+      "lead": "Welcome to Starting Seven, The Pillar’s daily newsletter.",
       "forrasok": [
         {
-          "nev": "Catholic Herald",
-          "cim": "‘The people who walked in darkness have seen a great light’",
-          "url": "https://thecatholicherald.com/article/the-people-who-walked-in-darkness-have-seen-a-great-light"
+          "nev": "The Pillar",
+          "cim": "Starting Seven: November 30, 2026",
+          "url": "https://www.pillarcatholic.com/p/starting-seven-november-30-2026"
         }
       ]
     },
     {
-      "cim": "Pope Leo appoints first black Catholic bishop for England and Wales",
-      "lead": "Canon Benedict Koledoye, a Nigerian-born priest who has ministered in Wales since 2011, is to be ordained a bishop at St David’s Cathedral in Cardiff in February 2027",
-      "forrasok": [
-        {
-          "nev": "Catholic Herald",
-          "cim": "Pope Leo appoints first black Catholic bishop for England and Wales",
-          "url": "https://thecatholicherald.com/article/pope-leo-appoints-first-black-catholic-bishop-for-england-and-wales"
-        }
-      ]
-    },
-    {
-      "cim": "VATICAN DISPATCH: Pope Francis’s private diaries reignite debate over his legacy",
-      "lead": "As Leo XIV appoints a new papal theologian and begins his Advent parish visits, revelations about his predecessor’s spiritual struggles dominate discussion in Rome",
-      "forrasok": [
-        {
-          "nev": "Catholic Herald",
-          "cim": "VATICAN DISPATCH: Pope Francis’s private diaries reignite debate over his legacy",
-          "url": "https://thecatholicherald.com/article/vatican-dispatch-pope-francis-s-private-diaries-reignite-debate-over-his-legacy"
-        }
-      ]
-    },
-    {
-      "cim": "Cardinal Semeraro beatifies Spaniard Ignacio Aláez Vaquero and companions",
-      "lead": "Cardinal Marcello Semeraro, Prefect of the Dicastery for the Causes of Saints, celebrates Mass at Madrid's Almudena Cathedral and beatifies eleven martyrs killed during the Spanish Civil War, mostly young seminarians. Read all",
+      "cim": "Cardinal Krajewski invites youth to Taizé to make voices heard for peace",
+      "lead": "Ahead of the Taizé European Youth Meeting in Łódź, Cardinal Konrad Krajewski invites young people to the Polish city, so that they make make their voices heard and proclaim the cry for peace in the world. Read all",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Cardinal Semeraro beatifies Spaniard Ignacio Aláez Vaquero and companions",
-          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-semeraro-beatification-mass-spain-martyrs-alaez-vaquero.html"
+          "cim": "Cardinal Krajewski invites youth to Taizé to make voices heard for peace",
+          "url": "https://www.vaticannews.va/en/church/news/2026-11/cardinal-krajewski-peace-pope-poland.html"
         }
       ]
     },
     {
-      "cim": "Pentecostal leaders pray with Pope Leo and discuss sharing the Gospel",
-      "lead": "Following an audience with Pope Leo XIV, the Reverend Max Barroso tells Vatican News that a shared Christian mission can begin close to home, when a Catholic priest and a Pentecostal pastor sit down for a meal together. Read all",
+      "cim": "Five hidden gems in Pope Francis’ private diary",
+      "lead": "Our Editorial Director points out that the first reactions to The Private Diary of Pope Francis were about the devil, but that the heart of the volume edited by Cardinal Víctor Manuel Fernández is the story of a soul who entrusted himself entirely to God’s embrace. Read all",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Pentecostal leaders pray with Pope Leo and discuss sharing the Gospel",
-          "url": "https://www.vaticannews.va/en/church/news/2026-11/pentecostal-world-fellowship-max-barroso-pope-leo-audience.html"
+          "cim": "Five hidden gems in Pope Francis’ private diary",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/editorial-tornielli-five-hidden-gems-pope-francis-diary.html"
         }
       ]
     },
     {
-      "cim": "Finally, a middle grade saints series for young readers",
-      "lead": "The Fiat Girls series meets a gaping need in the Catholic market, evoking comparison to the American Girl franchise. The series includes historical narratives of Sts. Thérèse of Lisieux, Rose of Lima and Teresa of Calcutta.",
+      "cim": "Leo XIV looks to Augustine for interreligious dialogue",
+      "lead": "On November 28, Pope Leo XIV received participants of a seminar on Augustine and interreligious dialogue in the Clementine Hall at the Vatican. What he said there carried the gravitas of a man speaking from personal formation and an intimate knowledge of the matter at hand. Leo XIV is a former Prior of the Order of…",
       "forrasok": [
         {
-          "nev": "National Catholic Reporter",
-          "cim": "Finally, a middle grade saints series for young readers",
-          "url": "https://www.ncronline.org/culture/book-reviews/finally-middle-grade-saints-series-young-readers"
+          "nev": "Aleteia",
+          "cim": "Leo XIV looks to Augustine for interreligious dialogue",
+          "url": "https://aleteia.org/2026/11/30/leo-xiv-looks-to-augustine-for-interreligious-dialogue/"
+        }
+      ]
+    },
+    {
+      "cim": "6 Places (plus one) to visit Blessed Seelos",
+      "lead": "Blessed Francis Xavier Seelos (1819–1867) was a German-born Redemptorist priest whose extraordinary kindness, joyful spirit, and dedication to the poor and suffering made him one of the most beloved Catholic missionaries of 19th-century America. Born in Füssen, Bavaria, he came to the United States in 1843 to minister…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "6 Places (plus one) to visit Blessed Seelos",
+          "url": "https://aleteia.org/2026/11/30/6-places-plus-one-to-visit-blessed-seelos/"
+        }
+      ]
+    },
+    {
+      "cim": "The perfect secret Santa gift (and tradition) for Catholics!",
+      "lead": "Secret Santa can be a dangerous business. There’s always the possibility of receiving another scented candle, a mug with a questionable slogan, or a pair of novelty socks that will spend the next decade at the back of a drawer. But a group of friends has come up with a far more heavenly alternative that doesn’t break…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "The perfect secret Santa gift (and tradition) for Catholics!",
+          "url": "https://aleteia.org/2026/11/30/the-perfect-secret-santa-gift-and-tradition-for-catholics/"
+        }
+      ]
+    },
+    {
+      "cim": "Archbishop Richard Moth discharged from hospital after illness",
+      "lead": "The Archbishop of Westminster thanked healthcare staff and those who prayed for him during his brief hospital stay. He is expected to resume his normal duties as soon as possible",
+      "forrasok": [
+        {
+          "nev": "Catholic Herald",
+          "cim": "Archbishop Richard Moth discharged from hospital after illness",
+          "url": "https://thecatholicherald.com/article/archbishop-richard-moth-discharged-from-hospital-after-illness"
+        }
+      ]
+    },
+    {
+      "cim": "Pope: Every visitor to St. Peter’s Basilica should feel like they belong",
+      "lead": "In an audience with the Vatican Chapter, the Vicariate of Vatican City, and the Staff of the Fabric of St. Peter, Pope Leo XIV speaks about the importance of cultivating a contemplative atmosphere in St. Peter’s Basilica and being available to welcome all who visit. Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Pope: Every visitor to St. Peter’s Basilica should feel like they belong",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-st-peters-basilica-vatican-chapter-fabric-vicariate.html"
         }
       ]
     }
