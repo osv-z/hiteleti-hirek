@@ -1,137 +1,226 @@
 {
-  "datum": "2026-11-30",
-  "generalva": "2026-11-30T17:04+01:00",
+  "datum": "2026-12-02",
+  "generalva": "2026-12-02T00:02+01:00",
   "hazai": [
     {
-      "cim": "Leó pápa a Szent Ágoston-konferencia résztvevőihez: Keressétek a mindenki szívét vonzó Igazságot!",
-      "lead": "November 28-án, szombaton délben fogadta Leó pápa a Kelemen teremben a Vallásközi Párbeszéd Dikasztériuma és az Augustinianum patrisztikus intézet által szervezett nemzetközi konferencia száztíz résztvevőjét, akik „Az igazság keresése: Szent Ágoston lelkisége, híd a vallásközi párbeszédhez” mottóval tartottak…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Leó pápa a Szent Ágoston-konferencia résztvevőihez: Keressétek a mindenki szívét vonzó Igazságot!",
-          "url": "https://magyarkurir.hu/hirek/leo-papa-szent-agoston-konferencia-resztvevoihez-keressetek-mindenki-szivet-vonzo-igazsagot"
-        },
-        {
-          "nev": "Vatican News (magyar)",
-          "cim": "Leó pápa a Szent Ágoston konferenciához: Keressétek a mindenki szívét vonzó Igazságot!",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-11/papa-szent-agoston-konferencia-vallasok-kereses-egyutt-zsinat.html"
-        }
-      ]
-    },
-    {
-      "cim": "Virrasszunk, hogy szívünkben meghalljuk Isten hangját – Úrangyala ima",
-      "lead": "Az adventi időszak a virrasztás ideje, amikor felkészülünk Szent Karácsony ünnepére az imádság, az Eucharisztiában való részvétel, a gyónás, Isten Igéjének meghallgatása és a jótékony szeretet cselekedetei révén – tanította XIV. Leó pápa vasárnap délben, az Úrangyala elimádkozása előtt mondott katekézisében. Olvasd el…",
+      "cim": "Leó pápa Szent András-napi üzenete Bertalan ökumenikus pátriárkának: az egység ajándék",
+      "lead": "A hagyományos kölcsönös látogatások jegyében november 30-án vatikáni küldöttség érkezett Isztambulba Szent András apostol ünnepére, hogy részt vegyen a fanári ünnepi megemlékezésen és hogy átnyújtsa Leó pápa üzenetét a konstantinápolyi ökumenikus pátriárkának. A vatikáni küldöttséget Flavio Pace érsek, a Keresztény…",
       "forrasok": [
         {
           "nev": "Vatican News (magyar)",
-          "cim": "Virrasszunk, hogy szívünkben meghalljuk Isten hangját – Úrangyala ima",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-11/papa-urangyala-ima-advent-virrasztas-meghallani-sziv-jezus-hang.html"
+          "cim": "Leó pápa Szent András-napi üzenete Bertalan ökumenikus pátriárkának: az egység ajándék",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-bertalan-patriarka-andras-apotol-uzenet-egyseg-ima-lelek.html"
         },
         {
-          "nev": "Zarándok.ma",
-          "cim": "Virrasszunk, hogy szívünkben meghalljuk Isten hangját – Leó pápa Úrangyala imája",
-          "url": "https://zarandok.ma/virrasszunk-hogy-szivunkben-meghalljuk-isten-hangjat-leo-papa-urangyala-imaja/"
+          "nev": "Magyar Kurír",
+          "cim": "Az egység ajándék – Leó pápa üzenetet küldött Bartholomaiosz pátriárkának",
+          "url": "https://magyarkurir.hu/hirek/az-egyseg-ajandek-leo-papa-uzenetet-kuldott-bartholomaiosz-patriarkanak"
         }
       ]
     },
     {
-      "cim": "„Bátorság! Én vagyok, ne féljetek!” – Ifjúsági lelkigyakorlatot tartottak a Kaposvári Egyházmegyében",
-      "lead": "Negyedszerre rendezték meg a Kaposvári Egyházmegye ifjúsági lelkigyakorlatát Bárdudvarnokon, a Porta Pacis Lelkigyakorlatos Házban, Hivatásunk Krisztusban címmel. A november 27. és 29. között megrendezett programot a kaposvári Plébániai Unió papjai, Antal Zsolt, Kisiván Csaba és Vörös Péter szervezték.",
+      "cim": "Leó pápa audiencián fogadta Friedrich Merz német kancellárt",
+      "lead": "A találkozóra hétfőn délelőtt került sor a vatikáni Apostoli Palotában. Az Államtitkárságon folytatott megbeszélések középpontjában a nemzetpolitikai kérdések, a közel-keleti helyzet és az ukrajnai háború állt. Megerősítették a polgári lakosság védelmének szükségességét és hogy sürgősen meg kell erősíteni a béke…",
       "forrasok": [
         {
-          "nev": "Magyar Kurír",
-          "cim": "„Bátorság! Én vagyok, ne féljetek!” – Ifjúsági lelkigyakorlatot tartottak a Kaposvári Egyházmegyében",
-          "url": "https://magyarkurir.hu/hirek/-batorsag-en-vagyok-ne-feljetek-ifjusagi-lelkigyakorlatot-tartottak-kaposvari-egyhazmegyeben"
-        }
-      ]
-    },
-    {
-      "cim": "Mindannyiunknak helye van Isten szeretetének mozaikjában – Hivatások adventje a pesti ferenceseknél",
-      "lead": "„Gyere, hogy Krisztushoz érkezz!” – ezzel a mottóval várják a hivatáskeresőket és az érdeklődőket advent négy vasárnapján a budapest-belvárosi Alkantarai Szent Péter-templomba (pesti ferences templom). A Hivatások adventje című programsorozat keretében szerzetesek és egyházmegyés papok osztják meg gondolataikat a…",
-      "forrasok": [
+          "nev": "Vatican News (magyar)",
+          "cim": "Leó pápa audiencián fogadta Friedrich Merz német kancellárt",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-audiencian-fogadta-friedrich-merz-nemet-kancellart.html"
+        },
         {
           "nev": "Magyar Kurír",
-          "cim": "Mindannyiunknak helye van Isten szeretetének mozaikjában – Hivatások adventje a pesti ferenceseknél",
-          "url": "https://magyarkurir.hu/hirek/mindannyiunknak-helye-van-isten-szeretetenek-mozaikjaban-hivatasok-adventje-pesti-ferenceseknel"
+          "cim": "XIV. Leó pápa fogadta Friedrich Merz német kancellárt",
+          "url": "https://magyarkurir.hu/hirek/xiv-leo-papa-fogadta-friedrich-merz-nemet-kancellart"
         }
       ]
     },
     {
-      "cim": "Az egyház eleven templom – Szentmise a székesfehérvári székesegyház felszentelésének évfordulóján",
-      "lead": "Püspöki szentmisével ünnepelték november 25-én a Szent István király székesegyház felszentelésének 160. évfordulóját. A szép liturgiában kapták meg az újonnan végzett lelkipásztori munkatársak megbízólevelüket, megkezdhetik szolgálatukat a plébániákon. A plébániák küldötteit elkísérték a plébánosok és számos…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Az egyház eleven templom – Szentmise a székesfehérvári székesegyház felszentelésének évfordulóján",
-          "url": "https://magyarkurir.hu/hirek/az-egyhaz-eleven-templom-szentmise-szekesfehervari-szekesegyhaz-felszentelesenek-evfordulojan"
-        }
-      ]
-    },
-    {
-      "cim": "Egy mondat, amely a legjobb és legnehezebb napodon is igaz",
-      "lead": "Te mitől függesz? A kapcsolatoktól, a pénztől, az elismeréstől, a like-októl? Ezek mind egy pillanat alatt elveszhetnek – de van egyetlen függés, ami szabaddá tesz. Te mitől, kitől függesz? Akkor tartod magad valakinek, ha van párkapcsolatod, ha valaki választottja vagy? Akkor vagy valaki, ha sok a pénzed? Ha megvan…",
+      "cim": "6 tipp adventre – Leó pápa gondolatai nyomán",
+      "lead": "Hogyan készüljünk igazán a karácsonyra a rohanás, a teendők és a hétköznapok forgatagában? Advent hat hete nem csupán a visszaszámlálásról szól, hanem arról is, hogy lelkileg felkészüljünk Jézus érkezésére. Lőw Gergely atya – XIV. Leó pápa gondolatai nyomán – hat egyszerű, mégis elgondolkodtató tanáccsal segít, hogy…",
       "forrasok": [
         {
           "nev": "777",
-          "cim": "Egy mondat, amely a legjobb és legnehezebb napodon is igaz",
-          "url": "https://777blog.hu/2026/11/30/egy-mondat-amely-a-legjobb-es-legnehezebb-napodon-is-igaz/"
-        }
-      ]
-    },
-    {
-      "cim": "A szelídség nem gyengeség, hanem erő – Lelkesítő",
-      "lead": "A világ gyakran a törtetést, az erőfölényt és a hatalom megszerzését tekinti a siker kulcsának, Jézus azonban egészen más utat mutat nekünk. A Lelkesítő legújabb epizódja a Szentlélek egyik gyümölcséről, a szelídségről szól, amely advent idején különösen is önvizsgálatra és megtérésre hív bennünket. Bartha Angéla…",
-      "forrasok": [
+          "cim": "6 tipp adventre – Leó pápa gondolatai nyomán",
+          "url": "https://777blog.hu/2026/11/30/6-tipp-adventre-leo-papa-gondolatai-nyoman/"
+        },
         {
           "nev": "Zarándok.ma",
-          "cim": "A szelídség nem gyengeség, hanem erő – Lelkesítő",
-          "url": "https://zarandok.ma/a-szelidseg-nem-gyengeseg-hanem-ero-lelkesito/"
+          "cim": "Nem kell nagyobbnak gondolnod magad ahhoz, hogy elég legyél – Adventi ráhangoló",
+          "url": "https://zarandok.ma/nem-kell-nagyobbnak-gondolnod-magad-ahhoz-hogy-eleg-legyel-adventi-rahangolo/"
         }
       ]
     },
     {
-      "cim": "Adventben tegyenek konkrét lépéseket a béke felé, ahol háború dúl – Leó pápa felhívása",
-      "lead": "Advent első vasárnapján, az Úrangyala elimádkozása után Leó pápa felidézte a XX. századi spanyol vallásüldözés boldoggá avatott vértanúinak példáját, majd imára buzdított: kérjük az Urat, hogy tegyenek konkrét lépéseket a béke felé minden háború által sújtott térségben. Olvasd el mindet",
+      "cim": "Mai evangélium – 2026. december 2.",
+      "lead": "Hogy örömhírrel induljon minden nap... – Mt 15,29–37",
       "forrasok": [
         {
-          "nev": "Vatican News (magyar)",
-          "cim": "Adventben tegyenek konkrét lépéseket a béke felé, ahol háború dúl – Leó pápa felhívása",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-11/papa-angelus-felhivas-haboru-cselekves-boldogaavatas-spanyol.html"
+          "nev": "Magyar Kurír",
+          "cim": "Mai evangélium – 2026. december 2.",
+          "url": "https://magyarkurir.hu/hirek/mai-evangelium-2026-december-2"
         }
       ]
     },
     {
-      "cim": "Leó pápa adventi homíliája: az ima megváltoztatja a szívet, a virrasztás hűségessé tesz",
-      "lead": "Apostoli tervének megfelelően Leó pápa – Róma püspökeként – november 29-én, Advent első vasárnapján délután lelkipásztori látogatást tett az egyházmegyéje déli részén fekvő Acilia előváros Sezzei Szent Károly modern plébániáján, melyet a hívek kezdeményezésére 1987-ben alapítottak. Homíliájában az adventi időszak két…",
+      "cim": "„Isten országa köztünk van, bennünk van” – Születésnapi beszélgetés Csáki Tiborral",
+      "lead": "Papi hivatásáról, életútjáról, a természethez fűződő kapcsolatáról, a közösségek fontosságáról, az Egyház küldetéséről, a periférián élők iránti szeretetről beszélgettünk Csáki Tibor nagymarosi plébánossal, aki októberben ünnepelte 70. születésnapját.",
       "forrasok": [
         {
-          "nev": "Vatican News (magyar)",
-          "cim": "Leó pápa adventi homíliája: az ima megváltoztatja a szívet, a virrasztás hűségessé tesz",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-11/papa-szent-karoly-sezze-plebania-advent-eberseg-virrasztas.html"
+          "nev": "Magyar Kurír",
+          "cim": "„Isten országa köztünk van, bennünk van” – Születésnapi beszélgetés Csáki Tiborral",
+          "url": "https://magyarkurir.hu/hirek/-isten-orszaga-koztunk-van-bennunk-van-szuletesnapi-beszelgetes-csaki-tiborral"
         }
       ]
     },
     {
-      "cim": "Ha Zalában jön el a Messiás – Hodász András kritikája Bödőcs Tibor Jézus-könyvéről",
-      "lead": "Jézus a hegyen címmel jelent meg a humorista új paródiakötete, melyben a szerző a Szentírást, azonban belül is az evangéliumokat parafrazeálja. A Szemlélek az egykori katolikus papot, Hodász Andrást kérte meg, hogy olvassa el a művet, és írjon véleményt róla. A Ha Zalában jön el a Messiás – Hodász András kritikája…",
+      "cim": "Kigyógyulhatnak az egyházak a politikai függőségből? – itt a Szemlélek legújabb kötete",
+      "lead": "A lap alapításának 12. évfordulójára készített összeállításunkban olyan szerzők írásait közöljük, mint Borókai Gábor, Babarczy Eszter, Görföl Tibor, Heidl György, Hodász András, Laborczi Dóra, Lovas Rozi, Máté-Tóth András, Német László, Fabiny Tamás, Török Csaba és Visky András. A Kigyógyulhatnak az egyházak a…",
       "forrasok": [
         {
           "nev": "Szemlélek",
-          "cim": "Ha Zalában jön el a Messiás – Hodász András kritikája Bödőcs Tibor Jézus-könyvéről",
-          "url": "https://szemlelek.net/ha-zalaban-jon-el-a-messias-hodasz-andras-kritikaja-bodocs-tibor-jezus-konyverol/"
+          "cim": "Kigyógyulhatnak az egyházak a politikai függőségből? – itt a Szemlélek legújabb kötete",
+          "url": "https://szemlelek.net/kigyogyulhatnak-az-egyhazak-a-politikai-fuggosegbol-itt-a-szemlelek-legujabb-kotete/"
+        }
+      ]
+    },
+    {
+      "cim": "Pro Caritate Christiana díjat kapott Kovácsné Treer Mária és Kovács Ferenc",
+      "lead": "A Magyar Katolikus Püspöki Konferencia Pro Caritate Christiana díjjal tüntette ki a „Ne félj, nem ítéllek el” programból ismert házaspárt, Kovácsné Treer Máriát és Kovács Ferenc állandó diakónust, a szeretetszolgálat ügyének kiemelkedő, életpéldájuk felmutatásával végzett szolgálatáért. Az elismerést a konferencia…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Pro Caritate Christiana díjat kapott Kovácsné Treer Mária és Kovács Ferenc",
+          "url": "https://magyarkurir.hu/hirek/pro-caritate-christiana-dijat-kapott-kovacsne-treer-maria-es-kovacs-ferenc"
+        }
+      ]
+    },
+    {
+      "cim": "„Nem azért hív, hogy elbukjam, hanem, hogy felemeljen” – Prohászka Ottokár adventi buzdítása",
+      "lead": "Adventkor különösen sűrűn lapozgatom Prohászka Ottokár püspök írásait. Évekkel ezelőtt egy régi erdélyi lapban rábukkantam néhány, több mint 110 évvel ezelőtt elhangzott lelkigyakorlatos beszédére – ezek a szövegek a püspök műveinek 25 kötetes kiadásában nem szerepelnek. A beszédek egyetlen részletét szeretném…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "„Nem azért hív, hogy elbukjam, hanem, hogy felemeljen” – Prohászka Ottokár adventi buzdítása",
+          "url": "https://zarandok.ma/prohaszka-ottokar-adventi-buzditasa/"
+        }
+      ]
+    },
+    {
+      "cim": "Egy éjszaka, amely megváltoztatta a karácsonyt – így született meg az első betlehem",
+      "lead": "1223 karácsonyán Assisi Szent Ferenc egy olaszországi kis településen, Greccióban idézte fel Jézus születését. Azt szerette volna, hogy az emberek saját szemükkel láthassák és átélhessék a megtestesülés titkát. A helyszínen ma is olvasható Celanói Tamás visszaemlékezése a Ferenc által először létrehozott, élő…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "Egy éjszaka, amely megváltoztatta a karácsonyt – így született meg az első betlehem",
+          "url": "https://zarandok.ma/betlehem-allitas-greccio-szent-ferenc/"
+        }
+      ]
+    },
+    {
+      "cim": "Leó pápa a Szent Péter Műhelyhez és a vatikáni bazilika káptalanjához: befogadó szeretettel",
+      "lead": "A Szentatya november 30-án délelőtt a Kelemen teremben fogadta a Szent Péter Műhely munkatársainak és a Szent Péter bazilika káptalanja kanonokjainak 250 fős csoportját. Hozzájuk szólva megköszönte szolgálatukat és összefoglalta küldetésük legfőbb vonásait. Olvasd el mindet",
+      "forrasok": [
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "Leó pápa a Szent Péter Műhelyhez és a vatikáni bazilika káptalanjához: befogadó szeretettel",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-szentpeter-muhely-bazilika-plebania-kaptalan-zarandok-ima.html"
         }
       ]
     }
   ],
   "nemzetkozi": [
     {
-      "cim": "Pope: Full Christian communion calls for shared profession",
-      "lead": "In a message for the feast of St. Andrew, Pope Leo XIV encourages continued theological dialogue between Catholics and Orthodox, and asks the faithful to pray for Christian unity as a gift of the Holy Spirit. Read all",
+      "cim": "Catholic church, monastery attacked in West Bank",
+      "lead": "Early on Tuesday, December 1, Israeli settlers set fire to a Catholic church in the West Bank, tried to burn another, and attacked an Orthodox monastery. In Taybeh, the last entirely Christian village in the West Bank, St. George Melkite Greek Catholic Church was set ablaze. Footage showed a defaced sanctuary and…",
       "forrasok": [
         {
+          "nev": "Aleteia",
+          "cim": "Catholic church, monastery attacked in West Bank",
+          "url": "https://aleteia.org/2026/12/01/catholic-church-monastery-attacked-in-west-bank/"
+        },
+        {
+          "nev": "Catholic Herald",
+          "cim": "Israeli settlers set fire to Catholic church in Taybeh",
+          "url": "https://thecatholicherald.com/article/israeli-settlers-set-fire-to-catholic-church-in-taybeh"
+        },
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges",
+          "url": "https://www.ncronline.org/news/2-churches-and-monastery-attacked-west-bank-israeli-settler-violence-surges"
+        },
+        {
+          "nev": "The Pillar",
+          "cim": "Church leaders seek international help after West Bank attacks",
+          "url": "https://www.pillarcatholic.com/p/church-leaders-seek-international"
+        },
+        {
           "nev": "Vatican News",
-          "cim": "Pope: Full Christian communion calls for shared profession",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-message-patriarch-bartholomew-communion-fatih.html"
+          "cim": "Israeli settlers attack holy sites in West Bank",
+          "url": "https://www.vaticannews.va/en/world/news/2026-12/israeli-settlers-attack-catholic-churches-monastery-west-bank.html"
+        }
+      ]
+    },
+    {
+      "cim": "Pope’s December intention: Single-parent families",
+      "lead": "Sustaining life with love “even when an essential presence is missing,” as the Pontiff himself says in his prayer for this month, is the daily effort of millions of families around the world. For this reason, Pope Leo XIV invites the faithful to join in his prayer intention for the month of December: for single-parent…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "Pope’s December intention: Single-parent families",
+          "url": "https://aleteia.org/2026/12/01/popes-december-intention-single-parent-families/"
+        },
+        {
+          "nev": "Vatican News",
+          "cim": "Pope’s December prayer intention: ‘For single-parent families’",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-december-prayer-intention-for-single-parent-families.html"
+        },
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "Pope Leo's December prayer intention is for single-parent families to find support in the church",
+          "url": "https://www.ncronline.org/vatican/pope-leos-december-prayer-intention-single-parent-families-find-support-church"
+        }
+      ]
+    },
+    {
+      "cim": "Catholic advocates for ending death penalty commend stay on Fort Hood shooter's execution",
+      "lead": "Catholic advocates for ending the death penalty are commending a judge's Nov. 30 order to stay the execution of Nidal Hasan, a former Army major and psychiatrist who killed 13 and wounded 31 in a 2009 shooting attack at Fort Hood in Texas.",
+      "forrasok": [
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "Catholic advocates for ending death penalty commend stay on Fort Hood shooter's execution",
+          "url": "https://www.ncronline.org/news/catholic-advocates-ending-death-penalty-commend-stay-fort-hood-shooters-execution"
+        },
+        {
+          "nev": "Catholic Herald",
+          "cim": "Federal judge halts planned execution of Fort Hood shooter",
+          "url": "https://thecatholicherald.com/article/federal-judge-halts-planned-execution-of-fort-hood-shooter"
+        }
+      ]
+    },
+    {
+      "cim": "Vatican rules SSPX Marriages and Confessions invalid",
+      "lead": "A new text from Cardinal Fernández, approved specifically by Pope Leo, aims to address areas of confusion following the July 1 episcopal consecrations",
+      "forrasok": [
+        {
+          "nev": "Catholic Herald",
+          "cim": "Vatican rules SSPX Marriages and Confessions invalid",
+          "url": "https://thecatholicherald.com/article/vatican-rules-sspx-marriages-and-confessions-invalid"
+        },
+        {
+          "nev": "The Pillar",
+          "cim": "Leo signs DDF declaration invalidating SSPX sacraments",
+          "url": "https://www.pillarcatholic.com/p/leo-signs-ddf-declaration-invalidating"
+        }
+      ]
+    },
+    {
+      "cim": "Pope settles into routine: Cardinals called to Rome in February",
+      "lead": "The third meeting of cardinals with Pope Leo is now on the calendar: It will be held at the Vatican from February 22 to 25. Despite these meetings now becoming routine, this meeting is still an “extraordinary consistory” of the cardinals; it follows in line with Pope Leo’s plan for involving the globe’s cardinals in…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "Pope settles into routine: Cardinals called to Rome in February",
+          "url": "https://aleteia.org/2026/12/01/pope-settles-into-routine-cardinals-called-to-rome-in-february/"
         },
         {
           "nev": "Catholic Herald",
@@ -141,106 +230,67 @@
       ]
     },
     {
-      "cim": "What Pope Leo wants for Advent",
-      "lead": "After praying the midday Angelus on this first Sunday of Advent, November 29, the Pope offered a brief exhortation. It is his invitation for the Advent prayers of the faithful. As we begin the season of Advent, let us pray to the Lord, through the intercession of the Virgin Mary, that this time leading up to Christmas…",
+      "cim": "Pope Leo to Orthodox: Could we share the Eucharist?",
+      "lead": "On November 30, 2026, the liturgical feast of St. Andrew, Pope Leo XIV sent a message to His All Holiness Bartholomew, Archbishop of Constantinople and Ecumenical Patriarch. “Unity among Christians is essentially a gift that comes from God through his Holy Spirit,” he wrote, “and our Churches must be ready and willing…",
       "forrasok": [
         {
           "nev": "Aleteia",
-          "cim": "What Pope Leo wants for Advent",
-          "url": "https://aleteia.org/2026/11/29/what-pope-leo-wants-for-advent/"
+          "cim": "Pope Leo to Orthodox: Could we share the Eucharist?",
+          "url": "https://aleteia.org/2026/12/01/pope-leo-to-orthodox-could-we-share-the-eucharist/"
         },
         {
           "nev": "Vatican News",
-          "cim": "Pope at Angelus: Advent invites us to listen to God’s voice in silence",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-angelus-first-sunday-advent.html"
+          "cim": "Pope: Full Christian communion calls for shared profession",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-message-patriarch-bartholomew-communion-fatih.html"
         }
       ]
     },
     {
-      "cim": "Starting Seven: November 30, 2026",
-      "lead": "Welcome to Starting Seven, The Pillar’s daily newsletter.",
+      "cim": "Cameroon: Polish missionary priest suspected killed in Douala",
+      "lead": "According to Cameroonian authorities, Fr. Przemysław Marek Szewczyk died tragically at his residence in Douala, where the 49-year-old Polish missionary served the local community through humanitarian outreach. Read all",
       "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Cameroon: Polish missionary priest suspected killed in Douala",
+          "url": "https://www.vaticannews.va/en/church/news/2026-11/cameroon-poland-priest-missionary-murder.html"
+        },
         {
           "nev": "The Pillar",
-          "cim": "Starting Seven: November 30, 2026",
-          "url": "https://www.pillarcatholic.com/p/starting-seven-november-30-2026"
+          "cim": "Polish priest found dead in Cameroon",
+          "url": "https://www.pillarcatholic.com/p/polish-priest-found-dead-in-cameroon"
         }
       ]
     },
     {
-      "cim": "Cardinal Krajewski invites youth to Taizé to make voices heard for peace",
-      "lead": "Ahead of the Taizé European Youth Meeting in Łódź, Cardinal Konrad Krajewski invites young people to the Polish city, so that they make make their voices heard and proclaim the cry for peace in the world. Read all",
-      "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "Cardinal Krajewski invites youth to Taizé to make voices heard for peace",
-          "url": "https://www.vaticannews.va/en/church/news/2026-11/cardinal-krajewski-peace-pope-poland.html"
-        }
-      ]
-    },
-    {
-      "cim": "Five hidden gems in Pope Francis’ private diary",
-      "lead": "Our Editorial Director points out that the first reactions to The Private Diary of Pope Francis were about the devil, but that the heart of the volume edited by Cardinal Víctor Manuel Fernández is the story of a soul who entrusted himself entirely to God’s embrace. Read all",
-      "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "Five hidden gems in Pope Francis’ private diary",
-          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/editorial-tornielli-five-hidden-gems-pope-francis-diary.html"
-        }
-      ]
-    },
-    {
-      "cim": "Leo XIV looks to Augustine for interreligious dialogue",
-      "lead": "On November 28, Pope Leo XIV received participants of a seminar on Augustine and interreligious dialogue in the Clementine Hall at the Vatican. What he said there carried the gravitas of a man speaking from personal formation and an intimate knowledge of the matter at hand. Leo XIV is a former Prior of the Order of…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "Leo XIV looks to Augustine for interreligious dialogue",
-          "url": "https://aleteia.org/2026/11/30/leo-xiv-looks-to-augustine-for-interreligious-dialogue/"
-        }
-      ]
-    },
-    {
-      "cim": "6 Places (plus one) to visit Blessed Seelos",
-      "lead": "Blessed Francis Xavier Seelos (1819–1867) was a German-born Redemptorist priest whose extraordinary kindness, joyful spirit, and dedication to the poor and suffering made him one of the most beloved Catholic missionaries of 19th-century America. Born in Füssen, Bavaria, he came to the United States in 1843 to minister…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "6 Places (plus one) to visit Blessed Seelos",
-          "url": "https://aleteia.org/2026/11/30/6-places-plus-one-to-visit-blessed-seelos/"
-        }
-      ]
-    },
-    {
-      "cim": "The perfect secret Santa gift (and tradition) for Catholics!",
-      "lead": "Secret Santa can be a dangerous business. There’s always the possibility of receiving another scented candle, a mug with a questionable slogan, or a pair of novelty socks that will spend the next decade at the back of a drawer. But a group of friends has come up with a far more heavenly alternative that doesn’t break…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "The perfect secret Santa gift (and tradition) for Catholics!",
-          "url": "https://aleteia.org/2026/11/30/the-perfect-secret-santa-gift-and-tradition-for-catholics/"
-        }
-      ]
-    },
-    {
-      "cim": "Archbishop Richard Moth discharged from hospital after illness",
-      "lead": "The Archbishop of Westminster thanked healthcare staff and those who prayed for him during his brief hospital stay. He is expected to resume his normal duties as soon as possible",
+      "cim": "Schumer defeats Van Hollen challenge to retain Senate Democrats’ leadership",
+      "lead": "The New York senator won a secret ballot by 38 votes to 12, with Maryland senator Chris Van Hollen pledging to work alongside him after the contest",
       "forrasok": [
         {
           "nev": "Catholic Herald",
-          "cim": "Archbishop Richard Moth discharged from hospital after illness",
-          "url": "https://thecatholicherald.com/article/archbishop-richard-moth-discharged-from-hospital-after-illness"
+          "cim": "Schumer defeats Van Hollen challenge to retain Senate Democrats’ leadership",
+          "url": "https://thecatholicherald.com/article/schumer-defeats-van-hollen-challenge-to-retain-senate-democrats-leadership"
         }
       ]
     },
     {
-      "cim": "Pope: Every visitor to St. Peter’s Basilica should feel like they belong",
-      "lead": "In an audience with the Vatican Chapter, the Vicariate of Vatican City, and the Staff of the Fabric of St. Peter, Pope Leo XIV speaks about the importance of cultivating a contemplative atmosphere in St. Peter’s Basilica and being available to welcome all who visit. Read all",
+      "cim": "Marie-Clémentine, the SSPX, and bad calendars",
+      "lead": "The Tuesday Pillar Post",
+      "forrasok": [
+        {
+          "nev": "The Pillar",
+          "cim": "Marie-Clémentine, the SSPX, and bad calendars",
+          "url": "https://www.pillarcatholic.com/p/marie-clementine-the-sspx-and-bad"
+        }
+      ]
+    },
+    {
+      "cim": "West Bank: ‘We refuse to be enemies’ at the Tent of Nations",
+      "lead": "The Palestinian Christian farmer and founder of the Tent of Nations project, near Bethlehem, speaks about non violent resistance, the challenges facing Palestinian farmers and the importance of nurturing hope among children growing up amid conflict. Read all",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Pope: Every visitor to St. Peter’s Basilica should feel like they belong",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-st-peters-basilica-vatican-chapter-fabric-vicariate.html"
+          "cim": "West Bank: ‘We refuse to be enemies’ at the Tent of Nations",
+          "url": "https://www.vaticannews.va/en/world/news/2026-12/west-bank-tent-of-nations-interview-nassar-non-violence-peace.html"
         }
       ]
     }
