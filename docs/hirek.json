@@ -1,79 +1,102 @@
 {
-  "datum": "2026-12-04",
-  "generalva": "2026-12-04T06:31+01:00",
+  "datum": "2026-12-05",
+  "generalva": "2026-12-05T14:42+01:00",
   "hazai": [
     {
-      "cim": "Székely János elmagyarázta, hogy miért nem támogatja az Isztambuli Egyezmény ratifikálását a katolikus egyház",
-      "lead": "Az Isztambuli Egyezmény ideológiai tartalmával és az esemény utáni tabletta vény nélküli elérhetővé tételével kapcsolatos aggályairól beszélt Székely János, a Magyar Katolikus Püspöki Konferencia elnöke a püspökök téli tanácskozása után közzétett videóban. A felvételben személyi változásokról is beszámolt: az MKPK…",
-      "forrasok": [
-        {
-          "nev": "777",
-          "cim": "Székely János elmagyarázta, hogy miért nem támogatja az Isztambuli Egyezmény ratifikálását a katolikus egyház",
-          "url": "https://777blog.hu/2026/12/03/szekely-janos-elmagyarazta-hogy-miert-nem-tamogatja-az-isztambuli-egyezmeny-ratifikalasat-a-katolikus-egyhaz/"
-        },
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Damaszkuszi Szent János áldozópap és egyháztanító",
-          "url": "https://magyarkurir.hu/hirek/damaszkuszi-szent-janos-aldozopap-es-egyhaztanito"
-        }
-      ]
-    },
-    {
-      "cim": "Váratlanul elhunyt Forró József pápai prelátus Kairóban",
-      "lead": "Ma Kairóban tragikus hirtelenséggel elhunyt Forró József atya. A pápai prelátus és nunciatúrai tanácsos 49 éves volt. Az Esztergom-Budapesti Főegyházmegye közleményét az alábbiakban változtatás nélkül olvashatjátok. „Az Esztergom-Budapesti Főegyházmegye mély fájdalommal, de a feltámadásba vetett hittel tudatja, hogy…",
-      "forrasok": [
-        {
-          "nev": "777",
-          "cim": "Váratlanul elhunyt Forró József pápai prelátus Kairóban",
-          "url": "https://777blog.hu/2026/12/03/varatlanul-elhunyt-forro-jozsef-papai-prelatus-kairoban/"
-        },
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Elhunyt Forró József pápai prelátus",
-          "url": "https://magyarkurir.hu/hirek/elhunyt-forro-jozsef-papai-prelatus"
-        }
-      ]
-    },
-    {
-      "cim": "XIV. Leó a Nobel-békedíjasokhoz: A mesterséges intelligencia a békét szolgálja, ne az uralmat!",
-      "lead": "December 2-án, szerdán Leó pápa fogadta a Nobel-békedíjasokat, akik december 2. és 4. között tartják 20. világtalálkozójukat Rómában. A Szentatya arra buzdított, hogy a mesterséges intelligencia az emberi méltóság és a testvériség szolgálatában álljon, ne pedig az uralom és az erőszak eszköze legyen.",
+      "cim": "Rut, a kötelékek ereje – A Pápai Ház szónokának első adventi elmélkedése",
+      "lead": "Roberto Pasolini kapucinus szerzetes, a Pápai Ház szónoka december 4-én Leó pápának és a Római Kúria tagjainak megtartotta három adventi elmélkedése közül az elsőt, amelyet az ószövetségi Rut alakjának szentelt. Rut Szűz Máriához hasonlóan hűségesen átadta önmagát a szeretet kötelékének, „anélkül, hogy ismerné a…",
       "forrasok": [
         {
           "nev": "Magyar Kurír",
-          "cim": "XIV. Leó a Nobel-békedíjasokhoz: A mesterséges intelligencia a békét szolgálja, ne az uralmat!",
-          "url": "https://magyarkurir.hu/hirek/xiv-leo-nobel-bekedijasokhoz-mesterseges-intelligencia-beket-szolgalja-ne-az-uralmat"
+          "cim": "Rut, a kötelékek ereje – A Pápai Ház szónokának első adventi elmélkedése",
+          "url": "https://magyarkurir.hu/hirek/rut-kotelekek-ereje-papai-haz-szonokanak-elso-adventi-elmelkedese"
         },
         {
           "nev": "Vatican News (magyar)",
-          "cim": "XIV. Leó a Nobel-békedíjasokhoz: A mesterséges intelligencia a békét szolgálja, ne az uralmat",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-nobel-bekedijasokhoz-mesterseges-intelligencia-beke.html"
+          "cim": "Pasolini atya első adventi elmélkedése: „Rut – a kötelékek ereje”",
+          "url": "https://www.vaticannews.va/hu/vatikan/news/2026-12/pasolini-atya-elso-adventi-elmelkedes-rut-a-kotelekek-ereje.html"
         }
       ]
     },
     {
-      "cim": "Aggályokat megfogalmazó közleményt adott ki az MKPK az Isztambuli Egyezményről és az esemény utáni tablettáról",
-      "lead": "A Magyar Katolikus Püspöki Konferencia kedd reggel állásfoglalást adott ki az Isztambuli Egyezmény ratifikációs eljárásának megkezdése kapcsán. Az ember Isten képmása, végtelen méltósága van. Ezért üdvözölendő minden olyan törekvés, amely az emberi személy védelmét biztosítja: különösen is akkor, ha ez a nők elleni…",
-      "forrasok": [
-        {
-          "nev": "777",
-          "cim": "Aggályokat megfogalmazó közleményt adott ki az MKPK az Isztambuli Egyezményről és az esemény utáni tablettáról",
-          "url": "https://777blog.hu/2026/12/02/az-elet-civilizaciojat-kell-epitenuk-az-mkpk-az-isztambuli-egyezmeny-kapcsan/"
-        },
-        {
-          "nev": "Zarándok.ma",
-          "cim": "Az MKPK aggályait fejezi ki az Isztambuli Egyezménnyel kapcsolatban",
-          "url": "https://zarandok.ma/az-mkpk-aggalyait-fejezi-ki-az-isztambuli-egyezmennyel-kapcsolatban/"
-        }
-      ]
-    },
-    {
-      "cim": "Útravaló – 2026. december 4.",
-      "lead": "Napról napra közreadjuk a napi olvasmányokhoz, illetve az adott nap szentjéhez kapcsolódó gondolatokat az Adoremus liturgikus kiadványból. Decemberben Várnai Péter címzetes prépost ad útravalót.",
+      "cim": "A szinódusok elmozdították hivatalukból az antiochiai szír és az örmény katolikus pátriárkát",
+      "lead": "XIV. Leó pápa jóváhagyta az illetékes püspöki szinódusok döntéseit, amelyek határoztak két keleti egyház pátriárkájának hivatalból való elmozdításáról. Elmozdították hivatalából III. József Ignác antiochiai szír katolikus pátriárkát és XXI. Rafael Péter örmény katolikus pátriárkát. A Keleti Egyházak Dikasztériuma…",
       "forrasok": [
         {
           "nev": "Magyar Kurír",
-          "cim": "Útravaló – 2026. december 4.",
-          "url": "https://magyarkurir.hu/hirek/utravalo-2026-december-4"
+          "cim": "A szinódusok elmozdították hivatalukból az antiochiai szír és az örmény katolikus pátriárkát",
+          "url": "https://magyarkurir.hu/hirek/a-szinodusok-elmozditottak-hivatalukbol-az-antiochiai-szir-es-az-ormeny-katolikus-patriarkat"
+        },
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "A szinódusok elmozdították hivatalukból a szír antióchiai és az örmény kilikiai pátriárkát",
+          "url": "https://www.vaticannews.va/hu/vatikan/news/2026-12/leo-papa-hozzajarulas-szinodus-ket-keleti-patriarka-elmozditasa.html"
+        }
+      ]
+    },
+    {
+      "cim": "XIV. Leó fogadta a szegényekkel közös koncert szervezőit és művészeit",
+      "lead": "December 5-én, szombaton délelőtt Leó pápa fogadta a hetedik alkalommal megrendezésre kerülő, szegényekkel közös koncert szervezőit és művészeit. A Szentatya a zene közösségteremtő erejéről, az idő ajándékáról és a Karácsony misztériumáról elmélkedett. Hangsúlyozta, hogy Krisztus tudatosan választotta a kicsinyekkel…",
+      "forrasok": [
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "XIV. Leó fogadta a szegényekkel közös koncert szervezőit és művészeit",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-karacsonyi-koncert-szegenyekkel-szervezok-muveszek-orom.html"
+        }
+      ]
+    },
+    {
+      "cim": "Együtt építjük! – Tovább szilárdítja a plébániai közösségeket a Váci Egyházmegyéről szóló darab",
+      "lead": "Advent első hétvégéjén, november 28-án utótalálkozót tartottak aszeptemberben bemutatott, a Váci Egyházmegye ezeréves történetébe bepillantást adó Együtt építjük című történelmi színjáték csoportvezetői és kiemelt szereplői számára, amelyen felidézték, mit jelentett részt venni a félezer szereplőt megmozgató…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Együtt építjük! – Tovább szilárdítja a plébániai közösségeket a Váci Egyházmegyéről szóló darab",
+          "url": "https://magyarkurir.hu/hirek/egyutt-epitjuk-tovabb-szilarditja-plebaniai-kozossegeket-vaci-egyhazmegyerol-szolo-darab"
+        }
+      ]
+    },
+    {
+      "cim": "XIV. Leó: Szent Toribio példájából merítsünk ösztönzést korunk kihívásainak megválaszolásához",
+      "lead": "Pietro Parolin bíboros államtitkár aláírásával Leó pápa táviratot küldött a Pápai Gergely Egyetemen december 4-én megrendezett tanulmányi nap alkalmából, amelyet Lima neves érseke személyének szenteltek. A Szentatya kiemelkedő lelkipásztorként méltatta a főpásztort, aki az Evangéliumot tette saját élete mintájává…",
+      "forrasok": [
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "XIV. Leó: Szent Toribio példájából merítsünk ösztönzést korunk kihívásainak megválaszolásához",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-tavirat-gergely-egyetem-konferencia-szent-toribio-300.html"
+        }
+      ]
+    },
+    {
+      "cim": "Kottatárból a liturgiába – Új kiadványokat mutattak be a veszprémi egyházzene évszázados örökségéről",
+      "lead": "A Veszprémi Főegyházmegyei Könyvtár és Levéltár november 20-án, pénteken tartott könyvbemutatót a Kisszeminárium épületében, ahová az intézmény a veszprémi várnegyed megújulását követően költözött. Az alkalom középpontjában A veszprémi székesegyház 18–19. századi zenéje című kötet állt, amelynek első kiadása 2007-ben…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Kottatárból a liturgiába – Új kiadványokat mutattak be a veszprémi egyházzene évszázados örökségéről",
+          "url": "https://magyarkurir.hu/hirek/kottatarbol-liturgiaba-uj-kiadvanyokat-mutattak-be-veszpremi-egyhazzene-evszazados-oroksegerol"
+        }
+      ]
+    },
+    {
+      "cim": "XIV. Leó a katolikus tanárokhoz: Korunk kihívásai lehetőséget kínálnak az evangélium megmutatására",
+      "lead": "December 3-án, csütörtökön XIV. Leó pápa fogadta a Katolikus Tanárok Világszövetsége közgyűlésének résztvevőit. A Szentatya hangsúlyozta, napjaink társadalmi kihívásai egyre nagyobb követelményeket támasztanak a pedagógusokkal szemben. Arra buzdította őket, hogy a kihívásokra ne küldetésük akadályaiként, hanem az…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "XIV. Leó a katolikus tanárokhoz: Korunk kihívásai lehetőséget kínálnak az evangélium megmutatására",
+          "url": "https://magyarkurir.hu/hirek/xiv-leo-katolikus-tanarokhoz-korunk-kihivasai-lehetoseget-kinalnak-az-evangelium-megmutatasara"
+        }
+      ]
+    },
+    {
+      "cim": "Szívek, koponyák, csontok – a katolikus egyház legkülönlegesebb ereklyéi",
+      "lead": "Egy szent koponyája, egy másiknak a szíve, egy harmadiknak a csodás módon folyékonnyá váló vére – a katolikus egyház számos különleges ereklyét őriz, amelyek első pillantásra talán meglepőnek tűnhetnek, történeteik azonban mély hitről, áldozatvállalásról és Isten iránti szeretetről tanúskodnak. Sziénai Szent…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "Szívek, koponyák, csontok – a katolikus egyház legkülönlegesebb ereklyéi",
+          "url": "https://zarandok.ma/ereklyek-katolikus-egyhaz-szivek-koponyak-csontok/"
         }
       ]
     },
@@ -89,208 +112,150 @@
       ]
     },
     {
-      "cim": "338. nap: A halál legyőzetett!",
-      "lead": "Korszak: Az Egyház Ima Mennyei Atyánk, áldunk és dicsőítünk téged. Hálát adunk neked. Köszönjük az igédet, köszönjük, hogy gyermekeiddé fogadsz minket. Urunk, Istenünk, te vagy a mi Apukánk. Fiad, Jézus Krisztus, a mi testvérünk által legyőzted a halált. Ezért mondhatjuk Szent Pállal és minden előttünk élt…",
+      "cim": "339. nap: Priszcilla és Aquila",
+      "lead": "Korszak: Az Egyház Ima Mennyei Atyánk, dicsőítünk és magasztalunk téged. Hálát adunk a te igédért. Köszönjük, hogy megosztod velünk bölcsességedet és hálát adunk ezekért az emberekért. Halljuk ezeknek az embereknek a történetét, akik a te igédet hirdetik, azoknak a történeteit, akik átadták neked az életüket, akiket…",
       "forrasok": [
         {
           "nev": "Zarándok.ma",
-          "cim": "338. nap: A halál legyőzetett!",
-          "url": "https://zarandok.ma/338-nap-a-halal-legyozetett/"
-        }
-      ]
-    },
-    {
-      "cim": "Fokozódnak az orosz támadások, Kijev lakossága rettegésben él",
-      "lead": "Harkivot, Zaporizzsját és Odesszát is támadás érte. Moreno Cattelan orionista misszionárius, aki a főváros közelében, Csabaniban tartózkodik, két napja tartó légiriadókról, lövésekről és dróntámadásokról, fagypont alatti hidegről, valamint napi 10–12 órás áramszünetekről számol be. Az emberek fáradtak, de azt…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Fokozódnak az orosz támadások, Kijev lakossága rettegésben él",
-          "url": "https://magyarkurir.hu/hirek/fokozodnak-az-orosz-tamadasok-kijev-lakossaga-rettegesben-el"
-        }
-      ]
-    },
-    {
-      "cim": "Lezárult Ervin Gábor boldoggáavatási ügyének egyházmegyei szakasza",
-      "lead": "Azon a napon, amikor 82 évvel ezelőtt elhurcolták lakásából Ervin Gábort, zárult boldoggá avatása ügyének egyházmegyei szakasza. December 3-án Budapesten, az eljárás közreműködői jelenlétében, a prímási palotában lepecsételték az eljárás római szakaszának folytatásához szükséges dokumentációt. A mártír pap, hittanár…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Lezárult Ervin Gábor boldoggáavatási ügyének egyházmegyei szakasza",
-          "url": "https://magyarkurir.hu/hirek/lezarult-ervin-gabor-boldoggaavatasi-ugyenek-egyhazmegyei-szakasza"
-        }
-      ]
-    },
-    {
-      "cim": "A Mindenség Királya az ajtónk előtt – Krisztus kopogtat, a válasz rajtunk múlik",
-      "lead": "„Íme, az ajtónál állok és zörgetek. Ha valaki meghallja hangom, és ajtót nyit, bemegyek hozzá, vele eszem, ő meg énvelem” – olvassuk a Jelenések könyvében (Jel 3,20). Ezt az üzenetet jeleníti meg William Holman Hunt angol festő A világ világossága című, 1853-ban befejezett festménye. A kép gyönyörűen ábrázolja Jézus…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "A Mindenség Királya az ajtónk előtt – Krisztus kopogtat, a válasz rajtunk múlik",
-          "url": "https://zarandok.ma/krisztus-kopogtat-vilag-vilagossaga-holman-hunt-advent/"
+          "cim": "339. nap: Priszcilla és Aquila",
+          "url": "https://zarandok.ma/339-nap-priszcilla-es-aquila/"
         }
       ]
     }
   ],
   "nemzetkozi": [
     {
-      "cim": "Pope Leo on West Bank: Racism and anti-Christian sentiment",
-      "lead": "Pope Leo spoke at the end of the general audience about the destruction in the West Bank, where settlers attacked Christian churches in the wee hours of December 1. The Holy Father alluded to the Vatican’s constant call for a two-state solution in the region. He said: I would like to express my special closeness to…",
+      "cim": "Synods remove Patriarchs of Antioch of Syrians and of Cilicia of Armenians",
+      "lead": "Pope Leo XIV grants his assent to the decisions taken by the respective Synods of Bishops, following the procedures established by the motu proprio Mutua concordia, aimed at healing wounded communion. Read all",
       "forrasok": [
         {
-          "nev": "Aleteia",
-          "cim": "Pope Leo on West Bank: Racism and anti-Christian sentiment",
-          "url": "https://aleteia.org/2026/12/02/pope-leo-on-west-bank-racism-and-anti-christian-sentiment/"
+          "nev": "Vatican News",
+          "cim": "Synods remove Patriarchs of Antioch of Syrians and of Cilicia of Armenians",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-affirms-removal-patriarchs-antioch-armenians.html"
         },
         {
           "nev": "National Catholic Reporter",
-          "cim": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian",
-          "url": "https://www.ncronline.org/vatican/pope-condemns-israeli-settler-attacks-west-bank-churches-racist-and-anti-christian"
+          "cim": "Pope approves ouster of 2 Eastern Rite patriarchs under new rule to remove problematic leaders",
+          "url": "https://www.ncronline.org/vatican/pope-approves-ouster-2-eastern-rite-patriarchs-under-new-rule-remove-problematic-leaders"
         },
         {
           "nev": "Catholic Herald",
-          "cim": "Catholic and Anglican leaders condemn ‘abhorrent’ West Bank church attacks",
-          "url": "https://thecatholicherald.com/article/catholic-and-anglican-leaders-condemn-abhorrent-west-bank-church-attacks"
-        },
-        {
-          "nev": "Vatican News",
-          "cim": "Pope: Attacks on West Bank churches stem from racism and anti-Christian sentiment",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-appeals-for-religious-freedom-and-dignity-for-palestinians.html"
+          "cim": "Syriac Patriarch claims ‘false accusations’ made as Pope approves his removal",
+          "url": "https://thecatholicherald.com/article/syriac-patriarch-claims-false-accusations-made-as-leo-approves-removal"
         },
         {
           "nev": "The Pillar",
-          "cim": "Pope: West Bank church attacks ‘motivated by racism and anti-Christian sentiment’",
-          "url": "https://www.pillarcatholic.com/p/pope-west-bank-church-attacks-motivated"
+          "cim": "Pope confirms removal of 2 Eastern patriarchs",
+          "url": "https://www.pillarcatholic.com/p/pope-confirms-removal-of-2-eastern"
         }
       ]
     },
     {
-      "cim": "Pope Leo XIV urges Nobel laureates to defend peace in AI age",
-      "lead": "“The challenges posed by artificial intelligence call you to extend your commitment to the responsible development and use of this technology,” Pope Leo XIV said on December 2, 2026, receiving a dozen Nobel laureates. He encouraged them to put their expertise to work to prevent this technology from becoming “an…",
+      "cim": "Concert with the Poor: Pope Leo thanks artists for gift of time",
+      "lead": "Meeting with promoters and artists involved with the Seventh Edition of the ‘Concert with the Poor,’ Pope Leo says the event “is a concrete way of celebrating Christmas, reaching out to those whom God Himself came first to seek. Time given in this way is never lost, because it is cherished by the Lord.” Read all",
       "forrasok": [
         {
-          "nev": "Aleteia",
-          "cim": "Pope Leo XIV urges Nobel laureates to defend peace in AI age",
-          "url": "https://aleteia.org/2026/12/03/pope-leo-xiv-urges-nobel-laureates-to-defend-peace-in-ai-age/"
-        },
-        {
           "nev": "Vatican News",
-          "cim": "Pope to Nobel Peace Laureates: AI must serve peace, not domination",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-summit-nobel-peace-prize-laureates.html"
+          "cim": "Concert with the Poor: Pope Leo thanks artists for gift of time",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/concert-with-the-poor-pope-leo-thanks-artists-for-gift-of-time.html"
         },
         {
           "nev": "National Catholic Reporter",
-          "cim": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace'",
-          "url": "https://www.ncronline.org/vatican/pope-leo-xiv-urges-nobel-laureates-ensure-ai-becomes-instrument-peace"
+          "cim": "Jennifer Hudson says Christ is the 'greatest gift' ahead of Vatican Christmas concert with Pope Leo",
+          "url": "https://www.ncronline.org/vatican/jennifer-hudson-says-christ-greatest-gift-ahead-vatican-christmas-concert-pope-leo"
         }
       ]
     },
     {
-      "cim": "Pope expresses closeness to Peru flood victims",
-      "lead": "Pope Leo XIV shares his \"prayers and heartfelt closeness\" with everyone affected by the recent flooding in Peru and Ecuador as thousands have been displaced and homes destroyed. Read all",
+      "cim": "Synod Ecclesial Assembly rescheduled to early 2029",
+      "lead": "The General Secretariat of the Synod of Bishops announces that the Ecclesial Assembly has been rescheduled for January 24 to February 4, 2029, and will examine the fruits borne from the Synod on Synodality in recent years. Read all",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Pope expresses closeness to Peru flood victims",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-assures-thousands-affected-floods-peru-his-prayer-closeness.html"
-        },
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "Pope expresses closeness with victims of devastating floods in northern Peru",
-          "url": "https://www.ncronline.org/vatican/pope-expresses-closeness-victims-devastating-floods-northern-peru"
-        }
-      ]
-    },
-    {
-      "cim": "Pope Leo to honor Our Lady of Guadalupe at Rome’s Mexican basilica",
-      "lead": "The Holy See Press Office announced on December 1, 2026, that Pope Leo XIV will celebrate Mass at Rome’s Basilica of Our Lady of Guadalupe and St. Philip Martyr on December 12, the feast of the patroness of the Americas. For the past 15 years, popes have usually marked this occasion with a Mass in St. Peter’s…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "Pope Leo to honor Our Lady of Guadalupe at Rome’s Mexican basilica",
-          "url": "https://aleteia.org/2026/12/02/pope-leo-to-honor-our-lady-of-guadalupe-at-romes-mexican-basilica/"
-        },
-        {
-          "nev": "Vatican News",
-          "cim": "Pope Leo to honour Immaculate Conception in Rome",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-to-honour-the-immaculate-conception-in-rome.html"
-        }
-      ]
-    },
-    {
-      "cim": "Michael Caine, a resonating voice",
-      "lead": "Some actors are unforgettable for their face, others for certain characters they played. Then there are those immortalized for their voice, like Michael Caine who died peacefully on December 1, 2026. Born in South London as Maurice Micklewhite, as an actor he never sought voice lessons to polish his Cockney…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "Michael Caine, a resonating voice",
-          "url": "https://aleteia.org/2026/12/03/michael-caine-a-resonating-voice/"
+          "cim": "Synod Ecclesial Assembly rescheduled to early 2029",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/synod-synodality-ecclesial-assembly-january-february-2029.html"
         },
         {
           "nev": "Catholic Herald",
-          "cim": "Michael Caine’s greatest Christmas gift was his Scrooge",
-          "url": "https://thecatholicherald.com/article/michael-caine-s-greatest-christmas-gift-was-his-scrooge"
+          "cim": "Synodal Assembly delayed from 2028 until early 2029",
+          "url": "https://thecatholicherald.com/article/synodal-assembly-delayed-from-2028-until-early-2029"
         }
       ]
     },
     {
-      "cim": "Philippine youth explore human dignity in the age of AI",
-      "lead": "Inspired by Pope Leo XIV’s encyclical Magnifica Humanitas, a national festival in Angono, in the Philippines, brings together 117 participants for dialogue, prayer and pilgrimage. Read all",
+      "cim": "‘Saving souls is our business’: Bishop Mutsaerts challenges the Synod",
+      "lead": "Bishop Robert Mutsaerts questions the fruits of the Synod on Synodality and argues that a return to traditional Catholic teaching and practice offers the way forward for a Church struggling with declining vocations and congregations",
+      "forrasok": [
+        {
+          "nev": "Catholic Herald",
+          "cim": "‘Saving souls is our business’: Bishop Mutsaerts challenges the Synod",
+          "url": "https://thecatholicherald.com/article/saving-souls-is-our-business-bishop-mutsaerts-challenges-the-synod"
+        }
+      ]
+    },
+    {
+      "cim": "How did so many young men become martyrs?",
+      "lead": "Eleven martyrs of the 20th-century religious persecution in Spain were beatified at Madrid’s cathedral on Saturday, November 28, 2026. Nine of them were young seminarians preparing for the priesthood. In the following interview with Aleteia, María Victoria Hernández, the postulator of their cause, helps us understand…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "How did so many young men become martyrs?",
+          "url": "https://aleteia.org/2026/12/05/how-did-so-many-young-men-become-martyrs/"
+        }
+      ]
+    },
+    {
+      "cim": "“Among the poor, you stop thinking about yourself”",
+      "lead": "“The poor have given me perseverance and joy. It’s still a mystery to me how some families survive. For the mothers who work in the quarry, I’m ready to go to the ends of the earth in search of justice. To Grosuplje, Hawaii, France, Italy … I’m not begging; I’m seeking justice for them. They work in the rain, in the…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "“Among the poor, you stop thinking about yourself”",
+          "url": "https://aleteia.org/2026/12/05/among-the-poor-you-stop-thinking-about-yourself/"
+        }
+      ]
+    },
+    {
+      "cim": "Do you put out shoes, stockings, boots, or nothing for St. Nick?",
+      "lead": "Many children around the world have been taught to put out either shoes, stockings, or boots on the eve of St. Nicholas’s feast day in hopes that he would leave a few little presents for them. It is a beloved tradition, one that honors the extraordinary saint behind it all. But where did it come from? And is any…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "Do you put out shoes, stockings, boots, or nothing for St. Nick?",
+          "url": "https://aleteia.org/2026/12/05/do-you-put-out-shoes-stockings-boots-or-nothing-for-st-nick/"
+        }
+      ]
+    },
+    {
+      "cim": "Lord's Day Reflection: Prepare a way for the Lord!",
+      "lead": "As the Church celebrates the Second Sunday of Advent, Fr. Luke Gregory, OFM, reflects on the theme: \"Prepare a way for the Lord!” Read all",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Philippine youth explore human dignity in the age of AI",
-          "url": "https://www.vaticannews.va/en/church/news/2026-12/philippines-youth-magnifica-humanitas-humanity-age-ai.html"
-        },
-        {
-          "nev": "Catholic Herald",
-          "cim": "Scotland’s bishops urge ministers to put human dignity at heart of Budget",
-          "url": "https://thecatholicherald.com/article/scotland-s-bishops-urge-ministers-to-put-human-dignity-at-heart-of-budget"
+          "cim": "Lord's Day Reflection: Prepare a way for the Lord!",
+          "url": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-second-sunday-advent.html"
         }
       ]
     },
     {
-      "cim": "Dec. 27, 2026: The Holy Family of Jesus, Mary and Joseph",
-      "lead": "Today's readings provide us with wisdom on how to become \"in relationship\" with ourselves, one another and with the Divine.",
+      "cim": "NCR's favorite Advent resources",
+      "lead": "NCR readers and staff recommend the 20 best books for Advent and Christmas, plus a curated playlist for the season.",
       "forrasok": [
         {
           "nev": "National Catholic Reporter",
-          "cim": "Dec. 27, 2026: The Holy Family of Jesus, Mary and Joseph",
-          "url": "https://www.ncronline.org/spirituality/scripture-life/dec-27-2026-holy-family-jesus-mary-and-joseph"
+          "cim": "NCR's favorite Advent resources",
+          "url": "https://www.ncronline.org/spirituality/ncrs-favorite-advent-resources"
         }
       ]
     },
     {
-      "cim": "Dec. 20, 2026: Fourth Sunday of Advent",
-      "lead": "Scripture for Life: During this Advent season, we keep waiting for the systemic change needed within the church and world.",
+      "cim": "What happens when contemplative nuns befriend a community of women on death row?",
+      "lead": "In his latest book, Redemption: Faith, Justice, and Sisterhood on Death Row, Lawrence Wright challenges us to examine our beliefs about capital punishment, justice and redemption.",
       "forrasok": [
         {
           "nev": "National Catholic Reporter",
-          "cim": "Dec. 20, 2026: Fourth Sunday of Advent",
-          "url": "https://www.ncronline.org/spirituality/dec-20-2026-fourth-sunday-advent"
-        }
-      ]
-    },
-    {
-      "cim": "Dorothy Day's granddaughter arrested outside UN during anti-nuclear protest",
-      "lead": "Martha Hennessy and other peace activists were arrested Dec. 3 during a demonstration calling for the abolition of nuclear weapons outside the U.S. Mission to the United Nations in Manhattan.",
-      "forrasok": [
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "Dorothy Day's granddaughter arrested outside UN during anti-nuclear protest",
-          "url": "https://www.ncronline.org/news/dorothy-days-granddaughter-arrested-outside-un-during-anti-nuclear-protest"
-        }
-      ]
-    },
-    {
-      "cim": "PCPM report highlights vulnerable adults, spiritual abuse, gaslighting",
-      "lead": "The report warns of “manipulation and gaslighting as part of cover-up efforts.”",
-      "forrasok": [
-        {
-          "nev": "The Pillar",
-          "cim": "PCPM report highlights vulnerable adults, spiritual abuse, gaslighting",
-          "url": "https://www.pillarcatholic.com/p/pcpm-report-highlights-vulnerable"
+          "cim": "What happens when contemplative nuns befriend a community of women on death row?",
+          "url": "https://www.ncronline.org/culture/book-reviews/what-happens-when-contemplative-nuns-befriend-community-women-death-row"
         }
       ]
     }
