@@ -1,39 +1,7 @@
 {
-  "datum": "2026-12-05",
-  "generalva": "2026-12-05T14:42+01:00",
+  "datum": "2026-12-06",
+  "generalva": "2026-12-06T14:53+01:00",
   "hazai": [
-    {
-      "cim": "Rut, a kötelékek ereje – A Pápai Ház szónokának első adventi elmélkedése",
-      "lead": "Roberto Pasolini kapucinus szerzetes, a Pápai Ház szónoka december 4-én Leó pápának és a Római Kúria tagjainak megtartotta három adventi elmélkedése közül az elsőt, amelyet az ószövetségi Rut alakjának szentelt. Rut Szűz Máriához hasonlóan hűségesen átadta önmagát a szeretet kötelékének, „anélkül, hogy ismerné a…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Rut, a kötelékek ereje – A Pápai Ház szónokának első adventi elmélkedése",
-          "url": "https://magyarkurir.hu/hirek/rut-kotelekek-ereje-papai-haz-szonokanak-elso-adventi-elmelkedese"
-        },
-        {
-          "nev": "Vatican News (magyar)",
-          "cim": "Pasolini atya első adventi elmélkedése: „Rut – a kötelékek ereje”",
-          "url": "https://www.vaticannews.va/hu/vatikan/news/2026-12/pasolini-atya-elso-adventi-elmelkedes-rut-a-kotelekek-ereje.html"
-        }
-      ]
-    },
-    {
-      "cim": "A szinódusok elmozdították hivatalukból az antiochiai szír és az örmény katolikus pátriárkát",
-      "lead": "XIV. Leó pápa jóváhagyta az illetékes püspöki szinódusok döntéseit, amelyek határoztak két keleti egyház pátriárkájának hivatalból való elmozdításáról. Elmozdították hivatalából III. József Ignác antiochiai szír katolikus pátriárkát és XXI. Rafael Péter örmény katolikus pátriárkát. A Keleti Egyházak Dikasztériuma…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "A szinódusok elmozdították hivatalukból az antiochiai szír és az örmény katolikus pátriárkát",
-          "url": "https://magyarkurir.hu/hirek/a-szinodusok-elmozditottak-hivatalukbol-az-antiochiai-szir-es-az-ormeny-katolikus-patriarkat"
-        },
-        {
-          "nev": "Vatican News (magyar)",
-          "cim": "A szinódusok elmozdították hivatalukból a szír antióchiai és az örmény kilikiai pátriárkát",
-          "url": "https://www.vaticannews.va/hu/vatikan/news/2026-12/leo-papa-hozzajarulas-szinodus-ket-keleti-patriarka-elmozditasa.html"
-        }
-      ]
-    },
     {
       "cim": "XIV. Leó fogadta a szegényekkel közös koncert szervezőit és művészeit",
       "lead": "December 5-én, szombaton délelőtt Leó pápa fogadta a hetedik alkalommal megrendezésre kerülő, szegényekkel közös koncert szervezőit és művészeit. A Szentatya a zene közösségteremtő erejéről, az idő ajándékáról és a Karácsony misztériumáról elmélkedett. Hangsúlyozta, hogy Krisztus tudatosan választotta a kicsinyekkel…",
@@ -42,97 +10,124 @@
           "nev": "Vatican News (magyar)",
           "cim": "XIV. Leó fogadta a szegényekkel közös koncert szervezőit és művészeit",
           "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-karacsonyi-koncert-szegenyekkel-szervezok-muveszek-orom.html"
+        },
+        {
+          "nev": "Magyar Kurír",
+          "cim": "XIV. Leó pápa a Koncert a szegényekkel résztvevőihez: A szépség Istenhez vezet bennünket",
+          "url": "https://magyarkurir.hu/hirek/xiv-leo-papa-koncert-szegenyekkel-resztvevoihez-szepseg-istenhez-vezet-bennunket"
         }
       ]
     },
     {
-      "cim": "Együtt építjük! – Tovább szilárdítja a plébániai közösségeket a Váci Egyházmegyéről szóló darab",
-      "lead": "Advent első hétvégéjén, november 28-án utótalálkozót tartottak aszeptemberben bemutatott, a Váci Egyházmegye ezeréves történetébe bepillantást adó Együtt építjük című történelmi színjáték csoportvezetői és kiemelt szereplői számára, amelyen felidézték, mit jelentett részt venni a félezer szereplőt megmozgató…",
+      "cim": "Szent Miklós a püspök, aki pofon vágta Ariust? Hogyan lett a hit védelmezőjéből pirospozsgás ajándékosztó?",
+      "lead": "December 6-a közeledtével sokaknak egy piros ruhás, nagy szakállú, mosolygós öregúr jut eszébe, aki édességet rejt a gyermekek kitisztított csizmájába. A Mikulás alakja ma már szinte elválaszthatatlan a tél és a karácsonyi készülődés hangulatától. Csakhogy a figura mögött egy egészen másféle alak is felsejlik: Szent…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "Szent Miklós a püspök, aki pofon vágta Ariust? Hogyan lett a hit védelmezőjéből pirospozsgás ajándékosztó?",
+          "url": "https://zarandok.ma/szent-miklos-puspok-arius-pofon-ajandek/"
+        },
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Szent Miklós püspök",
+          "url": "https://magyarkurir.hu/hirek/szent-miklos-puspok"
+        }
+      ]
+    },
+    {
+      "cim": "Közelebb a karácsony lényegéhez – Eljöttünk Hozzád koncert Budatétényben",
+      "lead": "December 13-án, az öröm vasárnapján a Budapest-Budatétényi Szent István király templomban (1223 Budapest, Bajcsy-Zsilinszky utca 20.) a 9 órai szentmise után, 10 órától Fodor Tamás zeneszerző és Bayer Róbert szövegíró Eljöttünk Hozzád című karácsonyi dalciklusával hangolódhatunk az ünnepre.",
       "forrasok": [
         {
           "nev": "Magyar Kurír",
-          "cim": "Együtt építjük! – Tovább szilárdítja a plébániai közösségeket a Váci Egyházmegyéről szóló darab",
-          "url": "https://magyarkurir.hu/hirek/egyutt-epitjuk-tovabb-szilarditja-plebaniai-kozossegeket-vaci-egyhazmegyerol-szolo-darab"
+          "cim": "Közelebb a karácsony lényegéhez – Eljöttünk Hozzád koncert Budatétényben",
+          "url": "https://magyarkurir.hu/hirek/kozelebb-karacsony-lenyegehez-i-eljottunk-hozzad-i-koncert-budatetenyben"
         }
       ]
     },
     {
-      "cim": "XIV. Leó: Szent Toribio példájából merítsünk ösztönzést korunk kihívásainak megválaszolásához",
-      "lead": "Pietro Parolin bíboros államtitkár aláírásával Leó pápa táviratot küldött a Pápai Gergely Egyetemen december 4-én megrendezett tanulmányi nap alkalmából, amelyet Lima neves érseke személyének szenteltek. A Szentatya kiemelkedő lelkipásztorként méltatta a főpásztort, aki az Evangéliumot tette saját élete mintájává…",
+      "cim": "Folytassuk küldetésünket! – Születésnapi köszöntés díjátadóval és könyvbemutatóval Egerben",
+      "lead": "Közel 20 éve hagyomány, hogy december első napjaiban Ternyák Csaba egri érseket közösen köszöntik születésnapján a város papságának képviselői, a papnövendékek és az érsekség munkatársai. Az idei, december 4-én tartott ünnepélyen adta át a főpásztor az idei Pyrker-díjat, és bemutatták az egri bazilikáról készült…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Folytassuk küldetésünket! – Születésnapi köszöntés díjátadóval és könyvbemutatóval Egerben",
+          "url": "https://magyarkurir.hu/hirek/folytassuk-kuldetesunket-szuletesnapi-koszontes-dijatadoval-es-konyvbemutatoval-egerben"
+        }
+      ]
+    },
+    {
+      "cim": "Decemberi hitvallók",
+      "lead": "Gérecz Imre OSB liturgikus jegyzetét olvashatják.",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Decemberi hitvallók",
+          "url": "https://magyarkurir.hu/hirek/decemberi-hitvallok"
+        }
+      ]
+    },
+    {
+      "cim": "Te megbízol Istenben? – ezért ne ragaszkodj görcsösen a terveidhez",
+      "lead": "Ha tudjuk, hogy Isten terve jobb mint a miénk, miért félünk Neki mégis odaadni az akaratunkat? Ma a koszorúkon meggyújtott második gyertya fényénél egy olyan elmélkedésre hívunk, melynek befogadása alapjaiban változtathatja meg az életedet, hiszen ,,aki meg akarja találni életét, elveszíti; aki azonban elveszíti értem…",
+      "forrasok": [
+        {
+          "nev": "777",
+          "cim": "Te megbízol Istenben? – ezért ne ragaszkodj görcsösen a terveidhez",
+          "url": "https://777blog.hu/2026/12/06/te-megbizol-istenben-ezert-ne-ragaszkodj-gorcsosen-a-terveidhez/"
+        }
+      ]
+    },
+    {
+      "cim": "Mesterséges intelligencia, szabadság és gazdasági közjó – Az Acton Intézet nemzetközi konferenciája Rómában",
+      "lead": "XIV. Leó Magnifica humanitas kezdetű enciklikájának fényében a mesterséges intelligencia, az emberi szabadság és a gazdasági közjó kapcsolatáról rendezett nemzetközi konferenciát az Acton Intézet december 3-án a Pápai Lateráni Egyetemen. A Szentatya üzenetben köszöntötte a résztvevőket, hangsúlyozva, hogy a…",
       "forrasok": [
         {
           "nev": "Vatican News (magyar)",
-          "cim": "XIV. Leó: Szent Toribio példájából merítsünk ösztönzést korunk kihívásainak megválaszolásához",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-tavirat-gergely-egyetem-konferencia-szent-toribio-300.html"
+          "cim": "Mesterséges intelligencia, szabadság és gazdasági közjó – Az Acton Intézet nemzetközi konferenciája Rómában",
+          "url": "https://www.vaticannews.va/hu/egyhaz/news/2026-12/magnifica-humanitas-konferencia-acton-mi-szabadsag-kozjo.html"
         }
       ]
     },
     {
-      "cim": "Kottatárból a liturgiába – Új kiadványokat mutattak be a veszprémi egyházzene évszázados örökségéről",
-      "lead": "A Veszprémi Főegyházmegyei Könyvtár és Levéltár november 20-án, pénteken tartott könyvbemutatót a Kisszeminárium épületében, ahová az intézmény a veszprémi várnegyed megújulását követően költözött. Az alkalom középpontjában A veszprémi székesegyház 18–19. századi zenéje című kötet állt, amelynek első kiadása 2007-ben…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Kottatárból a liturgiába – Új kiadványokat mutattak be a veszprémi egyházzene évszázados örökségéről",
-          "url": "https://magyarkurir.hu/hirek/kottatarbol-liturgiaba-uj-kiadvanyokat-mutattak-be-veszpremi-egyhazzene-evszazados-oroksegerol"
-        }
-      ]
-    },
-    {
-      "cim": "XIV. Leó a katolikus tanárokhoz: Korunk kihívásai lehetőséget kínálnak az evangélium megmutatására",
-      "lead": "December 3-án, csütörtökön XIV. Leó pápa fogadta a Katolikus Tanárok Világszövetsége közgyűlésének résztvevőit. A Szentatya hangsúlyozta, napjaink társadalmi kihívásai egyre nagyobb követelményeket támasztanak a pedagógusokkal szemben. Arra buzdította őket, hogy a kihívásokra ne küldetésük akadályaiként, hanem az…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "XIV. Leó a katolikus tanárokhoz: Korunk kihívásai lehetőséget kínálnak az evangélium megmutatására",
-          "url": "https://magyarkurir.hu/hirek/xiv-leo-katolikus-tanarokhoz-korunk-kihivasai-lehetoseget-kinalnak-az-evangelium-megmutatasara"
-        }
-      ]
-    },
-    {
-      "cim": "Szívek, koponyák, csontok – a katolikus egyház legkülönlegesebb ereklyéi",
-      "lead": "Egy szent koponyája, egy másiknak a szíve, egy harmadiknak a csodás módon folyékonnyá váló vére – a katolikus egyház számos különleges ereklyét őriz, amelyek első pillantásra talán meglepőnek tűnhetnek, történeteik azonban mély hitről, áldozatvállalásról és Isten iránti szeretetről tanúskodnak. Sziénai Szent…",
+      "cim": "Készíts utat az Úrnak a belső puszta csendjében – Adventi ráhangoló",
+      "lead": "Advent második vasárnapján új lelki kísérővel folytatódik a Zarándok.ma Adventi ráhangoló lelkigyakorlata. Czupy Zsuzsanna Mária FMVD nővér, a Verbum Dei Missziós Testvéri Közösség tagja ezen a héten a belső megtisztulás, az elcsendesedés és az Istennel való személyes találkozás útjára hív bennünket. Míg advent első…",
       "forrasok": [
         {
           "nev": "Zarándok.ma",
-          "cim": "Szívek, koponyák, csontok – a katolikus egyház legkülönlegesebb ereklyéi",
-          "url": "https://zarandok.ma/ereklyek-katolikus-egyhaz-szivek-koponyak-csontok/"
+          "cim": "Készíts utat az Úrnak a belső puszta csendjében – Adventi ráhangoló",
+          "url": "https://zarandok.ma/keszits-utat-az-urnak-a-belso-puszta-csendjeben-adventi-rahangolo/"
         }
       ]
     },
     {
-      "cim": "Amikor a hit új látásmódot ajándékoz – Adventi ráhangoló",
-      "lead": "Az Istennel való találkozás nem feltétlenül a körülményeinket változtatja meg, hanem bennünket: ugyanazt a világot látjuk, mégis egészen másként. Advent első hetének péntekén Riesz Domonkos atya a hitből fakadó bizalomról, a személyes istenkapcsolatról és a hála életformáló erejéről elmélkedik. A mai evangéliumban (Mt…",
+      "cim": "340. nap: A Szentlélek ereje",
+      "lead": "Korszak: Az Egyház Ima Mennyei Atyánk, dicséret és dicsőség illeti a nevedet. Nagyon köszönjük ezt a napot. Nagyon köszönjük az ajándékot, amit Fiad személyében és a Szentlélek személyében adtál. Urunk, Istenünk, nagyon köszönjük a Szentlélek ajándékát. Ő adja nekünk az erőt, hogy így kiáltsunk: „Abba, Atya”. Ő az…",
       "forrasok": [
         {
           "nev": "Zarándok.ma",
-          "cim": "Amikor a hit új látásmódot ajándékoz – Adventi ráhangoló",
-          "url": "https://zarandok.ma/amikor-a-hit-uj-latasmodot-ajandekoz-adventi-rahangolo/"
+          "cim": "340. nap: A Szentlélek ereje",
+          "url": "https://zarandok.ma/340-nap-a-szentlelek-ereje/"
         }
       ]
     },
     {
-      "cim": "339. nap: Priszcilla és Aquila",
-      "lead": "Korszak: Az Egyház Ima Mennyei Atyánk, dicsőítünk és magasztalunk téged. Hálát adunk a te igédért. Köszönjük, hogy megosztod velünk bölcsességedet és hálát adunk ezekért az emberekért. Halljuk ezeknek az embereknek a történetét, akik a te igédet hirdetik, azoknak a történeteit, akik átadták neked az életüket, akiket…",
+      "cim": "Napi ráhangoló: Az örökkévalóság fényében készüljünk az Úr érkezésére",
+      "lead": "Advent 2. vasárnapja Iz 40,1-5.9-10; 2Pét 3,8-14; Mk 1,1-8 „Egy nap az Úrnál annyi, mint ezer év, és ezer év, mint egy nap. Az Úr nem késik ígéretével, ahogy egyesek gondolják. Türelemmel kezel bennünket, mert nem akarja, hogy bárki is elvesszen, hanem hogy mindnyájan megtérjenek a bűnbánatra.” Szent Péter apostol…",
       "forrasok": [
         {
           "nev": "Zarándok.ma",
-          "cim": "339. nap: Priszcilla és Aquila",
-          "url": "https://zarandok.ma/339-nap-priszcilla-es-aquila/"
+          "cim": "Napi ráhangoló: Az örökkévalóság fényében készüljünk az Úr érkezésére",
+          "url": "https://zarandok.ma/napi-rahangolo-az-orokkevalosag-fenyeben-keszuljunk-az-ur-erkezesere/"
         }
       ]
     }
   ],
   "nemzetkozi": [
     {
-      "cim": "Synods remove Patriarchs of Antioch of Syrians and of Cilicia of Armenians",
-      "lead": "Pope Leo XIV grants his assent to the decisions taken by the respective Synods of Bishops, following the procedures established by the motu proprio Mutua concordia, aimed at healing wounded communion. Read all",
+      "cim": "Pope approves ouster of 2 Eastern Rite patriarchs under new rule to remove problematic leaders",
+      "lead": "Pope Leo XIV approved the ouster of two Eastern Rite Catholic patriarchs who were removed by their fellow bishops under a new law Leo passed to make it easier to get rid of problematic church leaders.",
       "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "Synods remove Patriarchs of Antioch of Syrians and of Cilicia of Armenians",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-affirms-removal-patriarchs-antioch-armenians.html"
-        },
         {
           "nev": "National Catholic Reporter",
           "cim": "Pope approves ouster of 2 Eastern Rite patriarchs under new rule to remove problematic leaders",
@@ -151,13 +146,13 @@
       ]
     },
     {
-      "cim": "Concert with the Poor: Pope Leo thanks artists for gift of time",
-      "lead": "Meeting with promoters and artists involved with the Seventh Edition of the ‘Concert with the Poor,’ Pope Leo says the event “is a concrete way of celebrating Christmas, reaching out to those whom God Himself came first to seek. Time given in this way is never lost, because it is cherished by the Lord.” Read all",
+      "cim": "Jennifer Hudson to headline Concert with the Poor: ‘We all need hope'",
+      "lead": "The Vatican is set to host the 7th edition of its Concert with the Poor in the Paul VI Hall. This year, award-winning artist and actress Jennifer Hudson will perform, an opportunity she describes as important because “music is a way to bring hope and bring people together”. Read all",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Concert with the Poor: Pope Leo thanks artists for gift of time",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/concert-with-the-poor-pope-leo-thanks-artists-for-gift-of-time.html"
+          "cim": "Jennifer Hudson to headline Concert with the Poor: ‘We all need hope'",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/jennifer-hudson-to-headline-concert-with-poor-we-all-need-hope.html"
         },
         {
           "nev": "National Catholic Reporter",
@@ -167,18 +162,68 @@
       ]
     },
     {
-      "cim": "Synod Ecclesial Assembly rescheduled to early 2029",
-      "lead": "The General Secretariat of the Synod of Bishops announces that the Ecclesial Assembly has been rescheduled for January 24 to February 4, 2029, and will examine the fruits borne from the Synod on Synodality in recent years. Read all",
+      "cim": "Pope on war in Ukraine: No reason can justify violence against civilians",
+      "lead": "At the end of the Angelus prayer on Sunday, December 6, Pope Leo XIV renews his appeal for an end to the conflict in Ukraine and highlights the many civilians who have been killed due to attacks in recent days. He also appealed for an urgent humanitarian response in the Gaza Strip, where many have been affected by…",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Synod Ecclesial Assembly rescheduled to early 2029",
-          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/synod-synodality-ecclesial-assembly-january-february-2029.html"
-        },
+          "cim": "Pope on war in Ukraine: No reason can justify violence against civilians",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding.html"
+        }
+      ]
+    },
+    {
+      "cim": "Pope at Angelus: Jesus Christ is the beginning of a new story",
+      "lead": "Pope Leo XIV reflects on new beginnings at the Angelus for the Second Sunday of Advent. Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Pope at Angelus: Jesus Christ is the beginning of a new story",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-jesus-christ-is-the-beginning-of-a-new-story.html"
+        }
+      ]
+    },
+    {
+      "cim": "In Nazareth, Jesus' hometown, Christians prepare for Christmas and hope for a new Israeli government",
+      "lead": "For the tiny and dwindling Christian population in Israel, this Advent season is filled with hopeful expectation, not just for Christmas but for a new Israeli government that could better support and empower Arab communities like theirs.",
+      "forrasok": [
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "In Nazareth, Jesus' hometown, Christians prepare for Christmas and hope for a new Israeli government",
+          "url": "https://www.ncronline.org/news/nazareth-jesus-hometown-christians-prepare-christmas-and-hope-new-israeli-government"
+        }
+      ]
+    },
+    {
+      "cim": "‘Light amid a world of shadows’",
+      "lead": "The second week of Advent invites us to contemplate Our Lady’s maternal protection and the transformation of heart demanded by St John the Baptist",
+      "forrasok": [
         {
           "nev": "Catholic Herald",
-          "cim": "Synodal Assembly delayed from 2028 until early 2029",
-          "url": "https://thecatholicherald.com/article/synodal-assembly-delayed-from-2028-until-early-2029"
+          "cim": "‘Light amid a world of shadows’",
+          "url": "https://thecatholicherald.com/article/light-amid-a-world-of-shadows"
+        }
+      ]
+    },
+    {
+      "cim": "Bishop John Keenan diagnosed with prostate cancer and begins treatment",
+      "lead": "The Bishop of Paisley will resume some episcopal duties while preparing to undergo chemotherapy, which is expected to continue until Easter",
+      "forrasok": [
+        {
+          "nev": "Catholic Herald",
+          "cim": "Bishop John Keenan diagnosed with prostate cancer and begins treatment",
+          "url": "https://thecatholicherald.com/article/bishop-john-keenan-diagnosed-with-prostate-cancer-and-begins-treatment"
+        }
+      ]
+    },
+    {
+      "cim": "Concert with the Poor: Pope Leo thanks artists for gift of time",
+      "lead": "Meeting with promoters and artists involved with the Seventh Edition of the ‘Concert with the Poor,’ Pope Leo says the event “is a concrete way of celebrating Christmas, reaching out to those whom God Himself came first to seek. Time given in this way is never lost, because it is cherished by the Lord.” Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Concert with the Poor: Pope Leo thanks artists for gift of time",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/concert-with-the-poor-pope-leo-thanks-artists-for-gift-of-time.html"
         }
       ]
     },
@@ -201,61 +246,6 @@
           "nev": "Aleteia",
           "cim": "How did so many young men become martyrs?",
           "url": "https://aleteia.org/2026/12/05/how-did-so-many-young-men-become-martyrs/"
-        }
-      ]
-    },
-    {
-      "cim": "“Among the poor, you stop thinking about yourself”",
-      "lead": "“The poor have given me perseverance and joy. It’s still a mystery to me how some families survive. For the mothers who work in the quarry, I’m ready to go to the ends of the earth in search of justice. To Grosuplje, Hawaii, France, Italy … I’m not begging; I’m seeking justice for them. They work in the rain, in the…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "“Among the poor, you stop thinking about yourself”",
-          "url": "https://aleteia.org/2026/12/05/among-the-poor-you-stop-thinking-about-yourself/"
-        }
-      ]
-    },
-    {
-      "cim": "Do you put out shoes, stockings, boots, or nothing for St. Nick?",
-      "lead": "Many children around the world have been taught to put out either shoes, stockings, or boots on the eve of St. Nicholas’s feast day in hopes that he would leave a few little presents for them. It is a beloved tradition, one that honors the extraordinary saint behind it all. But where did it come from? And is any…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "Do you put out shoes, stockings, boots, or nothing for St. Nick?",
-          "url": "https://aleteia.org/2026/12/05/do-you-put-out-shoes-stockings-boots-or-nothing-for-st-nick/"
-        }
-      ]
-    },
-    {
-      "cim": "Lord's Day Reflection: Prepare a way for the Lord!",
-      "lead": "As the Church celebrates the Second Sunday of Advent, Fr. Luke Gregory, OFM, reflects on the theme: \"Prepare a way for the Lord!” Read all",
-      "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "Lord's Day Reflection: Prepare a way for the Lord!",
-          "url": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-second-sunday-advent.html"
-        }
-      ]
-    },
-    {
-      "cim": "NCR's favorite Advent resources",
-      "lead": "NCR readers and staff recommend the 20 best books for Advent and Christmas, plus a curated playlist for the season.",
-      "forrasok": [
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "NCR's favorite Advent resources",
-          "url": "https://www.ncronline.org/spirituality/ncrs-favorite-advent-resources"
-        }
-      ]
-    },
-    {
-      "cim": "What happens when contemplative nuns befriend a community of women on death row?",
-      "lead": "In his latest book, Redemption: Faith, Justice, and Sisterhood on Death Row, Lawrence Wright challenges us to examine our beliefs about capital punishment, justice and redemption.",
-      "forrasok": [
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "What happens when contemplative nuns befriend a community of women on death row?",
-          "url": "https://www.ncronline.org/culture/book-reviews/what-happens-when-contemplative-nuns-befriend-community-women-death-row"
         }
       ]
     }
