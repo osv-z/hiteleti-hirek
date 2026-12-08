@@ -1,129 +1,145 @@
 {
-  "datum": "2026-12-07",
-  "generalva": "2026-12-07T17:06+01:00",
+  "datum": "2026-12-08",
+  "generalva": "2026-12-08T16:51+01:00",
   "hazai": [
     {
-      "cim": "XIV. Leó pápa 2027 májusában Horvátországba és Szlovéniába látogat",
-      "lead": "A két ország államfőinek és egyházi vezetőinek meghívását elfogadva XIV. Leó pápa 2027. május 15. és 17. között apostoli utat tesz Horvátországban és Szlovéniában. A Szentszéki Sajtóközpont igazgatója, Matteo Bruni közleményben jelentette be, hogy a pápa hetedik apostoli útja során e két európai országba látogat.",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "XIV. Leó pápa 2027 májusában Horvátországba és Szlovéniába látogat",
-          "url": "https://magyarkurir.hu/hirek/xiv-leo-papa-2027-majusaban-horvatorszagba-es-szloveniaba-latogat"
-        },
-        {
-          "nev": "Vatican News (magyar)",
-          "cim": "XIV. Leó 2027 májusában Horvátországba és Szlovéniába látogat",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/szentszek-leo-papa-2027-majus-latogatas-horvatorszag-szlovenia.html"
-        }
-      ]
-    },
-    {
-      "cim": "Ha befogadjuk Jézust, aki egy új történet kezdete, megváltozik a világ – Leó pápa Úrangyala imája",
-      "lead": "Advent második vasárnapján, az Úrangyala elimádkozásakor mondott beszédében Leó pápa emlékeztetett rá, hogy minden ember szívében jelen van a béke, az igazságosság és a szeretet utáni vágyakozás. Az evangéliumi szakasz arra szólít, hogy készítsük elő az Úr útját, aki azért jön el, hogy aki befogadja őt, az…",
-      "forrasok": [
-        {
-          "nev": "Vatican News (magyar)",
-          "cim": "Ha befogadjuk Jézust, aki egy új történet kezdete, megváltozik a világ – Leó pápa Úrangyala imája",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-urangyala-december-6-jezus-befogadasa-megvaltozik-vilag.html"
-        },
-        {
-          "nev": "Zarándok.ma",
-          "cim": "Ha befogadjuk Jézust, aki egy új történet kezdete, megváltozik a világ – Leó pápa Úrangyala imája",
-          "url": "https://zarandok.ma/ha-befogadjuk-jezust-aki-egy-uj-tortenet-kezdete-megvaltozik-a-vilag-leo-papa-urangyala-imaja/"
-        }
-      ]
-    },
-    {
-      "cim": "Advent Máriával idén is – Kovács Zoltán mariológus elmélkedései Budapesten (II.)",
-      "lead": "Immár hagyománnyá vált, hogy a budapesti Szent István-bazilikában a négy adventi vasárnapon a 18 órakor kezdődő szentmiséket követően Kovács Zoltán mariológus, egyetemi tanár, az Esztergomi Hittudományi Főiskola tanára, a bazilika helyettes plébánosa tart elmélkedéseket. Az idei sorozat témája: az adventi koszorú…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Advent Máriával idén is – Kovács Zoltán mariológus elmélkedései Budapesten (II.)",
-          "url": "https://magyarkurir.hu/hirek/advent-mariaval-iden-is-kovacs-zoltan-mariologus-elmelkedesei-budapesten-ii"
-        }
-      ]
-    },
-    {
-      "cim": "Leó pápa homíliája: A megtérés mindenekelőtt adomány, Isten erőt ad ahhoz, amire hív",
-      "lead": "A Szentatya Advent második vasárnapján délután négy órakor lelkipásztori látogatást tett Róma a keleti peremvidékén fekvő Sant’Eligio, magyarul Szent Eligiusz plébánián, melynek keretében a közösség gyermekeivel, a betegekkel, idősekkel és a lelkipásztori tanács tagjaival találkozott. A szentmise homíliájában arra…",
-      "forrasok": [
-        {
-          "nev": "Vatican News (magyar)",
-          "cim": "Leó pápa homíliája: A megtérés mindenekelőtt adomány, Isten erőt ad ahhoz, amire hív",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-szent-eligiusz-plebania-latogatas-megteres-ero-lelek-segit.html"
-        }
-      ]
-    },
-    {
-      "cim": "Közös Szálak – Megnyílt a MOME és a Máltai Szeretetszolgálat közös kiállítása",
-      "lead": "A Magyar Máltai Szeretetszolgálat Batthyány téri központja udvarában nyílt meg a Moholy-Nagy Művészeti Egyetem hallgatóinak és az MMSZ pátyi Csilla Háza Integrált Intézménye lakóinak Közös Szálak című szabadtéri tárlata; a három installáció a szociális dizájn nyelvén beszél az összetartozásról. A kiállítás december…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Közös Szálak – Megnyílt a MOME és a Máltai Szeretetszolgálat közös kiállítása",
-          "url": "https://magyarkurir.hu/hirek/kozos-szalak-megnyilt-mome-es-maltai-szeretetszolgalat-kozos-kiallitasa"
-        }
-      ]
-    },
-    {
-      "cim": "2029 elejére halasztották a rendkívüli szinódusi közgyűlést",
-      "lead": "A Püspöki Szinódus Főtitkársága december 4-én közleményben jelentette be, hogy az eredetileg 2028 októberére tervezett rendkívüli szinódusi közgyűlést 2029. január 24-től február 4-ig tartják a Vatikánban. A találkozó alkalmat kínál a szinódusi úton megtett lépések áttekintésére, valamint az elmúlt években beérett…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "2029 elejére halasztották a rendkívüli szinódusi közgyűlést",
-          "url": "https://magyarkurir.hu/hirek/2029-elejere-halasztottak-rendkivuli-szinodusi-kozgyulest"
-        }
-      ]
-    },
-    {
-      "cim": "Mekkora hatalom, ha valaki önmaga felett tud uralkodni! – Lelkesítő",
-      "lead": "A Szentlélek gyümölcsei közül az önuralomról, más néven az önmegtagadásról elmélkedik Bartha Angéla szociális testvér a Lelkesítő idei utolsó adásában. A citrom példájával szemlélteti, hogy ami egyesek számára keserű lemondásnak tűnik, másoknak öröm és a lelki szabadság forrása lehet. Angéla testvér saját pedagógusi…",
+      "cim": "A Szeplőtelen Fogantatás nagy jel",
+      "lead": "1854. december 8-án IX. Pius pápa Ineffabilis Deus kezdetű enciklikájában hirdette ki Szűz Mária szeplőtelen fogantatásának dogmáját: Szűz Mária fogantatásának pillanatától „a mindenható Isten sajátos kegyelme és védelme folytán” mentes volt az áteredő bűntől. Néhány évvel később a pápa külön misét is rendelt erre a…",
       "forrasok": [
         {
           "nev": "Zarándok.ma",
-          "cim": "Mekkora hatalom, ha valaki önmaga felett tud uralkodni! – Lelkesítő",
-          "url": "https://zarandok.ma/mekkora-hatalom-ha-valaki-onmaga-felett-tud-uralkodni-lelkesito/"
+          "cim": "A Szeplőtelen Fogantatás nagy jel",
+          "url": "https://zarandok.ma/a-szeplotelen-fogantatas-nagy-jel/"
+        },
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "Leó pápa Úrangyala imája Szeplőtelen Fogantatás ünnepén: Bátran keressünk új utakat!",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-urangyala-szeplotelen-fogantatas-egeszen-szep-csoda-bator.html"
         }
       ]
     },
     {
-      "cim": "Isten álmomban megszólított – kapaszkodó a lelkileg szárazabb időkben",
-      "lead": "Kétség, aggodalom, csalódás, szomorúság. Ezekkel a szavakkal jellemezném az istenkapcsolatomat az elmúlt hónapokban. Azonban egy álmomban kapott jó tanács segítségével már tudom, ha törekszem arra, hogy közel legyek az Úrhoz, megmutatja miként munkálkodik az életemben. Az utóbbi időben az istenkapcsolatom elég viharos…",
+      "cim": "Életünk várakozás és találkozás – Szobrot állítottak Mester Margit Mária emlékére Tamásiban",
+      "lead": "A tamási katolikus közösség szobrot állított a város szülötte, Mester Margit Mária emlékére. Kontur András szobrászművész alkotását Felföldi László pécsi megyéspüspök áldotta meg a december 6-án, advent második vasárnapján ünnepelt szentmisét követően a Nagyboldogasszony-templom kertjében.",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Életünk várakozás és találkozás – Szobrot állítottak Mester Margit Mária emlékére Tamásiban",
+          "url": "https://magyarkurir.hu/hirek/eletunk-varakozas-es-talalkozas-szobrot-allitottak-mester-margit-maria-emlekere-tamasiban"
+        }
+      ]
+    },
+    {
+      "cim": "Leó pápa imája a Szeplőtelen Szűzanyához: Fogd meg kezünket és vezesd lépteinket!",
+      "lead": "December 8-án, a Boldogságos Szűz Mária Szeplőtelen Fogantatásának főünnepén Leó pápa a hagyományokhoz híven felkereste a római Spanyol tér mellett álló Mária-emlékművet, hogy virágokkal és imával rója le tiszteletét a Szűzanya előtt. A Szentatya Mária közbenjárását kérte az Egyházért, valamint a békére és…",
+      "forrasok": [
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "Leó pápa imája a Szeplőtelen Szűzanyához: Fogd meg kezünket és vezesd lépteinket!",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-szeplotelen-fogantatas-spanyol-ter-ima-szuz-mariahoz.html"
+        }
+      ]
+    },
+    {
+      "cim": "Életigenlő – Az emberi élet védelmének kérdéseiről rendeznek országos szakmai napot Szombathelyen",
+      "lead": "A Magyar Katolikus Püspöki Konferencia (MKPK) Családbizottsága és a Szombathelyi Egyházmegye közös szervezésében 2027. február 27-én, szombaton rendezik meg a VI. Országos Életvédő Napot a szombathelyi Martineum Felnőttképző Akadémián. Az Életigenlő címmel meghirdetett találkozóra minden, az életvédelem iránt…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Életigenlő – Az emberi élet védelmének kérdéseiről rendeznek országos szakmai napot Szombathelyen",
+          "url": "https://magyarkurir.hu/hirek/eletigenlo-az-emberi-elet-vedelmenek-kerdeseirol-rendeznek-orszagos-szakmai-napot-szombathelyen"
+        }
+      ]
+    },
+    {
+      "cim": "Gallagher érsek Budapesten: Mária arra emlékeztet, életünk értelme Istenhez kötődik",
+      "lead": "Paul Richard Gallagher érsek, a Szentszék államokkal és nemzetközi szervezetekkel fenntartott kapcsolatokért felelős titkára hivatalos látogatáson tartózkodik hazánkban Orbán Anita külügyminiszter meghívására. December 8-án, a Boldogságos Szűz Mária szeplőtelen fogantatása főünnepén Budapesten, a Szent…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Gallagher érsek Budapesten: Mária arra emlékeztet, életünk értelme Istenhez kötődik",
+          "url": "https://magyarkurir.hu/hirek/gallagher-ersek-budapesten-maria-arra-emlekeztet-eletunk-ertelme-istenhez-kotodik"
+        }
+      ]
+    },
+    {
+      "cim": "Leó pápa: bensőséges kapcsolat az Úrral, az Egyház igazi bölcsességével, missziós lélekkel",
+      "lead": "A Szentatya december 7-én hétfőn délelőtt fogadta a Kelemen-teremben a Skót, a Béda és az Ír pápai római kollégiumok elöljáróit és diákjait, akikhez társultak az írországi Szent Patrik és a Redemptoris Mater szemináriumok növendékei és tanárai. A mintegy kétszáz fős csoporthoz szólva Leó pápa fennállásuk jubileumaira…",
+      "forrasok": [
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "Leó pápa: bensőséges kapcsolat az Úrral, az Egyház igazi bölcsességével, missziós lélekkel",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-ir-skot-beda-kollegiumok-jubileum-ima-tanitas-misszio.html"
+        }
+      ]
+    },
+    {
+      "cim": "Húszezer ember jelenlétében avatták fel a Szent Péter téri betlehemet és karácsonyfát",
+      "lead": "December 7-én, hétfőn délután ünnepélyes keretek között avatták fel a vatikáni betlehemet és gyújtották fel a Szent Péter téri karácsonyfa fényeit. Idén négy gyermek kapcsolta fel a fényeket, közülük ketten olaszországi kórházak onkológiai osztályain részesülnek kezelésben. Az ünnepség különlegessége volt, hogy a…",
+      "forrasok": [
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "Húszezer ember jelenlétében avatták fel a Szent Péter téri betlehemet és karácsonyfát",
+          "url": "https://www.vaticannews.va/hu/vatikan/news/2026-12/vatikan-szent-peter-ter-karacsonyfa-betlehem-felavatasa-gyerekek.html"
+        }
+      ]
+    },
+    {
+      "cim": "Egyre többen térnek katolikus hitre Skandináviában – mi áll a megtérések hátterében?",
+      "lead": "Skandinávia katolikus egyháza példátlan növekedést tapasztal. Egyre többen fordulnak a hithez a régió erősen szekularizált kultúrájára reagálva – számolt be a folyamatról az OSV News. „Az egyház erősödik köszönhetően annak, hogy emelkedik a katolikus hitre áttérők száma” – magyarázta Ragnhild Aadland Høen, a Norvég…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "Egyre többen térnek katolikus hitre Skandináviában – mi áll a megtérések hátterében?",
+          "url": "https://zarandok.ma/skandinavia-katolikus-egyhaz-novekedes-megteres/"
+        }
+      ]
+    },
+    {
+      "cim": "„Bátran le lehet térdelni és oda lehet tenni a problémáinkat Isten és a Szűzanya elé” – Dolhai Attila a 777-nek",
+      "lead": "A múlt hét szombaton lezajlott TÉRdeplő férfiak rózsafüzérét Dolhai Attila színművész is imádkozta a Bazilikánál a fagypont közeli időben. Ehhez kapcsolódva válaszolt a 777 néhány kérdésére, megosztva saját élményeit Máriával, és a többi férfival mondott közös rózsafüzérről! Miért tartja fontosnak ezt a…",
       "forrasok": [
         {
           "nev": "777",
-          "cim": "Isten álmomban megszólított – kapaszkodó a lelkileg szárazabb időkben",
-          "url": "https://777blog.hu/2026/12/07/isten-almomban-megszolitott-kapaszkodo-a-lelkileg-szarazabb-idokben/"
+          "cim": "„Bátran le lehet térdelni és oda lehet tenni a problémáinkat Isten és a Szűzanya elé” – Dolhai Attila a 777-nek",
+          "url": "https://777blog.hu/2026/12/08/batran-le-lehet-terdelni-es-oda-lehet-tenni-a-problemainkat-isten-es-a-szuzanya-ele-dolhai-attila/"
         }
       ]
     },
     {
-      "cim": "Megrendezték Rómában a magyar kezdeményezésű szemináriumi labdarúgó kupát",
-      "lead": "2026.december 5-én Rómában rendezték meg a szemináriumok közötti labdarúgó kupát, amelynek szervezője a magyar alapítású Lega Mariana Francescana (Ferences Mária Liga) volt. A sportpasztorációs kezdeményezés célja az volt, hogy a labdarúgáson keresztül találkozási lehetőséget teremtsen a különböző egyházi intézmények…",
+      "cim": "Sürgősségi fogamzásgátló: a patikus lelkiismerete kontra a betegellátás kötelezettsége",
+      "lead": "A patikusok lelkiismereti okokból nem tagadhatják meg a sürgősségi fogamzásgátló kiadását – jelentette ki az egészségügyi miniszter a múlt héten. Vendégszerzőnk lapunknak – az indulatmentes párbeszéd jegyében – küldött írásában vitatja Hegedűs Zsolt érvelését, etikai és jogászi megfontolásokat tesz a lelkiismeret és a…",
       "forrasok": [
         {
-          "nev": "Vatican News (magyar)",
-          "cim": "Megrendezték Rómában a magyar kezdeményezésű szemináriumi labdarúgó kupát",
-          "url": "https://www.vaticannews.va/hu/egyhaz/news/2026-12/roma-szeminariumi-labdarugo-kupa-ferences-maria-liga-inditotta.html"
-        }
-      ]
-    },
-    {
-      "cim": "XIV. Leó fogadta a vatikáni karácsonyfa és betlehemi jelenet adományozóit: A betlehem és a karácsonyfa segít megőrizni közösségeink lelkét",
-      "lead": "December 7-én, hétfőn Leó pápa fogadta a Szent Péter téren felállított betlehem és karácsonyfa, valamint a VI. Pál teremben elhelyezett betlehemi jászol adományozóit. A Szentatya hangsúlyozta, hogy ezek nem pusztán díszítő vagy népművészeti elemek, hanem olyan keresztény jelképek, amelyek a Karácsony misztériumának…",
-      "forrasok": [
-        {
-          "nev": "Vatican News (magyar)",
-          "cim": "XIV. Leó fogadta a vatikáni karácsonyfa és betlehemi jelenet adományozóit: A betlehem és a karácsonyfa segít megőrizni közösségeink lelkét",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-vatikani-karacsonyfa-betlehemi-jelenet-adomanyozoi.html"
+          "nev": "Szemlélek",
+          "cim": "Sürgősségi fogamzásgátló: a patikus lelkiismerete kontra a betegellátás kötelezettsége",
+          "url": "https://szemlelek.net/surgossegi-fogamzasgatlo-a-patikus-lelkiismerete-kontra-a-betegellatas-kotelezettsege/"
         }
       ]
     }
   ],
   "nemzetkozi": [
+    {
+      "cim": "Pope: Nativity scene, Christmas tree “speak a different language”",
+      "lead": "Children pressed the button that set the lights of the Vatican Christmas tree aglow this evening in St. Peter’s Square. The Italian city of Gubbio, with its special link to St. Francis, was live-connected for the event and on the slopes of that city’s Mount Ingino, what is known as the world’s largest Christmas tree…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "Pope: Nativity scene, Christmas tree “speak a different language”",
+          "url": "https://aleteia.org/2026/12/07/pope-nativity-scene-christmas-tree-speak-a-different-language/"
+        },
+        {
+          "nev": "Vatican News",
+          "cim": "Nativity Scene and Christmas Tree inaugurated in St. Peter's Square",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/nativity-scene-christmas-tree-inaugurated-in-st-peter-square.html"
+        },
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "Pope Leo XIV explains the Christian symbolism behind the Christmas tree",
+          "url": "https://www.ncronline.org/vatican/pope-leo-xiv-explains-christian-symbolism-behind-christmas-tree"
+        }
+      ]
+    },
     {
       "cim": "2027 papal trip announced",
       "lead": "On December 7, 2026, the Holy See Press Office announced that Pope Leo XIV will visit Slovenia and Croatia from May 15 to 17, 2027. The Pontiff will visit these two small, historically Catholic nations of the Balkans, first going to Croatia from May 15 to 16 and then to Slovenia from May 16 to 17. Aleteia is…",
@@ -146,111 +162,110 @@
       ]
     },
     {
-      "cim": "The beginning of a new story: Pope’s thoughts",
-      "lead": "Here is Pope Leo XIV’s brief reflection on this Sunday’s Gospel, given before he led the faithful in the midday Angelus. ~ Dear brothers and sisters, happy Sunday! The word that opens the Gospel passage proclaimed in today’s Liturgy is “beginning”: “The beginning of the good news of Jesus Christ, the Son of God” (Mk…",
+      "cim": "The Miraculous Medal’s link to the Immaculate Conception",
+      "lead": "One of the most popular sacramentals of the Catholic Church in the last 200 years has been the Miraculous Medal, which includes a medallion of the Virgin Mary that is typically worn around the neck. Countless miracles have been attributed to the pious use of this sacramental and this has led to its current name: the…",
       "forrasok": [
         {
           "nev": "Aleteia",
-          "cim": "The beginning of a new story: Pope’s thoughts",
-          "url": "https://aleteia.org/2026/12/06/the-beginning-of-a-new-story-popes-thoughts/"
+          "cim": "The Miraculous Medal’s link to the Immaculate Conception",
+          "url": "https://aleteia.org/2026/12/08/the-miraculous-medals-link-to-the-immaculate-conception/"
         },
         {
-          "nev": "Vatican News",
-          "cim": "Pope at Angelus: Jesus Christ is the beginning of a new story",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-jesus-christ-is-the-beginning-of-a-new-story.html"
+          "nev": "Catholic Herald",
+          "cim": "The Immaculate Conception and the mystery of the Holy Trinity",
+          "url": "https://thecatholicherald.com/article/the-immaculate-conception-and-the-mystery-of-the-holy-trinity"
         }
       ]
     },
     {
-      "cim": "Pope on war in Ukraine: No reason can justify violence against civilians",
-      "lead": "At the end of the Angelus prayer on Sunday, December 6, Pope Leo XIV renews his appeal for an end to the conflict in Ukraine and highlights the many civilians who have been killed due to attacks in recent days. He also appealed for an urgent humanitarian response in the Gaza Strip, where many have been affected by…",
+      "cim": "Could Notre-Dame’s new windows survive the next election?",
+      "lead": "You might think that, after surviving more than 850 years of French history, a revolution, two world wars, and a devastating fire, Notre-Dame Cathedral would be entitled to a little peace and quiet. Not a chance. Its stained-glass windows have now found themselves caught up in French presidential politics. On Monday…",
       "forrasok": [
         {
-          "nev": "Vatican News",
-          "cim": "Pope on war in Ukraine: No reason can justify violence against civilians",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding.html"
+          "nev": "Aleteia",
+          "cim": "Could Notre-Dame’s new windows survive the next election?",
+          "url": "https://aleteia.org/2026/12/08/could-notre-dames-new-windows-survive-the-next-election/"
         },
         {
-          "nev": "Aleteia",
-          "cim": "Pope deplores suffering in Ukraine, Gaza",
-          "url": "https://aleteia.org/2026/12/06/pope-deplores-suffering-in-ukraine-gaza/"
+          "nev": "Catholic Herald",
+          "cim": "Notre-Dame unveils six controversial new stained-glass windows",
+          "url": "https://thecatholicherald.com/article/notre-dame-unveils-six-controversial-new-stained-glass-windows"
         }
       ]
     },
     {
-      "cim": "Vatican removes reference to kneeling for Communion being ‘divisive’",
-      "lead": "The original article from late October had garnered widespread criticism, as it appeared to contradict the Vatican’s own guidance on communicating",
+      "cim": "Pope at Angelus: God frees us from what dehumanizes us",
+      "lead": "In his Angelus message on the Solemnity of the Immaculate Conception, Pope Leo XIV highlights how the Virgin Mary’s “beauty” is that of a \"magnificent humanity\" and says this feast urges us to trust God’s plan for our life. Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Pope at Angelus: God frees us from what dehumanizes us",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-immaculate-conception-virgin-mary-solemnity.html"
+        },
+        {
+          "nev": "Catholic Herald",
+          "cim": "What Pope Leo XIV can learn from Leo the Great",
+          "url": "https://thecatholicherald.com/article/what-pope-leo-xiv-can-learn-from-leo-the-great"
+        }
+      ]
+    },
+    {
+      "cim": "US Army carries out Nidal Hasan’s execution at Fort Hood",
+      "lead": "The former Army major was sentenced to death for the 2009 Fort Hood shooting. Catholic leaders, including the Archbishop for the Military Services, had opposed the execution and urged Catholic personnel to seek exemption from participating",
       "forrasok": [
         {
           "nev": "Catholic Herald",
-          "cim": "Vatican removes reference to kneeling for Communion being ‘divisive’",
-          "url": "https://thecatholicherald.com/article/vatican-removes-reference-to-kneeling-for-communion-being-divisive"
-        }
-      ]
-    },
-    {
-      "cim": "Starting Seven: December 7, 2026",
-      "lead": "Welcome to Starting Seven, The Pillar’s daily newsletter.",
-      "forrasok": [
+          "cim": "US Army carries out Nidal Hasan’s execution at Fort Hood",
+          "url": "https://thecatholicherald.com/article/us-army-carries-out-nidal-hasan-s-execution-at-fort-hood"
+        },
         {
-          "nev": "The Pillar",
-          "cim": "Starting Seven: December 7, 2026",
-          "url": "https://www.pillarcatholic.com/p/starting-seven-december-7-2026"
+          "nev": "National Catholic Reporter",
+          "cim": "USCCB message after Fort Hood execution: 'Power over life and death belongs to God alone'",
+          "url": "https://www.ncronline.org/news/usccb-message-after-fort-hood-execution-power-over-life-and-death-belongs-god-alone"
         }
       ]
     },
     {
-      "cim": "Historic former convent to become new home of Pontifical Scots College",
-      "lead": "The historic college, founded in 1600, will move into a former convent in September 2027 after several years in temporary accommodation",
+      "cim": "AOC enters race for Schumer’s Senate seat, reshaping 2028 contest",
+      "lead": "The New York Democrat’s announcement rules out a potential presidential campaign and sets up a high-profile contest for the seat being vacated by the veteran Senate leader",
       "forrasok": [
         {
           "nev": "Catholic Herald",
-          "cim": "Historic former convent to become new home of Pontifical Scots College",
-          "url": "https://thecatholicherald.com/article/historic-former-convent-to-become-new-home-of-pontifical-scots-college"
+          "cim": "AOC enters race for Schumer’s Senate seat, reshaping 2028 contest",
+          "url": "https://thecatholicherald.com/article/aoc-enters-race-for-schumer-s-senate-seat-reshaping-2028-contest"
         }
       ]
     },
     {
-      "cim": "5 Places to visit in footsteps of Blessed Fulton Sheen",
-      "lead": "Blessed Fulton J. Sheen (1895–1979) was one of the most influential American Catholics of the 20th century. Recently beatified, he was a gifted preacher, theologian, and pioneering television personality. Through his popular program Life Is Worth Living, he brought the Gospel into millions of American homes. People of…",
+      "cim": "Archbishop Viganò reveals conditional episcopal consecration",
+      "lead": "The former Nuncio was conditionally consecrated by Bishop Williamson in Italy, during December 2022",
       "forrasok": [
         {
-          "nev": "Aleteia",
-          "cim": "5 Places to visit in footsteps of Blessed Fulton Sheen",
-          "url": "https://aleteia.org/2026/12/07/5-places-to-visit-in-footsteps-of-blessed-fulton-sheen/"
+          "nev": "Catholic Herald",
+          "cim": "Archbishop Viganò reveals conditional episcopal consecration",
+          "url": "https://thecatholicherald.com/article/archbishop-vigano-reveals-conditional-episcopal-consecration"
         }
       ]
     },
     {
-      "cim": "No one should feel alone in a parish, says Pope",
-      "lead": "Continuing with his Advent visits, Leo XIV went Sunday evening to the Rome parish of Sant’Eligio. In this eastern part of the city, which has suffered from isolation as a result of unplanned urbanization, the Holy Father met some 4,000 worshippers – who had come to attend Mass outdoors despite the cold – and called on…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "No one should feel alone in a parish, says Pope",
-          "url": "https://aleteia.org/2026/12/07/no-one-should-feel-alone-in-a-parish-says-pope/"
-        }
-      ]
-    },
-    {
-      "cim": "Discernment and service go hand in hand",
-      "lead": "Paulist priest Fr. Chris Derige Malano has a heart for service and – as many Paulists do – the spirit of discernment. Fr. Chris was born and raised in Hawaii, lived many years as a lay person exploring the world – including living abroad in France – and today is a priest at the Austin, Texas, parish of St. Austin…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "Discernment and service go hand in hand",
-          "url": "https://aleteia.org/2026/12/07/discernment-and-service-go-hand-in-hand/"
-        }
-      ]
-    },
-    {
-      "cim": "Pope to children: All of us must learn to work for peace",
-      "lead": "As part of his Church visits across the Diocese of Rome during Advent, Pope Leo XIV goes to the Parish of Sant’Eligio in the east of the city and meets with the children, the elderly, and more, and celebrates Mass with the community. Read all",
+      "cim": "Gaza: Fr. Romanelli appeals for help in face of Gaza flood emergency",
+      "lead": "Heavy rains are worsening the ongoing humanitarian crisis in the Gaza Strip. The parish priest of Holy Family Church echoes Pope Leo's recent appeal for an urgent humanitarian response as winter rains and sewage overflow are overwhelming tents sheltering the people. Read all",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Pope to children: All of us must learn to work for peace",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-rome-parish-advent-young-people-council-peace-elderly.html"
+          "cim": "Gaza: Fr. Romanelli appeals for help in face of Gaza flood emergency",
+          "url": "https://www.vaticannews.va/en/church/news/2026-12/gaza-fr-romanelli-appeals-help-gaza-flood-emergency.html"
+        }
+      ]
+    },
+    {
+      "cim": "Pope prays to Immaculate Virgin Mary: Watch over our journey and guide our steps",
+      "lead": "Pope Leo XIV continues the tradition of honouring the Blessed Virgin Mary on the Solemnity of the Immaculate Conception, praying that she might “watch over our journey, take us by the hand, and guide our steps.” Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Pope prays to Immaculate Virgin Mary: Watch over our journey and guide our steps",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-prays-to-mary-watch-over-our-journey-and-guide-our-steps.html"
         }
       ]
     }
