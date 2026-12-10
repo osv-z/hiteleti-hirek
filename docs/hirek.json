@@ -1,7 +1,55 @@
 {
-  "datum": "2026-12-09",
-  "generalva": "2026-12-09T19:19+01:00",
+  "datum": "2026-12-10",
+  "generalva": "2026-12-10T21:05+01:00",
   "hazai": [
+    {
+      "cim": "Parolin bíboros: Európa ereje a demokrácia és a szolidaritás alapelveiben rejlik",
+      "lead": "Pietro Parolin bíboros államtitkár december 9-én, szerdán a római LUMSA Egyetemen rendezett, az erő és a jog kapcsolatáról szóló konferencia alkalmával válaszolt az újságírók kérdéseire a közelmúltbeli európai választási eredményekről, valamint a béke és a háború kérdéséről. A bíboros elutasította azt a pesszimista…",
+      "forrasok": [
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "Parolin bíboros: Európa ereje a demokrácia és a szolidaritás alapelveiben rejlik",
+          "url": "https://www.vaticannews.va/hu/vatikan/news/2026-12/parolin-biboros-konferencia-lumsa-ero-jog-kapcsolatarol-beke.html"
+        },
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Parolin bíboros: Európa ereje a demokrácia és a szolidaritás alapelveiben rejlik",
+          "url": "https://magyarkurir.hu/hirek/parolin-biboros-europa-ereje-demokracia-es-szolidaritas-alapelveiben-rejlik"
+        }
+      ]
+    },
+    {
+      "cim": "XIV. Leó a püspökökhöz: A családok álljanak a lelkipásztori megújulás középpontjában",
+      "lead": "Tíz évvel az Amoris laetitia kezdetű apostoli buzdítás megjelenése után Leó pápa arra hívja a helyi egyházakat, hogy lelkipásztori terveik megújítása során merítsenek a családok tapasztalataiból. Arra ösztönzi a közösségeket, hogy házaséletük egész folyamán kísérjék a házaspárokat, és biztosítsák, hogy a családon…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "XIV. Leó a püspökökhöz: A családok álljanak a lelkipásztori megújulás középpontjában",
+          "url": "https://zarandok.ma/xiv-leo-csaladok-lelkipasztori-megujulas/"
+        },
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "XIV. Leó a püspökökhöz: A családok álljanak a lelkipásztori megújulás középpontjában",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-level-amoris-laetitia-10-evfordulo-talalkozo-jelentes.html"
+        }
+      ]
+    },
+    {
+      "cim": "XIV. Leó megtekintette a „100 betlehem a Vatikánban” című nemzetközi kiállítást",
+      "lead": "A Szeplőtelen Szűzanya előtt a Piazza di Spagnán tartott tiszteletadásról a Vatikánba visszatérve Leó pápa december 8-án, kedden ellátogatott a Szent Péter téri oszlopcsarnok alatt megrendezett „100 betlehem a Vatikánban” című nemzetközi kiállításra. A Szentatya rögtönzött köszöntőjében a reményre és a béke építésére…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "XIV. Leó megtekintette a „100 betlehem a Vatikánban” című nemzetközi kiállítást",
+          "url": "https://magyarkurir.hu/hirek/xiv-leo-megtekintette-100-betlehem-vatikanban-cimu-nemzetkozi-kiallitast"
+        },
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "XIV. Leó megtekintette a „100 betlehem a Vatikánban” című nemzetközi kiállítást: Istennel valóban megváltozhat a világ",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-beszed-100-betlehem-a-vatikanban-nemzetkozi-kiallitas.html"
+        }
+      ]
+    },
     {
       "cim": "Leó pápa katekézise a püspöki szolgálatról: közös felelősségük kiterjed az egyetemes egyházra",
       "lead": "December 9-én a VI. Pál teremben tartotta XIV. Leó pápa általános kihallgatását. A II. Vatikáni Zsinat dokumentumait elemző sorozatában a Szentatya ezúttal a püspöki szolgálat sajátos jegyeit vizsgálta, főként a Christus Dominus kezdetű dekrétum alapján, mely a püspökök lelkipásztori küldetéséről szól az Egyházban…",
@@ -19,166 +67,113 @@
       ]
     },
     {
-      "cim": "Húszezer ember jelenlétében avatták fel a Szent Péter téri betlehemet és karácsonyfát",
-      "lead": "Ünnepélyes keretek között avatták fel a vatikáni betlehemet december 7-én délután. Idén négy gyermek kapcsolta fel a a Szent Péter téri karácsonyfa fényeit, akik közül ketten olaszországi kórházak onkológiai osztályain részesülnek kezelésben. XIV. Leó pápa délelőtt fogadta a betlehem és a karácsonyfa adományozóit is.",
+      "cim": "Egy nap vele – Ifjúsági lelkigyakorlatot és 24 órás szentségimádást tartottak Angyalföldön",
+      "lead": "December 4-én 16 órától másnap 16 óráig Egy nap vele címmel 24 órás szentségimádást és ifjúsági lelkigyakorlatot tartottak a budapest-angyalföldi Szent Mihály-plébánia imaszobájában. Az önkéntes fiatalok, az Esztergom-Budapesti Főegyházmegye Ifjúsági Irodája és a plébánia együttműködésével megvalósult programon…",
       "forrasok": [
         {
           "nev": "Magyar Kurír",
-          "cim": "Húszezer ember jelenlétében avatták fel a Szent Péter téri betlehemet és karácsonyfát",
-          "url": "https://magyarkurir.hu/hirek/huszezer-ember-jelenleteben-avattak-fel-szent-peter-teri-betlehemet-es-karacsonyfat"
-        },
-        {
-          "nev": "Vatican News (magyar)",
-          "cim": "Húszezer ember jelenlétében avatták fel a Szent Péter téri betlehemet és karácsonyfát",
-          "url": "https://www.vaticannews.va/hu/vatikan/news/2026-12/vatikan-szent-peter-ter-karacsonyfa-betlehem-felavatasa-gyerekek.html"
+          "cim": "Egy nap vele – Ifjúsági lelkigyakorlatot és 24 órás szentségimádást tartottak Angyalföldön",
+          "url": "https://magyarkurir.hu/hirek/egy-nap-vele-ifjusagi-lelkigyakorlatot-es-24-oras-szentsegimadast-tartottak-angyalfoldon"
         }
       ]
     },
     {
-      "cim": "A Szeplőtelen Fogantatás nagy jel",
-      "lead": "1854. december 8-án IX. Pius pápa Ineffabilis Deus kezdetű enciklikájában hirdette ki Szűz Mária szeplőtelen fogantatásának dogmáját: Szűz Mária fogantatásának pillanatától „a mindenható Isten sajátos kegyelme és védelme folytán” mentes volt az áteredő bűntől. Néhány évvel később a pápa külön misét is rendelt erre a…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "A Szeplőtelen Fogantatás nagy jel",
-          "url": "https://zarandok.ma/a-szeplotelen-fogantatas-nagy-jel/"
-        },
-        {
-          "nev": "Vatican News (magyar)",
-          "cim": "Leó pápa Úrangyala imája Szeplőtelen Fogantatás ünnepén: Bátran keressünk új utakat!",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-urangyala-szeplotelen-fogantatas-egeszen-szep-csoda-bator.html"
-        }
-      ]
-    },
-    {
-      "cim": "Ízek, írások, szerzetesi vallomások – A bakonybéli monostor könyveit, borait mutatták be Budapesten",
-      "lead": "Könyvbemutatóval, filmvetítéssel, borkóstolóval várták az érdeklődőket a bakonybéli Szent Mauríciusz Monostor szerzetesei december 8-án Budapesten, a Kossuth Klubban.",
+      "cim": "Megjelent az Új Ember 2026. december 13-i száma",
+      "lead": "Az Új Ember 2026. december 13-i számát ajánljuk olvasóink figyelmébe, mely elérhető a templomokban, az újságárusoknál, illetve előfizethető szerkesztőségünk terjesztési osztályán.",
       "forrasok": [
         {
           "nev": "Magyar Kurír",
-          "cim": "Ízek, írások, szerzetesi vallomások – A bakonybéli monostor könyveit, borait mutatták be Budapesten",
-          "url": "https://magyarkurir.hu/hirek/izek-irasok-szerzetesi-vallomasok-bakonybeli-monostor-konyveit-borait-mutattak-be-budapesten"
+          "cim": "Megjelent az Új Ember 2026. december 13-i száma",
+          "url": "https://magyarkurir.hu/hirek/megjelent-az-uj-ember-2026-december-13-i-szama"
         }
       ]
     },
     {
-      "cim": "A harangok Pannonhalmára mennek – Megújul a főapátság történelmi harangállománya",
-      "lead": "A megőrzés, megmentés és teljessé tétel jegyében nagyszabású „tiszta hang”-projektbe kezdett a Pannonhalmi Főapátság hiányos és sérült harangállományának megújítása érdekében. December 8-án a monostor reprezentatív fogadótermében, a prelatúrán tartott sajtótájékoztató keretében mutatták be a hivatás évében…",
+      "cim": "Tolentino de Mendonça: Az idő felszabadítása – A Magyar Kurír új kötetének bemutatója",
+      "lead": "A Piarista Rend Magyar Tartománya és a Magyar Kurír közös kiadásában jelent meg José Tolentino de Mendonça portugál bíboros, író, költő Az idő felszabadítása – A lassúság kis teológiája című könyve. Az Új Ember kiadványok sorozat legújabb kötetének kulcsszavai a csend, a türelem, a várakozás s a hála. Igazi adventi…",
       "forrasok": [
         {
           "nev": "Magyar Kurír",
-          "cim": "A harangok Pannonhalmára mennek – Megújul a főapátság történelmi harangállománya",
-          "url": "https://magyarkurir.hu/hirek/a-harangok-pannonhalmara-mennek-megujul-foapatsag-tortenelmi-harangallomanya"
+          "cim": "Tolentino de Mendonça: Az idő felszabadítása – A Magyar Kurír új kötetének bemutatója",
+          "url": "https://magyarkurir.hu/hirek/tolentino-de-mendon-i-az-ido-felszabaditasa-i-magyar-kurir-uj-kotetenek-bemutatoja"
         }
       ]
     },
     {
-      "cim": "Három bibliai nő, három bátor igen – mit tanít nekünk Rut, Judit és Eszter advent idején?",
-      "lead": "Egyikük a szeretet mellett maradt akkor is, amikor bizonytalanná vált a jövője. Másikuk akkor mert cselekedni, amikor népét már megbénította a félelem. A harmadik saját biztonságát is kockára tette másokért. Rut, Judit és Eszter ószövetségi története kerül a Vatikán idei adventi elmélkedéseinek középpontjába. A három…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "Három bibliai nő, három bátor igen – mit tanít nekünk Rut, Judit és Eszter advent idején?",
-          "url": "https://zarandok.ma/bibliai-nok-rut-judit-eszter-advent/"
-        }
-      ]
-    },
-    {
-      "cim": "Brenner-napokat tartanak Pécsen a hivatás évének jegyében",
-      "lead": "Boldog Brenner János vértanú lelkipásztor emléke előtt tisztelegve december 10. és 15. között Brenner-napokat tartanak Pécsen. A hivatás évéhez kapcsolódóan a pécsi székesegyházi plébánia szervezésében szentségimádással, szentmisékkel és a vértanú ereklyéjével végzett fáklyás körmenettel emlékeznek az 1957-ben…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Brenner-napokat tartanak Pécsen a hivatás évének jegyében",
-          "url": "https://magyarkurir.hu/hirek/brenner-napokat-tartanak-pecsen-hivatas-evenek-jegyeben"
-        }
-      ]
-    },
-    {
-      "cim": "Parolin bíboros: Európa ereje a demokrácia és a szolidaritás alapelveiben rejlik",
-      "lead": "Pietro Parolin bíboros államtitkár december 9-én, szerdán a római LUMSA Egyetemen rendezett, az erő és a jog kapcsolatáról szóló konferencia alkalmával válaszolt az újságírók kérdéseire a közelmúltbeli európai választási eredményekről, valamint a béke és a háború kérdéséről. A bíboros elutasította azt a pesszimista…",
+      "cim": "Az öröm napjait kell élnünk – Molnár Tamás atya elmélkedése Advent harmadik vasárnapjára",
+      "lead": "Örömhírt vinni a szegényeknek, meggyógyítani a megtört szívűeket – micsoda nemes feladat! Olvasd el mindet",
       "forrasok": [
         {
           "nev": "Vatican News (magyar)",
-          "cim": "Parolin bíboros: Európa ereje a demokrácia és a szolidaritás alapelveiben rejlik",
-          "url": "https://www.vaticannews.va/hu/vatikan/news/2026-12/parolin-biboros-konferencia-lumsa-ero-jog-kapcsolatarol-beke.html"
+          "cim": "Az öröm napjait kell élnünk – Molnár Tamás atya elmélkedése Advent harmadik vasárnapjára",
+          "url": "https://www.vaticannews.va/hu/egyhaz/news/2026-12/molnar-tamas-atya-elmelkedes-advent-3-vasarnap-orom-napjai.html"
         }
       ]
     },
     {
-      "cim": "Magyar jezsuiták a nagyvilágban – Beszélgetés Sajgó Szabolcs atyával",
-      "lead": "Kínától Dél-Amerikáig, Afrikától Kanadán át Ausztráliáig a magyar jezsuiták évszázadokon keresztül jelentős szerepet vállaltak az evangélium hirdetésében, az oktatásban, a tudományos életben és a társadalmi szolgálatban. Közülük többen nemzetközi elismerést szereztek munkásságukkal, életművük azonban Magyarországon…",
+      "cim": "7 ige, amely segíthet egy nehéz napon",
+      "lead": "Vannak napok, amikor annyira elborítanak bennünket a nehézségek, hogy szinte nem látunk ki mögülük. Ilyenkor különösen szükségünk van néhány emlékeztetőre, amelyek segítenek újra Istenre emelni a tekintetünket. Olyan igazságokra, amelyek emlékeztetnek bennünket arra, hogy kicsoda Ő, milyen a jelleme, és mennyire…",
       "forrasok": [
         {
-          "nev": "Vatican News (magyar)",
-          "cim": "Magyar jezsuiták a nagyvilágban – Beszélgetés Sajgó Szabolcs atyával",
-          "url": "https://www.vaticannews.va/hu/egyhaz/news/2026-12/sajgo-szabolcs-sj-interju-magyar-jezsuitak-a-nagyvilagban.html"
+          "nev": "777",
+          "cim": "7 ige, amely segíthet egy nehéz napon",
+          "url": "https://777blog.hu/2026/12/10/7-ige-amely-segithet-egy-nehez-napon/"
         }
       ]
     },
     {
-      "cim": "XIV. Leó az UNIDROIT képviselőinek: A jogrendszerek összehangolása az egyetemes békét szolgálja",
-      "lead": "December 9-én, szerdán délelőtt Leó pápa az Apostoli Palota Kelemen termében fogadta a Magánjog Egységesítésének Nemzetközi Intézete (UNIDROIT) mintegy 95 fős küldöttségét, amely idén ünnepli alapításának századik évfordulóját. A Szentatya hangsúlyozta a természetjog tiszteletben tartásának fontosságát, valamint…",
+      "cim": "XIV. Leó a katolikus jogászokhoz: A jog ereje a gyengék védelmében mutatkozik meg",
+      "lead": "December 10-én, csütörtökön Leó pápa fogadta az Olasz Katolikus Jogászok Szövetsége országos tanulmányi konferenciájának résztvevőit. Beszédében hangsúlyozta, hogy a jog valódi ereje az általa kifejezett igazságból és igazságosságból fakad, és a szolgálatban nyilvánul meg. A Szentatya a mesterséges intelligencia…",
       "forrasok": [
         {
           "nev": "Vatican News (magyar)",
-          "cim": "XIV. Leó az UNIDROIT képviselőinek: A jogrendszerek összehangolása az egyetemes békét szolgálja",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-unidroit-kepviseloi-centenarium-termeszetjog-beke.html"
+          "cim": "XIV. Leó a katolikus jogászokhoz: A jog ereje a gyengék védelmében mutatkozik meg",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-olasz-katolikus-jogaszok-szovetsege-konferencia-ero-jog.html"
         }
       ]
     }
   ],
   "nemzetkozi": [
     {
-      "cim": "The Miraculous Medal’s link to the Immaculate Conception",
-      "lead": "One of the most popular sacramentals of the Catholic Church in the last 200 years has been the Miraculous Medal, which includes a medallion of the Virgin Mary that is typically worn around the neck. Countless miracles have been attributed to the pious use of this sacramental and this has led to its current name: the…",
+      "cim": "Pope Leo XIV’s prayer to the Immaculate Conception",
+      "lead": "On Tuesday, December 8, the Solemnity of the Immaculate Conception, Pope Leo XIV continued a papal tradition: He went to a square near Rome’s Spanish Steps to venerate the statue of the Immaculate Conception, bringing flowers and reading a prayer. The ceremony was solemn, full of hymns and prayers. Uniformed men…",
       "forrasok": [
         {
           "nev": "Aleteia",
-          "cim": "The Miraculous Medal’s link to the Immaculate Conception",
-          "url": "https://aleteia.org/2026/12/08/the-miraculous-medals-link-to-the-immaculate-conception/"
-        },
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "Pope Leo celebrates Immaculate Conception feast near Spanish Steps in Rome",
-          "url": "https://www.ncronline.org/vatican/pope-leo-celebrates-immaculate-conception-feast-near-spanish-steps-rome"
+          "cim": "Pope Leo XIV’s prayer to the Immaculate Conception",
+          "url": "https://aleteia.org/2026/12/10/pope-leo-xivs-prayer-to-the-immaculate-conception/"
         },
         {
           "nev": "Catholic Herald",
-          "cim": "IN PICTURES: Pope Leo XIV marks the feast of the Immaculate Conception",
-          "url": "https://thecatholicherald.com/article/in-pictures-leo-xiv-immaculate-conception-rome"
+          "cim": "White House hosts standing-room-only Mass for Feast of the Immaculate Conception",
+          "url": "https://thecatholicherald.com/article/white-house-hosts-standing-room-only-mass-for-feast-of-the-immaculate-conception"
         }
       ]
     },
     {
-      "cim": "Could Notre-Dame’s new windows survive the next election?",
-      "lead": "You might think that, after surviving more than 850 years of French history, a revolution, two world wars, and a devastating fire, Notre-Dame Cathedral would be entitled to a little peace and quiet. Not a chance. Its stained-glass windows have now found themselves caught up in French presidential politics. On Monday…",
+      "cim": "Irish priest charged with stealing €117,000 from diocesan funds",
+      "lead": "Fr Joe McGrath faces 61 charges relating to alleged withdrawals from a parish bank account in Co Westmeath between 2021 and 2024",
       "forrasok": [
         {
-          "nev": "Aleteia",
-          "cim": "Could Notre-Dame’s new windows survive the next election?",
-          "url": "https://aleteia.org/2026/12/08/could-notre-dames-new-windows-survive-the-next-election/"
-        },
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "Notre Dame's new stained-glass windows unveiled after years of controversy",
-          "url": "https://www.ncronline.org/news/notre-dames-new-stained-glass-windows-unveiled-after-years-controversy"
-        },
-        {
           "nev": "Catholic Herald",
-          "cim": "Notre-Dame unveils six controversial new stained-glass windows",
-          "url": "https://thecatholicherald.com/article/notre-dame-unveils-six-controversial-new-stained-glass-windows"
+          "cim": "Irish priest charged with stealing €117,000 from diocesan funds",
+          "url": "https://thecatholicherald.com/article/irish-priest-charged-with-stealing-117-000-from-diocesan-funds"
+        },
+        {
+          "nev": "The Pillar",
+          "cim": "Erie priest charged with rigging Corvette raffle",
+          "url": "https://www.pillarcatholic.com/p/erie-priest-charged-with-rigging"
         }
       ]
     },
     {
-      "cim": "Pope Leo entrusts bishops to St. Juan Diego’s prayers",
-      "lead": "At the general audience of this December 9, Pope Leo XIV considered Vatican II’s decree Christus Dominus, on the pastoral mission of bishops in the Church. The Holy Father noted how Christus Dominus presents the episcopal ministry “from a theological, sacramental, collegial and missionary perspective, within which the…",
+      "cim": "Pope Leo urges bishops to put families at heart of pastoral renewal",
+      "lead": "Ten years after Amoris Laetitia, Pope Leo XIV calls on local Churches to draw on families’ experiences as they renew their pastoral plans. He urges communities to support couples throughout married life and to ensure that people experiencing domestic violence can find protection and help. Read all",
       "forrasok": [
         {
-          "nev": "Aleteia",
-          "cim": "Pope Leo entrusts bishops to St. Juan Diego’s prayers",
-          "url": "https://aleteia.org/2026/12/09/pope-leo-entrusts-bishops-to-st-juan-diego/"
+          "nev": "Vatican News",
+          "cim": "Pope Leo urges bishops to put families at heart of pastoral renewal",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urges-bishops-to-put-families-at-the-heart-of-pastoral.html"
         },
         {
           "nev": "Catholic Herald",
@@ -188,84 +183,79 @@
       ]
     },
     {
-      "cim": "Pope at Angelus: God frees us from what dehumanizes us",
-      "lead": "In his Angelus message on the Solemnity of the Immaculate Conception, Pope Leo XIV highlights how the Virgin Mary’s “beauty” is that of a \"magnificent humanity\" and says this feast urges us to trust God’s plan for our life. Read all",
+      "cim": "Fear, outrage in Puerto Rico parish after armed ICE agents enter during confession",
+      "lead": "Parishioners were waiting in line for confession at San Antonio de Padua Catholic Church in Río Piedras, Puerto Rico, when armed agents entered. Weeks later, Mass attendance is down.",
       "forrasok": [
         {
-          "nev": "Vatican News",
-          "cim": "Pope at Angelus: God frees us from what dehumanizes us",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-immaculate-conception-virgin-mary-solemnity.html"
-        },
-        {
-          "nev": "Catholic Herald",
-          "cim": "What Pope Leo XIV can learn from Leo the Great",
-          "url": "https://thecatholicherald.com/article/what-pope-leo-xiv-can-learn-from-leo-the-great"
+          "nev": "National Catholic Reporter",
+          "cim": "Fear, outrage in Puerto Rico parish after armed ICE agents enter during confession",
+          "url": "https://www.ncronline.org/news/fear-outrage-puerto-rico-parish-after-armed-ice-agents-enter-during-confession"
         }
       ]
     },
     {
-      "cim": "Vatican Media and AF Films expand documentary partnership with ‘Investigating Jesus’",
-      "lead": "Following the Rome Film Festival premiere of PÉTROS ENÍ, Vatican Media and AF Films announce a second co-production, written by Andrea Tornielli and envisioned as a Hollywood star-led journey across the Holy Land. Read all",
+      "cim": "World's oldest Trappist monk, 103, reflects on a lifetime of seeking God",
+      "lead": "At age 103, Br. Frederic Collins is believed to be the world's oldest Trappist monk.",
       "forrasok": [
         {
-          "nev": "Vatican News",
-          "cim": "Vatican Media and AF Films expand documentary partnership with ‘Investigating Jesus’",
-          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/vatican-media-af-films-expand-documentary-partnership.html"
+          "nev": "National Catholic Reporter",
+          "cim": "World's oldest Trappist monk, 103, reflects on a lifetime of seeking God",
+          "url": "https://www.ncronline.org/news/worlds-oldest-trappist-monk-103-reflects-lifetime-seeking-god"
         }
       ]
     },
     {
-      "cim": "Pope to IOM: Migration is about people, not statistics",
-      "lead": "In a message to the International Organization for Migration (IOM) on the occasion of its 75th anniversary, Pope Leo XIV calls for the protection of the dignity of migrants, particularly children, stressing the importance of genuine integration and the right of every person to remain in their homeland in peace and…",
+      "cim": "Pope Leo XIV 'means business' in defending Holy Land Christians, Palestinian envoy says",
+      "lead": "The Palestinian ambassador to the Holy See praised Pope Leo XIV for closely following the plight of Christians in the Holy Land and said that the pontiff’s forceful condemnation of recent West Bank church arson attacks proves he \"means business.\"",
       "forrasok": [
         {
-          "nev": "Vatican News",
-          "cim": "Pope to IOM: Migration is about people, not statistics",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-75th-anniversary-migration-organization.html"
+          "nev": "National Catholic Reporter",
+          "cim": "Pope Leo XIV 'means business' in defending Holy Land Christians, Palestinian envoy says",
+          "url": "https://www.ncronline.org/news/pope-leo-xiv-means-business-defending-holy-land-christians-palestinian-envoy-says"
         }
       ]
     },
     {
-      "cim": "Starting Seven: December 9, 2026",
-      "lead": "Welcome to Starting Seven, The Pillar’s daily newsletter.",
+      "cim": "Archbishop welcomes move to repeal Karnataka anti-conversion law",
+      "lead": "Archbishop Peter Machado said the law was ‘vaguely worded and unjust’",
       "forrasok": [
         {
           "nev": "The Pillar",
-          "cim": "Starting Seven: December 9, 2026",
-          "url": "https://www.pillarcatholic.com/p/starting-seven-december-9-2026"
+          "cim": "Archbishop welcomes move to repeal Karnataka anti-conversion law",
+          "url": "https://www.pillarcatholic.com/p/archbishop-welcomes-move-to-repeal"
         }
       ]
     },
     {
-      "cim": "Several US bishops protest legal 'personhood' for AI, as tech titans offer human-centered AI principles",
-      "lead": "Several U.S. Catholic bishops have endorsed an open letter protesting efforts by the state of Delaware and the nation of Argentina to recognize companies operated by artificial intelligence agents.",
-      "forrasok": [
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "Several US bishops protest legal 'personhood' for AI, as tech titans offer human-centered AI principles",
-          "url": "https://www.ncronline.org/news/several-us-bishops-protest-legal-personhood-ai-tech-titans-offer-human-centered-ai-principles"
-        }
-      ]
-    },
-    {
-      "cim": "Academics, tech leaders explore AI benefits, risks on Notre Dame panel",
-      "lead": "Two OpenAI leaders joined Catholic scholars to discuss the benefits and risks of artificial intelligence Dec. 4 at the University of Notre Dame, which for years has been promoting discussion and research related to AI.",
-      "forrasok": [
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "Academics, tech leaders explore AI benefits, risks on Notre Dame panel",
-          "url": "https://www.ncronline.org/news/academics-tech-leaders-explore-ai-benefits-risks-notre-dame-panel"
-        }
-      ]
-    },
-    {
-      "cim": "Fr Paul Keane appointed rector of Venerable English College in Rome",
-      "lead": "The former Catholic chaplain to the University of Cambridge succeeds acting rector Fr Richard Marsden, having previously served as vice rector of St Mary’s College, Oscott",
+      "cim": "Eamonn Holmes, veteran broadcaster and former This Morning presenter, dies aged 67",
+      "lead": "The Belfast-born presenter spent more than 45 years in broadcasting, working for ITV, Sky News, the BBC and GB News. His family paid tribute to his humour, journalistic integrity and devotion to those he loved",
       "forrasok": [
         {
           "nev": "Catholic Herald",
-          "cim": "Fr Paul Keane appointed rector of Venerable English College in Rome",
-          "url": "https://thecatholicherald.com/article/fr-paul-keane-appointed-rector-of-venerable-english-college-in-rome"
+          "cim": "Eamonn Holmes, veteran broadcaster and former This Morning presenter, dies aged 67",
+          "url": "https://thecatholicherald.com/article/eamonn-holmes-veteran-broadcaster-and-former-this-morning-presenter-dies-aged-67"
+        }
+      ]
+    },
+    {
+      "cim": "Idaho mayor consecrates his city to the Immaculate Heart of Mary",
+      "lead": "Randy Westlund dedicated his public office and the citizens of Post Falls to the Virgin Mary on the Feast of the Immaculate Conception, calling on other leaders to return to God",
+      "forrasok": [
+        {
+          "nev": "Catholic Herald",
+          "cim": "Idaho mayor consecrates his city to the Immaculate Heart of Mary",
+          "url": "https://thecatholicherald.com/article/idaho-mayor-consecrates-his-city-to-the-immaculate-heart-of-mary"
+        }
+      ]
+    },
+    {
+      "cim": "Mark Wahlberg’s unusual solution to missing Sunday Mass",
+      "lead": "Most Catholics have probably faced the occasional challenge of finding a Sunday Mass while traveling. Perhaps the nearest church is miles away, the service is in an unfamiliar language, or the only available Mass starts at an hour when the kids are hopefully still asleep. But Mark Wahlberg recently revealed that he…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "Mark Wahlberg’s unusual solution to missing Sunday Mass",
+          "url": "https://aleteia.org/2026/12/10/mark-wahlbergs-unusual-solution-to-missing-sunday-mass/"
         }
       ]
     }
