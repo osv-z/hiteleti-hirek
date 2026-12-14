@@ -1,7 +1,39 @@
 {
-  "datum": "2026-12-13",
-  "generalva": "2026-12-13T20:27+01:00",
+  "datum": "2026-12-14",
+  "generalva": "2026-12-14T22:29+01:00",
   "hazai": [
+    {
+      "cim": "A csendben felismerni, mi jön Istentől – Adventi ráhangoló",
+      "lead": "Advent harmadik hetének hétfőjén Baán Izsák OSB, a bakonybéli Szent Mauríciusz Monostor perjele a lelki megkülönböztetés fontosságára és a csendben történő istenkeresésre irányítja figyelmünket. Vajon felismerjük-e mindennapjainkban, hogy mi az, ami Istentől érkezik, és mi az, ami pusztán emberi indíttatásból fakad? A…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "A csendben felismerni, mi jön Istentől – Adventi ráhangoló",
+          "url": "https://zarandok.ma/a-csendben-felismerni-mi-jon-istentol-adventi-rahangolo/"
+        },
+        {
+          "nev": "Magyar Kurír",
+          "cim": "„Ó, Istenem, szabadíts meg engem magamtól!” – Hivatások adventje a pesti ferenceseknél",
+          "url": "https://magyarkurir.hu/hirek/-o-istenem-szabadits-meg-engem-magamtol-hivatasok-adventje-pesti-ferenceseknel"
+        }
+      ]
+    },
+    {
+      "cim": "XIV. Leó pápa első bíborosi kinevezéseivel az egyetemes egyház sokféleségét tartotta szem előtt",
+      "lead": "Hét fővel nő a bíborosi kollégium – jelentette be vasárnap XIV. Leó pápa. Bíborosi rangra emelésüket 2027. február 22-én ünnepli az Egyház. A pápa első bíborosainak kiválasztásakor az egyetemes egyház sokféleségét tartotta szem előtt – írja Alexander Pitz és Christoph Arens elemzése alapján a német (KNA) és az osztrák…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "XIV. Leó pápa első bíborosi kinevezéseivel az egyetemes egyház sokféleségét tartotta szem előtt",
+          "url": "https://magyarkurir.hu/hirek/xiv-leo-papa-elso-biborosi-kinevezeseivel-az-egyetemes-egyhaz-sokfeleseget-tartotta-szem-elott"
+        },
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "XIV. Leó pápa bejelentette hét új bíboros kinevezését",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-bejelentes-het-uj-biboros-kinevezes-konzisztorium-februar.html"
+        }
+      ]
+    },
     {
       "cim": "Leó pápa: A keresztény örömöt a világ semmilyen sötétsége nem olthatja ki",
       "lead": "Legyünk tanúi Krisztus világosságának, amelyet a világ semmilyen valósága nem olthat ki. Váljunk fénysugarakká, hogy legyőzzük a világ sötétségét, osszuk meg örömünket a szenvedőkkel, a magányosokkal – buzdított rá XIV. Leó pápa advent harmadik, öröm vasárnapján, az Úrangyala elimádkozása előtt mondott beszédében. A…",
@@ -15,138 +47,149 @@
           "nev": "Vatican News (magyar)",
           "cim": "Keresztény szeretetünk öröme ragyogja be a világot – Leó pápa Úrangyala imája",
           "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-angelus-kereszteny-szeretet-orom-ragyogas-vilag-gaudete.html"
-        },
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Leó pápa vasárnap délben: Legyünk fénysugarak a világ sötétségében!",
-          "url": "https://magyarkurir.hu/hirek/leo-papa-vasarnap-delben-legyunk-fenysugarak-vilag-sotetsegeben"
         }
       ]
     },
     {
-      "cim": "Missziós jelleggel tanúskodjunk a katolikus hit szépségéről! – Leó pápa az olasz papoknak",
-      "lead": "A mai kihívásokkal szemben a leghatékonyabb válasz a hűség: hűség az Úr Jézushoz, a tőle kapott hivatáshoz, az Egyházhoz, benne a püspökhöz és a paptestvérekhez és különösen is Isten népéhez, a plébániai közösségekhez – áll Leó pápa beszéde középpontjában, melyet a 4000 olasz pap és 130 olasz püspök jelenlétében…",
+      "cim": "Leó pápa: Békesség azok lelkében születik, akik képesek elcsendesedni és elmélkedni",
+      "lead": "A Szentatya november 14-én hétfőn délben találkozott a Kelemen-teremben a Kultúra és Nevelés dikasztériuma által szervezett „A csend kulturális kézművesei és mesterei” találkozó kétszáz résztvevőjével. Az összejövetel a művészek, írók, költők, filozófusok és a vallási hagyományok képviselőinek azon képességét értékeli…",
       "forrasok": [
         {
           "nev": "Vatican News (magyar)",
-          "cim": "Missziós jelleggel tanúskodjunk a katolikus hit szépségéről! – Leó pápa az olasz papoknak",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-olasz-papok-puspokok-misszio-szinodalis-ut-ima-hit.html"
-        },
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Tanúskodjunk a katolikus hit szépségéről! – Leó pápa beszéde az olasz papokhoz",
-          "url": "https://magyarkurir.hu/hirek/tanuskodjunk-katolikus-hit-szepsegerol-leo-papa-beszede-az-olasz-papokhoz"
+          "cim": "Leó pápa: Békesség azok lelkében születik, akik képesek elcsendesedni és elmélkedni",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-csend-talalkozo-beszed-beke-jezus-zaj-muvesz-alkoto.html"
         }
       ]
     },
     {
-      "cim": "Szent Mihály arkangyal imájával kezdte karácsonyi nagykoncertjét Ákos",
-      "lead": "Nem a megszokott koncertfelütéssel, hanem a gonosz elleni lelki küzdelem egyik legismertebb katolikus imádságával vette kezdetét Ákos december 12-i, Karácsony című nagykoncertje a Papp László Budapest Sportarénában. A népszerű előadóművész ezzel már az este első pillanataiban egyértelművé tette annak keresztény…",
+      "cim": "Az embernek jó, ha másokért él – Interjú Martos Levente Balázs püspökkel a hivatás éve kezdetén",
+      "lead": "A Magyar Katolikus Püspöki Konferencia (MKPK) a tavaszi ülésén hirdette meg a hivatás évét, amely Boldog Brenner János emléknapjához kapcsolódóan vette kezdetét a december 12–13-i hétvégén Rábakethelyen és Szombathelyen. Martos Levente Balázs püspökkel, az MKPK Hivatásgondozó Bizottságának elnökével, a Központi…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Az embernek jó, ha másokért él – Interjú Martos Levente Balázs püspökkel a hivatás éve kezdetén",
+          "url": "https://magyarkurir.hu/hirek/az-embernek-jo-ha-masokert-el"
+        }
+      ]
+    },
+    {
+      "cim": "Advent Máriával idén is – Kovács Zoltán mariológus elmélkedései advent vasárnapjain Budapesten",
+      "lead": "Immár hagyománnyá vált, hogy a budapesti Szent István-bazilikában a négy adventi vasárnapon a 18 órakor kezdődő szentmiséket követően Kovács Zoltán mariológus, egyetemi tanár, az Esztergomi Hittudományi Főiskola tanára, a bazilika helyettes plébánosa tart elmélkedéseket. Az idei sorozat témája: Az adventi koszorú…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Advent Máriával idén is – Kovács Zoltán mariológus elmélkedései advent vasárnapjain Budapesten",
+          "url": "https://magyarkurir.hu/hirek/advent-mariaval-iden-is-kovacs-zoltan-mariologus-elmelkedesei-advent-vasarnapjain-budapesten-160738"
+        }
+      ]
+    },
+    {
+      "cim": "A napkeleti bölcsek történetével érkezik A kiválasztottak karácsonyi különkiadása",
+      "lead": "December közepén mutatják be a The Chosen (A kiválasztottak) karácsonyi trilógiájának harmadik részét, amely ezúttal a napkeleti bölcsek szemszögéből idézi fel Jézus születésének történetét. A The Chosen: The Three Kings című különkiadás december 15-től a sorozat hivatalos alkalmazásában és weboldalán is elérhető…",
       "forrasok": [
         {
           "nev": "Zarándok.ma",
-          "cim": "Szent Mihály arkangyal imájával kezdte karácsonyi nagykoncertjét Ákos",
-          "url": "https://zarandok.ma/szent-mihaly-arkangyal-imajaval-kezdte-karacsonyi-nagykoncertjet-akos/"
+          "cim": "A napkeleti bölcsek történetével érkezik A kiválasztottak karácsonyi különkiadása",
+          "url": "https://zarandok.ma/a-kivalasztottak-karacsony-napkeleti-bolcsek/"
         }
       ]
     },
     {
-      "cim": "A szerbiai robbanássorozat károsultjainak megsegítésére indít gyűjtést a Katolikus Karitász",
-      "lead": "December 12-én nagy erejű robbanássorozat rázta meg a Belgrád közelében fekvő Barič települést. A Prva Iskra robbanóanyaggyárban történt katasztrófa legalább tizenegy ember életét követelte, több mint ezerhétszázan megsérültek. A környező lakóépületek súlyosan megrongálódtak. A Katolikus Karitász szolidaritása jeléül…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "A szerbiai robbanássorozat károsultjainak megsegítésére indít gyűjtést a Katolikus Karitász",
-          "url": "https://magyarkurir.hu/hirek/a-szerbiai-robbanassorozat-karosultjainak-megsegitesere-indit-gyujtest-katolikus-karitasz"
-        }
-      ]
-    },
-    {
-      "cim": "Romanelli gázai plébános: A szennyezett víz mindent tönkretesz, rengeteg segélyre lenne szükség",
-      "lead": "A rossz időjárás tovább súlyosbítja a Gázai övezetben kialakult humanitárius válságot. A Szent Család-templom plébánosa megismétli a pápa december 6-i, vasárnapi felhívását, amelyben sürgős humanitárius segítségnyújtást sürgetett: a téli esőzések és a szennyvíz elárasztják a sátrakat.",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Romanelli gázai plébános: A szennyezett víz mindent tönkretesz, rengeteg segélyre lenne szükség",
-          "url": "https://magyarkurir.hu/hirek/romanelli-gazai-plebanos-szennyezett-viz-mindent-tonkretesz-rengeteg-segelyre-lenne-szukseg"
-        }
-      ]
-    },
-    {
-      "cim": "Ma még a türelmes kegyelmi időben élünk – Zsódi Viktor SchP adventi triduuma (3. rész)",
-      "lead": "Advent harmadik vasárnapján, december 13-án folytatódott Zsódi Viktor piarista tartományfőnök adventi szentbeszédsorozata Budapesten, a Horváth Mihály téri Szent József-templomban.",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Ma még a türelmes kegyelmi időben élünk – Zsódi Viktor SchP adventi triduuma (3. rész)",
-          "url": "https://magyarkurir.hu/hirek/ma-meg-turelmes-kegyelmi-idoben-elunk-zsodi-viktor-schp-adventi-triduuma-3-resz"
-        }
-      ]
-    },
-    {
-      "cim": "A bicebóca kecskegida – Amikor a legnagyobb fájdalomban találunk rá Isten szeretetére",
-      "lead": "Néhány éve örökbe fogadtam egy testi hibás kis kecskegidát, aki nem tudott a hátsó lábára állni. Az anyja elhagyta őt. Ha bekerült volna a nyájba, az biztosan a gyors halálát jelentette volna: agyontaposták vagy éhen halt volna, esetleg belehal a bánatba. Így hát befogadtam őt, etettem, masszíroztam, ápolgattam. És…",
+      "cim": "„A bízó szenvedés a legnagyobb tett” – hogyan találhatunk értelmet a fájdalomban?",
+      "lead": "A kereszt tudománya – ez a címe annak a könyvnek, amelyet Edith Stein kármelita apáca (szerzetesi néven: Keresztes Szent Terézia Benedikta), filozófus utolsó műveként hagyott az utókorra. A mű Keresztes Szent János egyháztanító, a nagy spanyol misztikus világát térképezi föl, akinek emléknapját halála napján, december…",
       "forrasok": [
         {
           "nev": "Zarándok.ma",
-          "cim": "A bicebóca kecskegida – Amikor a legnagyobb fájdalomban találunk rá Isten szeretetére",
-          "url": "https://zarandok.ma/a-biceboca-kecskegida/"
+          "cim": "„A bízó szenvedés a legnagyobb tett” – hogyan találhatunk értelmet a fájdalomban?",
+          "url": "https://zarandok.ma/edith-stein-keresztes-szent-janos-a-bizo-szenvedes/"
         }
       ]
     },
     {
-      "cim": "A Szentatya a Guadalupei Szűzanya ünnepén telefonon beszélt Mexikó elnökével",
-      "lead": "A Szentszék Sajtóirodájának közleménye szerint december 12-én szombaton délután XIV. Leó pápa és Mexikó elnöke között telefonbeszélgetésre került sor. Mint ismeretes, Leó pápa szombaton délelőtt Róma Guadalupei Miasszonyunk plébániatemplomában spanyol nyelvű szentmisét mutatott be a helyi közösség és a római…",
+      "cim": "A hithez való hűség közös öröksége – Márton Áron püspökre emlékeztek Máriapócson",
+      "lead": "Tiszteletreméltó Márton Áron püspök születésének 130. évfordulója alkalmából meghirdetett emlékévhez kapcsolódva kétnapos egyháztörténeti konferenciát rendeztek december 10–11-én Máriapócson.",
       "forrasok": [
         {
-          "nev": "Vatican News (magyar)",
-          "cim": "A Szentatya a Guadalupei Szűzanya ünnepén telefonon beszélt Mexikó elnökével",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-gaudalupei-szuzanya-mexiko-elnok-telefonbeszelgetes.html"
+          "nev": "Magyar Kurír",
+          "cim": "A hithez való hűség közös öröksége – Márton Áron püspökre emlékeztek Máriapócson",
+          "url": "https://magyarkurir.hu/hirek/a-hithez-valo-huseg-kozos-oroksege-marton-aron-puspokre-emlekeztek-mariapocson"
         }
       ]
     },
     {
-      "cim": "XIV. Leó pápa bejelentette hét új bíboros kinevezését",
-      "lead": "A Szentatya a vasárnapi Úrangyala imádság végén bejelentette, hogy hét új bíborost nevezett ki a Bíborosi Kollégium leendő tagjai közé Filippo Iannone, Laurent Ulrich, José Manuel Imbamba, Richard Charles Moth, Dražen Kutleša, Ronald Hicks és Tesfaye Tadesse Gebresilasie érsekek személyében. Egy kúriai érsek neve…",
+      "cim": "Amikor valaki, akit szeretsz, már nem jár templomba",
+      "lead": "Feleségemmel annak idején társszerzőként közreműködtünk a „Hogyan tartsuk meg gyermekeinket a katolikus hitben?” című könyv megírásában. Nem sokkal a megjelenés előtt legidősebb fiunk, Charles hosszú hajjal és testékszerekkel tért haza egy nyári művészeti táborból. Aznap este vacsora közben felállt, és kijelentette…",
       "forrasok": [
         {
-          "nev": "Vatican News (magyar)",
-          "cim": "XIV. Leó pápa bejelentette hét új bíboros kinevezését",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-bejelentes-het-uj-biboros-kinevezes-konzisztorium-februar.html"
-        }
-      ]
-    },
-    {
-      "cim": "Leó pápa imái és köszöntései az Úrangyala elimádkozása után",
-      "lead": "A pápa mindenekelőtt imáiról biztosította Latin-Amerika és a Karib-térség időjárási jelenségei által sújtott lakosságot, valamint kérte az Urat, hogy vigasztalja meg a belgrádi robbanás áldozatainak hozzátartozóit, sebesültjeit. Köszöntötte a római gyermekeket és megáldotta Kis Jézus szobraikat. Olvasd el mindet",
-      "forrasok": [
-        {
-          "nev": "Vatican News (magyar)",
-          "cim": "Leó pápa imái és köszöntései az Úrangyala elimádkozása után",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-urangyala-koszontes-coldiretti-guadalupe-szuzanya-karacsony.html"
+          "nev": "Zarándok.ma",
+          "cim": "Amikor valaki, akit szeretsz, már nem jár templomba",
+          "url": "https://zarandok.ma/amikor-valaki-akit-szeretsz-mar-nem-jar-templomba/"
         }
       ]
     }
   ],
   "nemzetkozi": [
     {
-      "cim": "There’s a(nother) shrine to Our Lady of Guadalupe",
-      "lead": "Not everyone can make a pilgrimage to the Shrine of Our Lady of Guadalupe in Mexico, where the original tilma given to St. Juan Diego by Mary is housed. This feast day, Pope Leo is visiting the Mexican church in Rome to celebrate. And while the Shrine in Mexico is celebrating a Jubilee this year, there are a number of…",
+      "cim": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
+      "lead": "The Supreme Court on Monday allowed laws requiring public schools to display the Ten Commandments in classrooms in Texas and Louisiana to stay in place.",
+      "forrasok": [
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
+          "url": "https://www.ncronline.org/news/supreme-court-rebuffs-challenges-laws-2-states-requiring-ten-commandments-public-schools"
+        },
+        {
+          "nev": "Catholic Herald",
+          "cim": "Supreme Court refuses to hear challenges to school Ten Commandments displays",
+          "url": "https://thecatholicherald.com/article/supreme-court-refuses-to-hear-challenges-to-school-ten-commandments-displays"
+        }
+      ]
+    },
+    {
+      "cim": "NY archbishop among 7 new cardinals",
+      "lead": "While Pope Leo had thus far said there was no hurry to name more cardinals, this December 13, the wait is over and he has announced the first group of “red hats” of his pontificate. This will bring the number of voting-age cardinals to 122, as one current voter will turn 80 before the new group is incorporated. There…",
       "forrasok": [
         {
           "nev": "Aleteia",
-          "cim": "There’s a(nother) shrine to Our Lady of Guadalupe",
-          "url": "https://aleteia.org/2026/12/12/theres-another-shrine-to-our-lady-of-guadalupe/"
+          "cim": "NY archbishop among 7 new cardinals",
+          "url": "https://aleteia.org/2026/12/13/ny-archbishop-among-7-new-cardinals/"
+        },
+        {
+          "nev": "The Pillar",
+          "cim": "Why Angolan archbishop is surprise pick for cardinal, in more than one way",
+          "url": "https://www.pillarcatholic.com/p/why-angolan-archbishop-is-surprise"
+        }
+      ]
+    },
+    {
+      "cim": "What unites Pope Leo and the Clooneys?",
+      "lead": "George and Amal Clooney were among the famous faces welcomed to the Vatican by Pope Leo on December 11. Alongside musicians and performers including Susan Sarandon, Joan Baez, and Barbra Streisand, the couple had come to Rome for events connected with the Vatican’s annual Christmas concert. Naturally, the photographs…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "What unites Pope Leo and the Clooneys?",
+          "url": "https://aleteia.org/2026/12/14/what-unites-pope-leo-and-the-clooneys/"
         },
         {
           "nev": "Vatican News",
-          "cim": "Our Lady of Guadalupe: Pope speaks by phone with President of Mexico",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/our-lady-of-guadalupe-pope-speaks-by-phone-president-mexico.html"
+          "cim": "Pope at Mass: In frenzy of daily life, we risk losing sight of what truly matters",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mass-rome-parish-saint-lucy.html"
+        }
+      ]
+    },
+    {
+      "cim": "American to represent Pope in Australia",
+      "lead": "Archbishop Charles John Brown was appointed Apostolic Nuncio to Australia by Pope Leo XIV, the Holy See Press Office announced on December 13, 2026. This diplomat, who has had an unconventional career path, previously served as Apostolic Nuncio to the Philippines. Bishop Charles John Brown, 67, was born in New York…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "American to represent Pope in Australia",
+          "url": "https://aleteia.org/2026/12/14/american-to-represent-pope-in-australia/"
         },
         {
-          "nev": "National Catholic Reporter",
-          "cim": "Basilica of Our Lady of Guadalupe celebrates 50 years",
-          "url": "https://www.ncronline.org/culture/basilica-our-lady-guadalupe-celebrates-50-years"
+          "nev": "Vatican News",
+          "cim": "Pope prays for victims of floods in Latin America, blast in Serbia",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-appeal-serbia-latin-america-floods.html"
         }
       ]
     },
@@ -167,28 +210,12 @@
       ]
     },
     {
-      "cim": "NY archbishop among 7 new cardinals",
-      "lead": "While Pope Leo had thus far said there was no hurry to name more cardinals, this December 13, the wait is over and he has announced the first group of “red hats” of his pontificate. This will bring the number of voting-age cardinals to 122, as one current voter will turn 80 before the new group is incorporated. There…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "NY archbishop among 7 new cardinals",
-          "url": "https://aleteia.org/2026/12/13/ny-archbishop-among-7-new-cardinals/"
-        },
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "With humor and emotion, Archbishop Hicks reflects on being named a cardinal",
-          "url": "https://www.ncronline.org/news/humor-and-emotion-archbishop-hicks-reflects-being-named-cardinal"
-        }
-      ]
-    },
-    {
-      "cim": "Pope Leo names New York's Abp. Hicks among first new cardinals",
+      "cim": "Pope Leo names New York's Archbishop Hicks among first new cardinals",
       "lead": "<p>After more than 19 months at the helm of the Catholic Church, Pope Leo XIV named seven new members to join the College of Cardinals, including New York Archbishop Ronald Hicks, enlisting the Catholic leader of the nation's largest city into the ranks of his closest advisers.</p><p>The pope will create the new…",
       "forrasok": [
         {
           "nev": "National Catholic Reporter",
-          "cim": "Pope Leo names New York's Abp. Hicks among first new cardinals",
+          "cim": "Pope Leo names New York's Archbishop Hicks among first new cardinals",
           "url": "https://www.ncronline.org/pope-leo-names-new-yorks-abp-hicks-among-first-new-cardinals"
         },
         {
@@ -199,78 +226,46 @@
       ]
     },
     {
-      "cim": "Pope Leo XIV to appoint new bishop for Steubenville, ending merger plans",
-      "lead": "Pope Leo XIV has ordered the appointment process to begin, ending uncertainty over the future of the Ohio diocese and removing the prospect of a merger with Columbus",
+      "cim": "After Vatican summit, sisters say unhealthy obedience fuels abuse of nuns",
+      "lead": "\"Does God want us to be like robots and just do whatever our superior tells us? No, that's not what he wants,\" says Little Way Sr. Theresa Aletheia Noble, whose ministry tends to those harmed by the church.",
       "forrasok": [
-        {
-          "nev": "Catholic Herald",
-          "cim": "Pope Leo XIV to appoint new bishop for Steubenville, ending merger plans",
-          "url": "https://thecatholicherald.com/article/pope-leo-xiv-to-appoint-new-bishop-for-steubenville-ending-merger-plans"
-        },
-        {
-          "nev": "The Pillar",
-          "cim": "No merger: Pope Leo to appoint bishop for Steubenville diocese",
-          "url": "https://www.pillarcatholic.com/p/pope-leo-to-appoint-bishop-for-steubenville"
-        }
-      ]
-    },
-    {
-      "cim": "A miraculous escape and a friendship led to an honor for Guadalupe",
-      "lead": "On the feast of Our Lady of Guadalupe, one of the most tender Marian pieces of recent decades deserves a hearing. “I Am Your Mother” is a four-minute a cappella motet for mixed choir, composed in 2011, with English and Latin text. It was written for the ordination of a friend of Sir James MacMillan’s in Oxford, and it…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "A miraculous escape and a friendship led to an honor for Guadalupe",
-          "url": "https://aleteia.org/2026/12/12/a-miraculous-escape-and-a-friendship-led-to-an-honor-for-guadalupe/"
-        },
         {
           "nev": "National Catholic Reporter",
-          "cim": "Far from her shrine in Mexico, Filipino Catholics honor Our Lady of Guadalupe ahead of her feast day",
-          "url": "https://www.ncronline.org/news/far-her-shrine-mexico-filipino-catholics-honor-our-lady-guadalupe-ahead-her-feast-day"
+          "cim": "After Vatican summit, sisters say unhealthy obedience fuels abuse of nuns",
+          "url": "https://www.ncronline.org/vatican/vatican-news/after-vatican-summit-sisters-say-unhealthy-obedience-fuels-abuse-nuns"
         }
       ]
     },
     {
-      "cim": "Pope Leo at St. Lucy Parish: ‘Life is a beautiful adventure’",
-      "lead": "Visiting the Parish of St. Lucy in Rome on its patronal feast, Pope Leo XIV answers questions from children and encourages them to move forward with the courage of “lions” and to serve others, “because this gives meaning to our lives.” Read all",
+      "cim": "Cardinal Parolin speaks by phone with Iranian President Pezeshkian",
+      "lead": "During a telephone call with Iranian President Masoud Pezeshkian, Cardinal Secretary of State Pietro Parolin conveys Pope Leo XIV’s closeness to the Iranian people and reiterates the need for dialogue to achieve a just and lasting peace in the Middle East. Read all",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Pope Leo at St. Lucy Parish: ‘Life is a beautiful adventure’",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-parish-groups-children-saint-lucy-rome.html"
+          "cim": "Cardinal Parolin speaks by phone with Iranian President Pezeshkian",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-telephone-call-iran-president-pezeshkin.html"
         }
       ]
     },
     {
-      "cim": "Pope at Mass: In frenzy of daily life, we risk losing sight of what truly matters",
-      "lead": "Pope Leo XIV celebrates Mass at Rome’s Parish of Saint Lucy and invites the faithful to rediscover the value of silence and prayer in a world “seemingly far from God, yet still thirsting for truth and goodness.” Read all",
+      "cim": "Pope: Silence can disarm violence and pave the way for peace",
+      "lead": "Meeting with participants in a gathering dedicated to the cultural and spiritual value of silence, Pope Leo XIV warns that, in a world increasingly dominated by digital technology and artificial intelligence, the proliferation of messages is making it harder for people to understand one another. Read all",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Pope at Mass: In frenzy of daily life, we risk losing sight of what truly matters",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mass-rome-parish-saint-lucy.html"
+          "cim": "Pope: Silence can disarm violence and pave the way for peace",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-silence-can-disarm-violence-and-pave-the-way-for-peace.html"
         }
       ]
     },
     {
-      "cim": "Cardinal Nemet: Pope’s prayers give Serbia hope and strength",
-      "lead": "As Pope Leo XIV calls for prayers after an explosion in Serbia, Cardinal Ladislav Nemet, Archbishop of Belgrade, expresses appreciation for the Pope’s closeness. Read all",
+      "cim": "Guadalupe procession and Mass in DC prays for current immigrants, refugees",
+      "lead": "Hundreds of Catholics marked the feast of Our Lady of Guadalupe by participating in a procession to the Basilica of the National Shrine of the Immaculate Conception in Washington.",
       "forrasok": [
         {
-          "nev": "Vatican News",
-          "cim": "Cardinal Nemet: Pope’s prayers give Serbia hope and strength",
-          "url": "https://www.vaticannews.va/en/church/news/2026-12/cardinal-nemet-welcomes-pope-prayers-serbia.html"
-        }
-      ]
-    },
-    {
-      "cim": "Belgrade explosion and severe weather: Pope’s prayers",
-      "lead": "A series of blasts at an explosives factory near Belgrade, the capital of Serbia, killed at least 13 people and injured more than 1,600, on early Saturday. Pope Leo mentioned the tragedy and assured his prayers after praying the midday Sunday Angelus. The Holy Father also noted the severe weather that is striking…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "Belgrade explosion and severe weather: Pope’s prayers",
-          "url": "https://aleteia.org/2026/12/13/belgrade-explosion-and-severe-weather-popes-prayers/"
+          "nev": "National Catholic Reporter",
+          "cim": "Guadalupe procession and Mass in DC prays for current immigrants, refugees",
+          "url": "https://www.ncronline.org/news/guadalupe-procession-and-mass-dc-prays-current-immigrants-refugees"
         }
       ]
     }
