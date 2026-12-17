@@ -1,40 +1,7 @@
 {
-  "datum": "2026-12-16",
-  "generalva": "2026-12-16T16:36+01:00",
+  "datum": "2026-12-17",
+  "generalva": "2026-12-17T12:13+01:00",
   "hazai": [
-    {
-      "cim": "Lezárult a Katolikus Karitász „Egymillió csillag a szegényekért” akciója",
-      "lead": "Advent harmadik vasárnapján, december 13-án a csornai Jézus Szíve templomban közös gyertyagyújtással, ünnepi koncerttel és szeretetvendégséggel zárult a Katolikus Karitász „Egymillió csillag a szegényekért” országos szolidaritási akciója.",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Lezárult a Katolikus Karitász „Egymillió csillag a szegényekért” akciója",
-          "url": "https://magyarkurir.hu/hirek/lezarult-katolikus-karitasz-egymillio-csillag-szegenyekert-akcioja"
-        }
-      ]
-    },
-    {
-      "cim": "Leó pápa tiszteletére csendült fel Bach Karácsonyi oratórium című műve a Vatikánban",
-      "lead": "December 14-én este karácsonyi koncertet adtak Leó pápa tiszteletére a Vatikánban. A VI. Pál teremben Johann Sebastian Bach Karácsonyi oratóriuma csendült fel a Szent Cecília Nemzeti Akadémia közreműködésével. A Szentatya köszöntőbeszédében arra buzdított, hogy halljuk meg a karácsony üzenetét hordozó béke dalát…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Leó pápa tiszteletére csendült fel Bach Karácsonyi oratórium című műve a Vatikánban",
-          "url": "https://magyarkurir.hu/hirek/leo-papa-tiszteletere-csendult-fel-bach-karacsonyi-oratorium-cimu-muve-vatikanban"
-        }
-      ]
-    },
-    {
-      "cim": "Elhunyt Kiss Endre András jászóvári premontrei apát",
-      "lead": "Mély fájdalommal, de Isten akaratában megnyugodva és az örök élet reményében tudatja a jászóvári premontrei közösség, hogy Kiss Endre András OPraem apát, prépost-prelátus életének 72., papságának 48. évében, december 15-én hazatért Teremtőjéhez.",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Elhunyt Kiss Endre András jászóvári premontrei apát",
-          "url": "https://magyarkurir.hu/hirek/elhunyt-kiss-endre-andras-jaszovari-premontrei-apat"
-        }
-      ]
-    },
     {
       "cim": "Leó pápa katekézise: viruljanak a keleti egyházak, őrizzék gondosan saját hagyományaikat",
       "lead": "A II. Vatikáni Zsinat keleti egyházakról – Orientalium Ecclesiarum – szóló dokumentumát elemezte szerdai katekézisében Leó pápa a VI. Pál aulában tartott szerdai általános kihallgatás során. Megerősítette a zsinat tanítását: „a katolikus Egyház szándéka, hogy minden egyes egyház vagy különleges rítus hagyományai…",
@@ -43,39 +10,71 @@
           "nev": "Vatican News (magyar)",
           "cim": "Leó pápa katekézise: viruljanak a keleti egyházak, őrizzék gondosan saját hagyományaikat",
           "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-katekezis-keleti-egyhazak-zsinat-orizzek-hagyomanyaikat.html"
-        }
-      ]
-    },
-    {
-      "cim": "A keresztény Európa végórái? Athanasius Schneider püspök súlyos figyelmeztetése",
-      "lead": "A keresztény Európa történelmi és szellemi öröksége, a hit meggyengülése, az Egyház előtt álló kihívások és a modern világban egyre erőteljesebben jelentkező ideológiai áramlatok mind olyan kérdések, amelyek mellett katolikusként aligha mehetünk el közömbösen. A Christus Vincit – Krisztus győzelme a kor sötétsége…",
-      "forrasok": [
+        },
         {
           "nev": "Zarándok.ma",
-          "cim": "A keresztény Európa végórái? Athanasius Schneider püspök súlyos figyelmeztetése",
-          "url": "https://zarandok.ma/schneider-athanasius-puspok-kereszteny-europa-veszely/"
+          "cim": "A sokféleség nemhogy árt az Egyház egységének, hanem éppen azt fejezi ki – Leó pápa katekézise a keleti egyházakról",
+          "url": "https://zarandok.ma/leo-papa-katekezise-a-keleti-egyhazakrol-sokfeleseg-egyseg/"
+        },
+        {
+          "nev": "Magyar Kurír",
+          "cim": "XIV. Leó pápa katekézise: A keresztény Kelet hagyományai az egész egyház lelki örökségét képezik",
+          "url": "https://magyarkurir.hu/hirek/xiv-leo-papa-katekezise-kereszteny-kelet-hagyomanyai-az-egesz-egyhaz-lelki-orokseget-kepezik"
         }
       ]
     },
     {
-      "cim": "XIV. Leó pápa: „Aki visszaélést jelent be, nem árulja el szerzetesi intézményét”",
-      "lead": "A szerzetesi közösségekben előforduló visszaélések megelőzéséről rendezett nemzetközi konferenciát a Kiskorúak Védelmével Foglalkozó Pápai Bizottság december 9. és 11. között az olaszországi Sacrofanóban. A több mint 300 résztvevő között 16 magyar szakember is jelen volt, köztük írásunk szerzője, az Emberi Méltóság…",
+      "cim": "Ökumenikus istentiszteleten fogadták a cserkészek a betlehemi békelángot Budapesten",
+      "lead": "December 13-án, vasárnap délelőtt ünnepélyes ökumenikus istentisztelet keretében fogadták a betlehemi békelángot Budapesten, a Szilágyi Dezső téri református templomban. A nemzeti átadóünnepség házigazdája a Budai Református Gyülekezet és a protestáns Ichthüsz Közösség volt. A Bécsből érkező lángot az összmagyar…",
       "forrasok": [
         {
-          "nev": "Szemlélek",
-          "cim": "XIV. Leó pápa: „Aki visszaélést jelent be, nem árulja el szerzetesi intézményét”",
-          "url": "https://szemlelek.net/xiv-leo-papa-aki-visszaelest-jelent-be-nem-arulja-el-szerzetesi-intezmenyet/"
+          "nev": "Magyar Kurír",
+          "cim": "Ökumenikus istentiszteleten fogadták a cserkészek a betlehemi békelángot Budapesten",
+          "url": "https://magyarkurir.hu/hirek/okumenikus-istentiszteleten-fogadtak-cserkeszek-betlehemi-bekelangot-budapesten"
         }
       ]
     },
     {
-      "cim": "Leó pápa üzenete a 60. Béke világnapra: A politika fegyverezze le a technológiát",
-      "lead": "XIV. Leó a 60. Béke világnapra írt üzenetének témája: „A technológia lefegyverzése, a béke szolgálata. A politika, mint megelőző felelősségvállalás”. A pápa felhívja a figyelmet annak veszélyére, hogy a mesterséges intelligencia katonai alkalmazása oda vezethet, hogy „helyettünk hoz döntéseket”, miközben „az életet…",
+      "cim": "A Jóisten a vállán vitte a filmet – interjú Bokor Attilával, a Romzsa Tódor film rendezőjével",
+      "lead": "December 3-án, csütörtök délután öt órakor vetítették le a vatikáni „Filmoteca” filmszínházban a Bokor Attila rendezésében a múlt évben készült „Romzsa Tódor” című filmet. Az eseményre a Szentszéki Magyar Nagykövetség rendezésében került sor, a vértanú görögkatolikus püspök boldoggá-avatásának 25 évfordulója…",
       "forrasok": [
         {
           "nev": "Vatican News (magyar)",
-          "cim": "Leó pápa üzenete a 60. Béke világnapra: A politika fegyverezze le a technológiát",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-uzenet-60-beke-vilagnap-2027-januar-1-lefegyverzes.html"
+          "cim": "A Jóisten a vállán vitte a filmet – interjú Bokor Attilával, a Romzsa Tódor film rendezőjével",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/romzsa-todor-boldog-vertanu-puspok-interju-bokor-attila-rendezo.html"
+        }
+      ]
+    },
+    {
+      "cim": "Több mint 13 ezer ajándékcsomag gyűlt össze a MosolyManók karácsonyi akciójában",
+      "lead": "Összesen 13 380 ajándékcsomag gyűlt össze 218 település 323 intézményében a 2026-os MosolyManók karácsonyi ajándékgyűjtésen. Az Alapértékek Nonprofit Kft., a Magyar Máltai Szeretetszolgálat és a GLS Hungary 11. alkalommal szervezte meg az akciót. Az ajándékokat a Szeretetszolgálat még Karácsony előtt átadja a…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Több mint 13 ezer ajándékcsomag gyűlt össze a MosolyManók karácsonyi akciójában",
+          "url": "https://magyarkurir.hu/hirek/tobb-mint-13-ezer-ajandekcsomag-gyult-ossze-mosolymanok-karacsonyi-akciojaban"
+        }
+      ]
+    },
+    {
+      "cim": "Rekordszámú részvétellel zajlott a Tudományos Diákköri Konferencia a Pázmány BTK-n",
+      "lead": "Minden eddiginél nagyobb érdeklődés övezte a Pázmány Péter Katolikus Egyetem Bölcsészet- és Társadalomtudományi Karának (PPKE BTK) december 12-én megrendezett Tudományos Diákköri Konferenciáját (TDK). A megmérettetésre több mint 120 jelentkezés és pályamunka érkezett.",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Rekordszámú részvétellel zajlott a Tudományos Diákköri Konferencia a Pázmány BTK-n",
+          "url": "https://magyarkurir.hu/hirek/rekordszamu-reszvetellel-zajlott-tudomanyos-diakkori-konferencia-pazmany-btk-n"
+        }
+      ]
+    },
+    {
+      "cim": "Mi jön Balog Zoltán után? Mérlegen a református tisztújítás",
+      "lead": "A református egyház tisztújítása lezárult, de a valódi kérdések csak most következnek: képes lesz-e az új vezetés szakítani a korábbi hatalom- és lojalitásalapú működéssel, helyreállítani a közösség egységét, és hitelesen megszólalni a társadalom előtt? Balog Zoltán örökségén túl az egyház jövője, szervezeti kultúrája…",
+      "forrasok": [
+        {
+          "nev": "Szemlélek",
+          "cim": "Mi jön Balog Zoltán után? Mérlegen a református tisztújítás",
+          "url": "https://szemlelek.net/mi-jon-balog-zoltan-utan-merlegen-a-reformatus-tisztujitas/"
         }
       ]
     },
@@ -91,29 +90,77 @@
       ]
     },
     {
-      "cim": "350. nap: Hit és cselekedetek",
-      "lead": "Korszak: Az Egyház Ima Mennyei Atyánk, dicsőítünk és áldunk téged. Köszönjük ezt a napot is. Köszönjük Jakab levelét és Szent Pálnak a filippiekhez írt levelét is. Köszönjük a mondanivalójukat. Kérünk, segíts, hogy az életünkben át tudjuk tenni gyakorlatba az itt hallottakat! Segíts, hogy ne csak az Ige hallgatói…",
+      "cim": "351. nap: Közeledj Istenhez",
+      "lead": "Korszak: Az Egyház Ima Mennyei Atyánk, dicsőítünk téged és hálát adunk neked. Istenünk, micsoda ajándék ez a mai nap. Micsoda ajándék számunkra, hogy ma nemcsak Jakab levelét és a kolosszei levél elejét hallhatjuk, hanem a te bölcsességedből is részesülünk a Példabeszédek könyvéből. Köszönjük, Urunk, hogy velünk…",
       "forrasok": [
         {
           "nev": "Zarándok.ma",
-          "cim": "350. nap: Hit és cselekedetek",
-          "url": "https://zarandok.ma/350-nap-hit-es-cselekedetek/"
+          "cim": "351. nap: Közeledj Istenhez",
+          "url": "https://zarandok.ma/351-nap-kozeledj-istenhez/"
         }
       ]
     },
     {
-      "cim": "Leó pápa a karácsonyi koncerten: minden mély lelki tapasztalat a csendből születik",
-      "lead": "December 14-én este ünnepi karácsonyi koncertet adtak Leó pápa tiszteletére a Vatikánban. A VI. Pál teremben Johann Sebastian Bach Karácsonyi oratóriumának hangjai csendültek fel a Santa Cecilia Nemzeti Akadémia közreműködésével. A Szentatya köszöntő beszédében arra buzdított, hogy halljuk meg a karácsony üzenetét…",
+      "cim": "Napi ráhangoló: Krisztusban ér össze az üdvösség története",
+      "lead": "Advent 3. hete, szerda Ter 49,2.8-10; Mt 1,1-17 „El nem vétetik a fejedelmi pálca Júdától, sem a vezér botja az ő térdei közül, míg el nem jön az, akié az, akinek a népek engedelmeskednek.” A mai Evangéliumban Jézus családfáját olvassuk, melyben Ábrahámtól Dávidon át Józsefig felsorakoznak Isten meghitt barátai és…",
       "forrasok": [
         {
-          "nev": "Vatican News (magyar)",
-          "cim": "Leó pápa a karácsonyi koncerten: minden mély lelki tapasztalat a csendből születik",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-karacsonyi-koncert-vatikan-lelki-tapasztalat-bach-mester.html"
+          "nev": "Zarándok.ma",
+          "cim": "Napi ráhangoló: Krisztusban ér össze az üdvösség története",
+          "url": "https://zarandok.ma/napi-rahangolo-krisztusban-er-ossze-az-udvosseg-tortenete/"
+        }
+      ]
+    },
+    {
+      "cim": "XIV. Leó pápa: „Aki visszaélést jelent be, nem árulja el szerzetesi intézményét”",
+      "lead": "A szerzetesi közösségekben előforduló visszaélések megelőzéséről rendezett nemzetközi konferenciát a Kiskorúak Védelmével Foglalkozó Pápai Bizottság december 9. és 11. között az olaszországi Sacrofanóban. A több mint 300 résztvevő között 16 magyar szakember is jelen volt, köztük írásunk szerzője, az Emberi Méltóság…",
+      "forrasok": [
+        {
+          "nev": "Szemlélek",
+          "cim": "XIV. Leó pápa: „Aki visszaélést jelent be, nem árulja el szerzetesi intézményét”",
+          "url": "https://szemlelek.net/xiv-leo-papa-aki-visszaelest-jelent-be-nem-arulja-el-szerzetesi-intezmenyet/"
         }
       ]
     }
   ],
   "nemzetkozi": [
+    {
+      "cim": "Pope’s Secretary of State speaks with Iran leader",
+      "lead": "Nearly 10 months after the first U.S. strikes on Iran, Cardinal Secretary of State Pietro Parolin spoke by phone with Iranian President Masoud Pezeshkian on December 14, 2026, the Holy See reported. The Vatican’s “number two” called for peace in the region, the protection of civilians, and religious freedom. According…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "Pope’s Secretary of State speaks with Iran leader",
+          "url": "https://aleteia.org/2026/12/15/popes-secretary-of-state-speaks-with-iran-leader/"
+        },
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "Cardinal Parolin expresses pope's concerns for Middle East in call with Iran president",
+          "url": "https://www.ncronline.org/vatican/cardinal-parolin-expresses-popes-concerns-middle-east-call-iran-president"
+        },
+        {
+          "nev": "Vatican News",
+          "cim": "Pope Leo XIV speaks by phone with Israeli President Herzog",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-phone-call-israel-president-herzog.html"
+        }
+      ]
+    },
+    {
+      "cim": "Pope at Audience: Common Easter date would be significant step towards unity",
+      "lead": "At his weekly General Audience, Pope Leo XIV invites Catholics to rediscover the traditions of the Eastern Churches, and renews the call for a common date for the celebration of Easter. Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Pope at Audience: Common Easter date would be significant step towards unity",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-general-audience-eastern-churches.html"
+        },
+        {
+          "nev": "Catholic Herald",
+          "cim": "Leo XIV renews appeal for Church unity via common date for Easter",
+          "url": "https://thecatholicherald.com/article/leo-xiv-renews-appeal-for-church-unity-via-common-date-for-easter"
+        }
+      ]
+    },
     {
       "cim": "Pope prays for victims of China earthquake",
       "lead": "My thoughts go to the people affected by the devastating earthquake that struck last Monday in the Chinese provinces of Gansu and Ningxia. I pray for the victims and the injured; I express my solidarity with those who are suffering and my encouragement to those involved in the rescue operations. I invoke the blessing…",
@@ -127,38 +174,6 @@
           "nev": "Vatican News",
           "cim": "Pope Leo XIV prays for victims of earthquake in China",
           "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeal-prayers-earthquake-china.html"
-        }
-      ]
-    },
-    {
-      "cim": "Horrific church fire, but Christmas finds a barn",
-      "lead": "Last weekend the residents of Noke, a tiny village in Oxfordshire, England, had the perfect Sunday planned. There was supposed to be a Christmas carol service at their beautiful medieval church, perhaps followed by a mince pie or two. Instead, by breakfast time, their beloved church was up in flames. St. Giles’…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "Horrific church fire, but Christmas finds a barn",
-          "url": "https://aleteia.org/2026/12/16/horrific-church-fire-but-christmas-finds-a-barn/"
-        },
-        {
-          "nev": "Catholic Herald",
-          "cim": "The York church fire shows why Christians cannot retreat from the world",
-          "url": "https://thecatholicherald.com/article/the-york-church-fire-shows-why-christians-cannot-retreat-from-the-world"
-        }
-      ]
-    },
-    {
-      "cim": "Meet the seven new cardinals named by Pope Leo XIV",
-      "lead": "After leading the midday Angelus in St. Peter’s Square on Sunday, December 13, 2026, Pope Leo XIV announced that he will create seven new cardinals at a consistory on February 22, 2027. All are under the age of 80 and will therefore be eligible to vote in a conclave. The new cardinals will be Archbishop Filippo…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "Meet the seven new cardinals named by Pope Leo XIV",
-          "url": "https://aleteia.org/2026/12/15/meet-the-seven-new-cardinals-named-by-pope-leo-xiv/"
-        },
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "Why Pope Leo chose New York's Archbishop Hicks to become a cardinal",
-          "url": "https://www.ncronline.org/opinion/why-pope-leo-chose-new-yorks-archbishop-hicks-become-cardinal"
         }
       ]
     },
@@ -179,73 +194,68 @@
       ]
     },
     {
-      "cim": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
-      "lead": "The Supreme Court on Monday allowed laws requiring public schools to display the Ten Commandments in classrooms in Texas and Louisiana to stay in place.",
+      "cim": "Bishop Rifan: Acceptance of Vatican II and Novus Ordo ‘required’ of any Catholic",
+      "lead": "Unique in his leadership of a pastoral area dedicated solely to the traditional liturgy, Bishop Rifan distanced himself from his past stance at odds with Rome",
       "forrasok": [
         {
-          "nev": "National Catholic Reporter",
-          "cim": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
-          "url": "https://www.ncronline.org/news/supreme-court-rebuffs-challenges-laws-2-states-requiring-ten-commandments-public-schools"
-        },
-        {
           "nev": "Catholic Herald",
-          "cim": "Supreme Court refuses to hear challenges to school Ten Commandments displays",
-          "url": "https://thecatholicherald.com/article/supreme-court-refuses-to-hear-challenges-to-school-ten-commandments-displays"
+          "cim": "Bishop Rifan: Acceptance of Vatican II and Novus Ordo ‘required’ of any Catholic",
+          "url": "https://thecatholicherald.com/article/bishop-rifan-acceptance-of-vatican-ii-and-novus-ordo-required-of-any-catholic"
         }
       ]
     },
     {
-      "cim": "Las Cruces bishop pledges cooperation with Vatican visitation",
-      "lead": "Bishop Peter Baldacchino says he will cooperate fully with the process, which follows complaints about his ministry being brought to the Vatican",
-      "forrasok": [
-        {
-          "nev": "Catholic Herald",
-          "cim": "Las Cruces bishop pledges cooperation with Vatican visitation",
-          "url": "https://thecatholicherald.com/article/las-cruces-bishop-pledges-cooperation-with-vatican-visitation"
-        }
-      ]
-    },
-    {
-      "cim": "Cuba announces Presidential pardon for more than 700 prisoners for Christmas",
-      "lead": "The government passed the measure, also in view of the cordial relations between Cuba and the Holy See. Since 2011, almost 11,000 people are said to have benefited from similar pardons. Read all",
+      "cim": "Mozambique: Displaced young people vulnerable to human trafficking, Talitha Kum warns",
+      "lead": "The Catholic network Talitha Kum is warning about the vulnerability of children, young people, and adults displaced by terrorism to human trafficking in Mozambique. The organisation is stepping up awareness campaigns in Small Christian Communities (SCCs), especially in areas with high commercial activity and regions…",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Cuba announces Presidential pardon for more than 700 prisoners for Christmas",
-          "url": "https://www.vaticannews.va/en/world/news/2026-12/cuba-announces-presidential-pardon-700-prisoners-for-christmas.html"
+          "cim": "Mozambique: Displaced young people vulnerable to human trafficking, Talitha Kum warns",
+          "url": "https://www.vaticannews.va/en/africa/news/2026-12/mozambique-displaced-young-people-vulnerable-to-human-trafficki.html"
         }
       ]
     },
     {
-      "cim": "Grillo warfare: where does the truth lie in the liturgy wars?",
-      "lead": "With so much at stake, can Rome distinguish between liturgical uniformity and the unity of the Church?",
+      "cim": "Virgin Mary statue beheaded in Lourdes as police investigate vandalism",
+      "lead": "Police have opened an investigation after a statue of the Virgin Mary was damaged and removed from its plinth at a religious centre opposite the Massabielle grotto",
       "forrasok": [
         {
           "nev": "Catholic Herald",
-          "cim": "Grillo warfare: where does the truth lie in the liturgy wars?",
-          "url": "https://thecatholicherald.com/article/grillo-warfare-where-does-the-truth-lie-in-the-liturgy-wars"
+          "cim": "Virgin Mary statue beheaded in Lourdes as police investigate vandalism",
+          "url": "https://thecatholicherald.com/article/virgin-mary-statue-beheaded-in-lourdes-as-police-investigate-vandalism"
         }
       ]
     },
     {
-      "cim": "Starting Seven: December 16, 2026",
-      "lead": "Welcome to Starting Seven, The Pillar’s daily newsletter.",
+      "cim": "Indonesian Bishop of Timika calls for dialogue and peace in Papua",
+      "lead": "Bishop Bernardus Bopitwos Baru highlights the challenges facing displaced communities, the impact on children's education, and the need for dialogue, solidarity, and respect for human dignity. Read all",
       "forrasok": [
         {
-          "nev": "The Pillar",
-          "cim": "Starting Seven: December 16, 2026",
-          "url": "https://www.pillarcatholic.com/p/starting-seven-december-16-2026"
+          "nev": "Vatican News",
+          "cim": "Indonesian Bishop of Timika calls for dialogue and peace in Papua",
+          "url": "https://www.vaticannews.va/en/church/news/2026-12/indonesian-bishop-of-timika-calls-for-dialogue-and-peace-papua.html"
         }
       ]
     },
     {
-      "cim": "Pope Leo gives a mini-history lesson on Eastern Churches",
-      "lead": "For many Roman Catholics, the existence of Eastern Catholic Churches is something of a mystery. Pope Leo gave a brief explanation of their origins as he continued his general audience series on the documents of Vatican II. Here is a full translation of his text: ~ Continuing the presentation of the Documents of the…",
+      "cim": "As chatbots replicate ancient oracles, Christian prayer offers what AI never can",
+      "lead": "People are increasingly turning to chatbots not only for information but also with their deepest spiritual and existential questions. But what can really help us rediscover our connection with the divine?",
       "forrasok": [
         {
-          "nev": "Aleteia",
-          "cim": "Pope Leo gives a mini-history lesson on Eastern Churches",
-          "url": "https://aleteia.org/2026/12/16/pope-leo-gives-a-mini-history-lesson-on-eastern-churches/"
+          "nev": "National Catholic Reporter",
+          "cim": "As chatbots replicate ancient oracles, Christian prayer offers what AI never can",
+          "url": "https://www.ncronline.org/opinion/ncr-voices/chatbots-replicate-ancient-oracles-christian-prayer-offers-what-ai-never-can"
+        }
+      ]
+    },
+    {
+      "cim": "Priest takes Eucharist to immigrant parishioners in police car, at detention center",
+      "lead": "ICE enforcement has ramped up in Robertsdale, Alabama, leaving many parishioners of St. Patrick Church on edge. Some have been detained, and pastor Fr. Jim Morrison found ways to bring the consecrated host to them.",
+      "forrasok": [
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "Priest takes Eucharist to immigrant parishioners in police car, at detention center",
+          "url": "https://www.ncronline.org/news/priest-takes-eucharist-immigrant-parishioners-police-car-detention-center"
         }
       ]
     }
