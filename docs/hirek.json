@@ -1,67 +1,7 @@
 {
-  "datum": "2026-12-18",
-  "generalva": "2026-12-18T11:46+01:00",
+  "datum": "2026-12-19",
+  "generalva": "2026-12-19T11:16+01:00",
   "hazai": [
-    {
-      "cim": "Leó pápa katekézise: viruljanak a keleti egyházak, őrizzék gondosan saját hagyományaikat",
-      "lead": "A II. Vatikáni Zsinat keleti egyházakról – Orientalium Ecclesiarum – szóló dokumentumát elemezte szerdai katekézisében Leó pápa a VI. Pál aulában tartott szerdai általános kihallgatás során. Megerősítette a zsinat tanítását: „a katolikus Egyház szándéka, hogy minden egyes egyház vagy különleges rítus hagyományai…",
-      "forrasok": [
-        {
-          "nev": "Vatican News (magyar)",
-          "cim": "Leó pápa katekézise: viruljanak a keleti egyházak, őrizzék gondosan saját hagyományaikat",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-katekezis-keleti-egyhazak-zsinat-orizzek-hagyomanyaikat.html"
-        },
-        {
-          "nev": "Zarándok.ma",
-          "cim": "A sokféleség nemhogy árt az Egyház egységének, hanem éppen azt fejezi ki – Leó pápa katekézise a keleti egyházakról",
-          "url": "https://zarandok.ma/leo-papa-katekezise-a-keleti-egyhazakrol-sokfeleseg-egyseg/"
-        }
-      ]
-    },
-    {
-      "cim": "Vajon mi állna Isten nekem címzett karácsonyi kívánságlistáján?",
-      "lead": "Gyermekkoromban az ünnepi készülődés természetes velejárója volt, hogy kívánságlistát írtam a Jézuskának. De vajon mi történne, ha megfordítanánk a dolgot? Isten nekünk, embereknek írt kívánságlistája valószínűleg nem lenne túl hosszú. Karácsony és kívánságlista – ezek a fogalmak szinte kéz a kézben járnak, egyik…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "Vajon mi állna Isten nekem címzett karácsonyi kívánságlistáján?",
-          "url": "https://zarandok.ma/karacsony-kivansaglista-isten-advent-varakozas/"
-        }
-      ]
-    },
-    {
-      "cim": "Így integrálják a külföldi vendégmunkásokat és diákokat a gyulafehérvári főegyházmegyében",
-      "lead": "A külföldi munkavállalók és egyetemisták növekvő jelenléte a katolikus közösségek életében is új helyzeteket teremt. Az idegen nyelvű hívek lelkipásztori ellátása nyelvén túl a befogadás és a lelki kísérés terén is új feladatokat jelent. Ezt vizsgálja a Gyulafehérvári Római Katolikus Főegyházmegye honlapján december…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Így integrálják a külföldi vendégmunkásokat és diákokat a gyulafehérvári főegyházmegyében",
-          "url": "https://magyarkurir.hu/hirek/igy-integraljak-kulfoldi-vendegmunkasokat-es-diakokat-gyulafehervari-foegyhazmegyeben"
-        }
-      ]
-    },
-    {
-      "cim": "Fábry Kornél az őt ért csodákról tett tanúságot",
-      "lead": "A Veresegyházi Szentlélek-templom Áradj szét! podcastjának decemberi epizódjában Fábry Kornél püspök atya beszélt a Szentlélekkel megélt kalandjairól. Az előadásban személyes történeteket hallhatunk arról, mi köze a Lélek csodáinak a személyes megtéréséhez, hogyan vezette őt fiatal éveiben a mélyebb hitre, mi számára…",
-      "forrasok": [
-        {
-          "nev": "777",
-          "cim": "Fábry Kornél az őt ért csodákról tett tanúságot",
-          "url": "https://777blog.hu/2026/12/18/fabry-kornel-az-ot-ert-csodakrol-tett-tanusagot/"
-        }
-      ]
-    },
-    {
-      "cim": "Kiállítás az egri érseki palotában a hagyományos betlehemkészítő pályázat alkotásaiból",
-      "lead": "Idén is meghirdette immár hagyományos betlehemkészítő pályázatát az Egri Érseki Palota Turisztikai Látogatóközpont. Az alkotások mindenféle méretben és anyagból, bármilyen technikával készülhettek; a pályázatra közösségként és egyénileg is lehetett jelentkezni. 138 pályamű érkezett. Az eredményhirdetést december 12-én…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Kiállítás az egri érseki palotában a hagyományos betlehemkészítő pályázat alkotásaiból",
-          "url": "https://magyarkurir.hu/hirek/kiallitas-az-egri-erseki-palotaban-hagyomanyos-betlehemkeszito-palyazat-alkotasaibol"
-        }
-      ]
-    },
     {
       "cim": "Leó pápa beszéde a kábítószer és egyéb függőségek szakembereihez: Soha ne adják fel!",
       "lead": "December 17-én csütörtökön délelőtt fogadta Leó pápa a Kelemen-teremben a drogterápia szakembereit, a terápiás közösségek munkatársait és képviselőit, önkénteseket, családtagokat, és fiatalokat, akik jelenleg az újjászületés útján járnak, vagy már kilábaltak a függőségeikből. Olvasd el mindet",
@@ -70,177 +10,227 @@
           "nev": "Vatican News (magyar)",
           "cim": "Leó pápa beszéde a kábítószer és egyéb függőségek szakembereihez: Soha ne adják fel!",
           "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-fuggoseg-terapia-szorongas-szegeny-elit-szomj-vagy-csalas.html"
-        }
-      ]
-    },
-    {
-      "cim": "Az örömhír belső tüzével – Látássérült fiatalok előadásában élhettük meg a karácsony örömét",
-      "lead": "December 17-én a budapest-felsővízivárosi Szent Anna-plébániatemplomban a Vakok Batthyány Strattmann László Intézményének növendékei adtak karácsonyi műsort. Színvonalas összeállításukban felidézték Jézus születésének történetét, átélésükkel a hallgatóságot is részeseivé tették. A szentmisét rokonaik és barátaik…",
-      "forrasok": [
+        },
         {
           "nev": "Magyar Kurír",
-          "cim": "Az örömhír belső tüzével – Látássérült fiatalok előadásában élhettük meg a karácsony örömét",
-          "url": "https://magyarkurir.hu/hirek/az-oromhir-belso-tuzevel-latasserultek-adtak-karacsonyi-musort-budapesten"
+          "cim": "Leó pápa a függőségekkel küzdőknek és segítőiknek: Soha ne adják fel!",
+          "url": "https://magyarkurir.hu/hirek/leo-papa-fuggosegekkel-kuzdoknek-es-segitoiknek-soha-ne-adjak-fel"
         }
       ]
     },
     {
-      "cim": "Ajtót nyitni: befogadni a Nagyot a kicsiben - Molnár Tamás atya 4. adventi elmélkedése",
-      "lead": "„Nagy lesz ő: a Magasságbeli Fiának fogják hívni” – halljuk advent negyedik vasárnapjának evangéliumában. Egy nagy jelentőségű valaki születésnapját várjuk. Egy nagy művet, a megváltásunkat véghez vivő Fiú nagyságát csodáljuk ezekben a napokban is” – kezdődik Molnár Tamás atya elmélkedése advent negyedik vasárnapjára…",
+      "cim": "3 tipp egy jó gyónásra való felkészüléshez – Maksó Péter atya",
+      "lead": "Az adventi időszakra tekintettel ebben a cikkben Maksó Péter atya segít nekünk felkészülni a gyónási alkalmakra. Íme, három támpont, amelyek segítenek, hogy a gyónás ne csak egy letudandó feladat legyen, hanem egy igazi, mély találkozás Jézussal és az Ő irgalmával! Hogyan készüljünk a szentgyónásra? Tudatosság és…",
+      "forrasok": [
+        {
+          "nev": "777",
+          "cim": "3 tipp egy jó gyónásra való felkészüléshez – Maksó Péter atya",
+          "url": "https://777blog.hu/2026/12/19/3-tipp-egy-jo-gyonasra-valo-felkeszuleshez-makso-peter-atya/"
+        }
+      ]
+    },
+    {
+      "cim": "XIV. Leó a lengyel püspökökhöz: Építsétek az egységet, építsetek hidakat!",
+      "lead": "A pápa december 17-én délelőtt a Vatikánban fogadta a Lengyel Püspöki Konferencia vezetőségét, amely ismertette a Szentatyával az egyház és a társadalom helyzetét, kitérve a megosztottságra, az Ukrajnának nyújtott segítségre és a kiengesztelődés szükségességére is. Megújították a pápának szóló meghívást, hogy…",
       "forrasok": [
         {
           "nev": "Vatican News (magyar)",
-          "cim": "Ajtót nyitni: befogadni a Nagyot a kicsiben - Molnár Tamás atya 4. adventi elmélkedése",
-          "url": "https://www.vaticannews.va/hu/egyhaz/news/2026-12/elmelkedes-molnar-tamas-advent-negyedik-befogadni-kicsiket.html"
+          "cim": "XIV. Leó a lengyel püspökökhöz: Építsétek az egységet, építsetek hidakat!",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-lengyel-puspoki-konferencia-elnokseg-egyseg-hidak.html"
         }
       ]
     },
     {
-      "cim": "A Csiszér László-eset: lehet-e félelemkeltéssel Istenhez vezetni a gyerekeket?",
-      "lead": "Iskolapszichológus segítségét is igénybe veszik az Eszterházy Károly Katolikus Egyetem egri gyakorlóiskolájában, miután az intézmény adventi lelki napjára meghívott Csiszér László és dicsőítő zenekara a beszámolók szerint több gyermekben is félelmet keltett. A pedagógusok egymás után vezették ki őket a teremből, az…",
+      "cim": "A pápa a „LaborDì” fiataljaihoz: Ápoljátok a reményt, az Evangéliumból merítve ihletet",
+      "lead": "XIV. Leó üzenetet küldött az Olasz Keresztény Munkásszövetség (ACLI) kezdeményezésére szervezett rendezvény résztvevőinek és szervezőinek. A több mint 1600 diák részvételével megtartott találkozón december 15-én Reina bíboros olvasta fel az üzenetet. A Szentatya arra ösztönözte a politikai döntéshozókat is, hogy…",
       "forrasok": [
         {
-          "nev": "Szemlélek",
-          "cim": "A Csiszér László-eset: lehet-e félelemkeltéssel Istenhez vezetni a gyerekeket?",
-          "url": "https://szemlelek.net/a-csiszer-laszlo-eset-lehet-e-felelemkeltessel-istenhez-vezetni-a-gyerekeket/"
+          "nev": "Vatican News (magyar)",
+          "cim": "A pápa a „LaborDì” fiataljaihoz: Ápoljátok a reményt, az Evangéliumból merítve ihletet",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/leo-papa-uzenet-labordi-fiatalok-acli-roma-talalkozo-remeny.html"
         }
       ]
     },
     {
-      "cim": "Engedd, hogy Isten átformálja a gondolataidat! – Adventi ráhangoló",
-      "lead": "Vajon van-e helye Istennek abban, ahogyan a világot szemléljük, gondolkodunk, döntéseket hozunk és cselekszünk? Az Adventi ráhangoló mai epizódjában Baán Izsák OSB, a bakonybéli Szent Mauríciusz Monostor perjele Szent József példáján keresztül mutat rá arra, hogyan változtathatja meg Isten érintése életünk alakulását…",
+      "cim": "Útravaló – 2026. december 19.",
+      "lead": "Napról napra közreadjuk a napi olvasmányokhoz, illetve az adott nap szentjéhez kapcsolódó gondolatokat az Adoremus liturgikus kiadványból. Decemberben Várnai Péter címzetes prépost ad útravalót.",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Útravaló – 2026. december 19.",
+          "url": "https://magyarkurir.hu/hirek/utravalo-2026-december-19"
+        }
+      ]
+    },
+    {
+      "cim": "Ahol Jézus közeledik, ott élet fakad – Adventi ráhangoló",
+      "lead": "Advent harmadik hetének szombatján Baán Izsák OSB, a bakonybéli Szent Mauríciusz Monostor perjele Keresztelő János születésének hírüladásán keresztül vezeti közelebb a hallgatókat karácsony misztériumához. Az adventi készület utolsó napjaiban három evangéliumi szereplő, Zakariás, Erzsébet és Keresztelő János alakja…",
       "forrasok": [
         {
           "nev": "Zarándok.ma",
-          "cim": "Engedd, hogy Isten átformálja a gondolataidat! – Adventi ráhangoló",
-          "url": "https://zarandok.ma/engedd-hogy-isten-atformalja-a-gondolataidat-adventi-rahangolo/"
+          "cim": "Ahol Jézus közeledik, ott élet fakad – Adventi ráhangoló",
+          "url": "https://zarandok.ma/ahol-jezus-kozeledik-ott-elet-fakad-adventi-rahangolo/"
+        }
+      ]
+    },
+    {
+      "cim": "353. nap: Megosztani az Evangéliumot",
+      "lead": "Korszak: Az Egyház Ima Mennyei Atyánk, dicsőítünk téged, és nagyon hálásak vagyunk neked. Köszönjük Pétert és köszönjük Pált. Köszönjük Szentlelkedet, aki velünk van, és továbbra is szól hozzánk az igéden keresztül. Urunk, Istenünk, kérünk, továbbra is formáld a szívünket, változtasd meg, és tedd egyre inkább a te…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "353. nap: Megosztani az Evangéliumot",
+          "url": "https://zarandok.ma/353-nap-megosztani-az-evangeliumot/"
+        }
+      ]
+    },
+    {
+      "cim": "Napi ráhangoló: Az anyaság misztériuma és a Krisztus-hordozás küldetése",
+      "lead": "Advent 3. hete, szombat Bír 13,2-7.24-25a; Lk 1,5-25 „Magtalan vagy és nincs fiad. Most azonban vigyázz magadra, ne igyál se bort, se szeszes italt, és tisztátalant se egyél, mert fogansz és fiút szülsz.” Foganás, áldott állapot és világra szülés – az anyaság misztériuma különös fényt kap ezekben a napokban. A…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "Napi ráhangoló: Az anyaság misztériuma és a Krisztus-hordozás küldetése",
+          "url": "https://zarandok.ma/napi-rahangolo-az-anyasag-miszteriuma-es-a-krisztus-hordozas-kuldetese/"
+        }
+      ]
+    },
+    {
+      "cim": "„Nincsenek egyedül!” – Kárpátalján jártunk a Katolikus Karitásszal",
+      "lead": "Kedden Kárpátalján jártunk a Katolikus Karitásszal! Angyalbatyuk és élelmiszersegélyek átadását követhettük végig a háború sújtotta országban, ahol nagy szeretettel fogadtak bennünket. Utunk során betekintést nyerhettünk az ott élők mindennapjaiba, és megtapasztalhattuk, mekkora ereje van a közösségnek és a hitnek a…",
+      "forrasok": [
+        {
+          "nev": "777",
+          "cim": "„Nincsenek egyedül!” – Kárpátalján jártunk a Katolikus Karitásszal",
+          "url": "https://777blog.hu/2026/12/18/nincsenek-egyedul-karpataljan-jartunk-a-katolikus-karitasszal/"
+        }
+      ]
+    },
+    {
+      "cim": "Szállást adunk a Szent Családnak – Egy adventi szokás és egy elfeledett Mária-ünnep",
+      "lead": "Gyöngyösön három napig maradt egy-egy családnál a Szent Család képe. Esténként összegyűltünk előtte, és legtöbbször a zsolozsma esti dicséretét imádkoztuk – emlékszik vissza a tavaly még a hevesi városban szolgáló Varga Kamill ferences testvér. Hogyan kapcsolódik ez az adventi szokás a gyermeket váró Szűz Mária…",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Szállást adunk a Szent Családnak – Egy adventi szokás és egy elfeledett Mária-ünnep",
+          "url": "https://magyarkurir.hu/hirek/szallast-adtunk-szent-csaladnak"
         }
       ]
     }
   ],
   "nemzetkozi": [
     {
-      "cim": "Pope Leo reminds us of the Christmas novena",
-      "lead": "Traditionally, novenas conclude on the vigil of the feast they have prepared for (though of course, a novena is simply an invitation to prayer and can be prayed anytime!) — this timing means that the Christmas novena begins December 16, so that the ninth day of the novena prayer is the 24th. After the general audience…",
+      "cim": "Pope Leo praises Polish martyr of the confessional",
+      "lead": "During this week’s Wednesday audience, Pope Leo praised the example of a Polish martyr: I extend a warm greeting to the Polish people. Four and a half centuries ago, St. John Sarkander, a priest and martyr who gave his life defending the seal of confession. His witness reminds us to be people of conscience. May the…",
       "forrasok": [
         {
           "nev": "Aleteia",
-          "cim": "Pope Leo reminds us of the Christmas novena",
-          "url": "https://aleteia.org/2026/12/16/pope-leo-reminds-us-of-the-christmas-novena-today/"
+          "cim": "Pope Leo praises Polish martyr of the confessional",
+          "url": "https://aleteia.org/2026/12/18/pope-leo-praises-polish-martyr-of-the-confessional/"
         },
         {
+          "nev": "National Catholic Reporter",
+          "cim": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
+          "url": "https://www.ncronline.org/vatican/talarico-meets-pope-leo-vatican-and-praises-his-leadership-migrants"
+        }
+      ]
+    },
+    {
+      "cim": "Nemet: We are minority Churches, yet we guard the Faith",
+      "lead": "After an ad limina visit with Pope Leo XIV, the Archbishop of Belgrade speaks to Vatican Media about the Barič factory explosion in Serbia, Russia’s proposed Christmas truce, and his hopes for a new Serbian government. Read all",
+      "forrasok": [
+        {
           "nev": "Vatican News",
-          "cim": "Pope Leo XIV speaks by phone with Israeli President Herzog",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-phone-call-israel-president-herzog.html"
-        },
+          "cim": "Nemet: We are minority Churches, yet we guard the Faith",
+          "url": "https://www.vaticannews.va/en/church/news/2026-12/nemet-we-are-minority-churches-yet-we-guard-the-faith.html"
+        }
+      ]
+    },
+    {
+      "cim": "AMECEA hails Cardinal-elect Tesfaye Tadesse Gebresilasie for his pastoral zeal",
+      "lead": "AMECEA’s Catholic Bishops have sent a congratulatory message to Archbishop Tesfaye Tadesse Gebresilasie of the Archdiocese of Addis Ababa, Ethiopia, saying his appointment as a Cardinal recognises his “unshakable faith, dedicated pastoral zeal, and tireless service to the Universal Church and the people of God in the…",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "AMECEA hails Cardinal-elect Tesfaye Tadesse Gebresilasie for his pastoral zeal",
+          "url": "https://www.vaticannews.va/en/africa/news/2026-12/amecea-hails-cardinal-elect-tesfaye-tadesse-gebresilasie-for-his.html"
+        }
+      ]
+    },
+    {
+      "cim": "Lord's Day Reflection: Making room for God",
+      "lead": "As the Church celebrates the Fourth Sunday of Advent, Fr. Marion Nguyen, OSB, offers his thoughts on the day’s liturgical readings under the theme: “Making Room for God: The Invitation of the Incarnation.\" Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Lord's Day Reflection: Making room for God",
+          "url": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-fourth-sunday-advent.html"
+        }
+      ]
+    },
+    {
+      "cim": "Parents of 'prodigal children,' look to St. Monica this holiday season",
+      "lead": "If there is anyone who can understand the plight of parents of prodigal children during the holidays, it's the mother of St. Augustine of Hippo.",
+      "forrasok": [
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "Parents of 'prodigal children,' look to St. Monica this holiday season",
+          "url": "https://www.ncronline.org/spirituality/parents-prodigal-children-look-st-monica-holiday-season"
+        }
+      ]
+    },
+    {
+      "cim": "Meditating on Mary's pregnancy offers insight into our creative lives",
+      "lead": "\"Beginnings arrive long before they are birthed,\" writes Tara Labovich. \"Within this wintering season, in this approach towards Christmas, put your ear to the slowing, frozen grounds of your life.\"",
+      "forrasok": [
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "Meditating on Mary's pregnancy offers insight into our creative lives",
+          "url": "https://www.ncronline.org/spirituality/meditating-marys-pregnancy-offers-insight-our-creative-lives"
+        }
+      ]
+    },
+    {
+      "cim": "At Fordham, Jesuit artist finds saints in Hollywood stars and ordinary lives",
+      "lead": "For Nicholas Leeper, the juxtaposition is an invitation to reconsider what Christian themes such as suffering, martyrdom and holiness might look like in contemporary culture.",
+      "forrasok": [
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "At Fordham, Jesuit artist finds saints in Hollywood stars and ordinary lives",
+          "url": "https://www.ncronline.org/culture/fordham-jesuit-artist-finds-saints-hollywood-stars-and-ordinary-lives"
+        }
+      ]
+    },
+    {
+      "cim": "The Week in Review: Steubenville saved, a statue beheaded, Pizzaballa visits Taybeh",
+      "lead": "Pope Leo XIV halts a proposed diocesan merger, London’s Allen Hall reaches capacity and a Marian statue is vandalised in Lourdes",
+      "forrasok": [
+        {
+          "nev": "Catholic Herald",
+          "cim": "The Week in Review: Steubenville saved, a statue beheaded, Pizzaballa visits Taybeh",
+          "url": "https://thecatholicherald.com/article/week-in-review-dec-18"
+        }
+      ]
+    },
+    {
+      "cim": "ZdK leader welcomes move to examine possible AfD ban",
+      "lead": "Irme Stetter-Karp said that the step ‘serves to safeguard our democracy.’",
+      "forrasok": [
         {
           "nev": "The Pillar",
-          "cim": "Pope, Herzog discuss Gaza, Holy Land Christians and possible Israel visit",
-          "url": "https://www.pillarcatholic.com/p/pope-herzog-discuss-gaza-holy-land"
+          "cim": "ZdK leader welcomes move to examine possible AfD ban",
+          "url": "https://www.pillarcatholic.com/p/zdk-leader-welcomes-move-to-examine"
         }
       ]
     },
     {
-      "cim": "Holy See helps secure new prisoner pardons in Cuba",
-      "lead": "On December 15, 2026, the Cuban government announced that President Miguel Díaz-Canel would pardon 709 prisoners following a year of negotiations with the Holy See. Several political prisoners are among the beneficiaries, according to human rights monitors. The decision comes amid a severe economic and social crisis…",
+      "cim": "Notre Dame’s new windows: More hip replacement than hip",
+      "lead": "A group of six amateurish stained glass windows depicting Pentecost, as interpreted by French artist Claire Tabouret, was formally unveiled on Dec.",
       "forrasok": [
         {
-          "nev": "Aleteia",
-          "cim": "Holy See helps secure new prisoner pardons in Cuba",
-          "url": "https://aleteia.org/2026/12/17/holy-see-helps-secure-new-prisoner-pardons-in-cuba/"
-        },
-        {
-          "nev": "Vatican News",
-          "cim": "Cuba announces Presidential pardon for more than 700 prisoners for Christmas",
-          "url": "https://www.vaticannews.va/en/world/news/2026-12/cuba-announces-presidential-pardon-700-prisoners-for-christmas.html"
-        }
-      ]
-    },
-    {
-      "cim": "Fr. Pasolini: Esther and Mary teach us courage not to let fear decide for us",
-      "lead": "Fr. Roberto Pasolini, Preacher of the Papal Household, delivers his third Advent meditation to Pope Leo XIV and the Roman Curia, reflecting on the figure of Esther who used her high civil position as an opportunity to serve rather than an affirmation of her own self-worth. Read all",
-      "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "Fr. Pasolini: Esther and Mary teach us courage not to let fear decide for us",
-          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/preacher-papal-household-pasolini-third-advent-meditation.html"
-        }
-      ]
-    },
-    {
-      "cim": "This Advent, support Palestinian Christians through the olive wood trade",
-      "lead": "Giovanni Salsa reflects on his family ties to Taybeh — one of the last fully Christian villages in the Holy Land — and the increasing importance of the olive wood trade in a time of disrupted tourism.",
-      "forrasok": [
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "This Advent, support Palestinian Christians through the olive wood trade",
-          "url": "https://www.ncronline.org/opinion/advent-support-palestinian-christians-through-olive-wood-trade"
-        }
-      ]
-    },
-    {
-      "cim": "Your letters: Portland guidelines, women's diaconate and Dolores Huerta",
-      "lead": "NCR readers respond stories about the Archdiocese of Portland's ban on extending hands during the Lord's Prayer, women in the church and the death and funeral of activist Dolores Huerta.",
-      "forrasok": [
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "Your letters: Portland guidelines, women's diaconate and Dolores Huerta",
-          "url": "https://www.ncronline.org/opinion/letters-editor/your-letters-portland-guidelines-womens-diaconate-and-dolores-huerta"
-        }
-      ]
-    },
-    {
-      "cim": "How will Democrats conduct investigations?",
-      "lead": "\"With the Democrats in possession of a large number of seats they had previously considered too red to win, they need to figure out how to maintain the coalition that turned out to vote in November,\" Michael Sean Winters writes.",
-      "forrasok": [
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "How will Democrats conduct investigations?",
-          "url": "https://www.ncronline.org/opinion/how-will-democrats-conduct-investigations"
-        }
-      ]
-    },
-    {
-      "cim": "Cardinal Pizzaballa arrives in Gaza ahead of Christmas Mass",
-      "lead": "The Latin Patriarch of Jerusalem will celebrate Christmas Mass at the Holy Family Church, as Gaza's displaced population faces flooding, cold weather and deteriorating living conditions",
-      "forrasok": [
-        {
-          "nev": "Catholic Herald",
-          "cim": "Cardinal Pizzaballa arrives in Gaza ahead of Christmas Mass",
-          "url": "https://thecatholicherald.com/article/cardinal-pizzaballa-arrives-in-gaza-ahead-of-christmas-mass"
-        }
-      ]
-    },
-    {
-      "cim": "Chicago White Sox ‘Pope Hat’ added to National Baseball Hall of Fame",
-      "lead": "The giveaway hat was distributed during a game honouring the Chicago-born pontiff, a lifelong White Sox fan",
-      "forrasok": [
-        {
-          "nev": "Catholic Herald",
-          "cim": "Chicago White Sox ‘Pope Hat’ added to National Baseball Hall of Fame",
-          "url": "https://thecatholicherald.com/article/chicago-white-sox-pope-hat-added-to-national-baseball-hall-of-fame"
-        }
-      ]
-    },
-    {
-      "cim": "Congressman threatens to freeze US military aid to Egypt over jailed Christian",
-      "lead": "Rep. Riley Moore says he will work with colleagues to freeze US military assistance unless Egypt releases Said Abdelrazek, who faces charges after converting from Islam to Christianity",
-      "forrasok": [
-        {
-          "nev": "Catholic Herald",
-          "cim": "Congressman threatens to freeze US military aid to Egypt over jailed Christian",
-          "url": "https://thecatholicherald.com/article/congressman-threatens-to-freeze-us-military-aid-to-egypt-over-jailed-christian"
-        }
-      ]
-    },
-    {
-      "cim": "Patriarch Pizzaballa makes Christmas visit to Holy Family Parish",
-      "lead": "The Latin Patriarch of Jerusalem arrives in the Gaza Strip, accompanied by the Superior General of the Missionaries of Charity, for his customary pastoral visit to the Holy Family Parish ahead of Christmas. During his visit, Cardinal Pierbattista Pizzaballa will meet with families, the elderly, children, and those…",
-      "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "Patriarch Pizzaballa makes Christmas visit to Holy Family Parish",
-          "url": "https://www.vaticannews.va/en/church/news/2026-12/patriarch-pizzaballa-makes-christmas-visit-to-holy-family-parish.html"
+          "nev": "The Pillar",
+          "cim": "Notre Dame’s new windows: More hip replacement than hip",
+          "url": "https://www.pillarcatholic.com/p/notre-dames-new-windows-more-hip"
         }
       ]
     }
