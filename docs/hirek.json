@@ -1,129 +1,103 @@
 {
-  "datum": "2026-12-26",
-  "generalva": "2026-12-26T12:14+01:00",
+  "datum": "2026-12-27",
+  "generalva": "2026-12-27T12:25+01:00",
   "hazai": [
     {
-      "cim": "Amikor Isten lehajol az emberhez – II. János Pál pápa karácsonyi üzenete",
-      "lead": "„Isten végtelen leereszkedése” – így fogalmazta meg II. János Pál pápa a megtestesülés titkát. Karácsonykor az örök Ige belépett az emberi történelembe, magára vette törékeny emberi természetünket, és a világ Megváltójaként közénk érkezett. „Mialatt minden hallgatásba burkolózott és az éjszaka közepéhez érkezett, a Te…",
+      "cim": "Az Eucharisztia ünneplése 172/1",
+      "lead": "Sztankó Attila liturgikus jegyzetét olvashatják.",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Az Eucharisztia ünneplése 172/1",
+          "url": "https://magyarkurir.hu/hirek/az-eucharisztia-unneplese-172-1"
+        }
+      ]
+    },
+    {
+      "cim": "Miért hagyja ki sok ausztrál katolikus a vasárnapi szentmisét?",
+      "lead": "A miséről rendszeresen távolmaradók több, mint fele hisz Jézus valóságos jelenlétében, és állítja, hogy a hit „nagyon fontos számára”. Akkor mégis, miért nem járnak misére? Egy ausztrál katolikusok között végzett friss átfogó tanulmány azokat vizsgálta, akik nem látogatják rendszeresen a vasárnapi szentmisét. Arra a…",
       "forrasok": [
         {
           "nev": "Zarándok.ma",
-          "cim": "Amikor Isten lehajol az emberhez – II. János Pál pápa karácsonyi üzenete",
-          "url": "https://zarandok.ma/ii-janos-pal-papa-karacsonyi-uzenet-isten-lehajol/"
-        },
+          "cim": "Miért hagyja ki sok ausztrál katolikus a vasárnapi szentmisét?",
+          "url": "https://zarandok.ma/miert-hagyja-ki-sok-ausztral-katolikus-a-vasarnapi-szentmiset/"
+        }
+      ]
+    },
+    {
+      "cim": "A vértanúk életszentsége a remény és a megtérés fénye – Leó pápa Úrangyala imája",
+      "lead": "Jézus születése új történetet nyit meg mindannyiunk számára, Karácsonykor Isten nekünk ajándékozza a Megváltót. Szent István első vértanú tanúskodik erről a megújulásról: Krisztus szeretetének ereje győzedelmeskedik az erőszak és a halál felett – tanította katekézisében Leó pápa István diakónus ünnepén. Olvasd el…",
+      "forrasok": [
         {
           "nev": "Vatican News (magyar)",
-          "cim": "Leó pápa homíliája Karácsony éjjelén: Már nem vagyunk egyedül, az Úr velünk van!",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-ejfeli-mise-karacsony-nem-vagyunk-egyedul-szuletes.html"
-        },
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Ternyák Csaba érsek karácsonykor: Isten emberré lett, hogy mi Isten gyermekeivé lehessünk",
-          "url": "https://magyarkurir.hu/hirek/ternyak-csaba-ersek-karacsonykor-isten-emberre-lett-hogy-mi-isten-gyermekeive-lehessunk"
+          "cim": "A vértanúk életszentsége a remény és a megtérés fénye – Leó pápa Úrangyala imája",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-urangyala-szent-istvan-vertanu-eletszentseg-remeny-megteres.html"
         }
       ]
     },
     {
-      "cim": "A békesség fejedelmének hűséges szolgája – Szent István első vértanú tanúságtétele",
-      "lead": "Karácsony másnapján az Egyház Szent István első vértanúra emlékezik. Ahogy Prohászka Ottokár püspök írta 1904-ben: „Az Úr bölcsőjénél az egyházi évben áll: az első diákonus, a szeretet szolgája. /…/ Kommentárja a Megváltó szeretetének, szíve az övé és vére.” Nüsszai Szent Gergely egyik beszéde elején úgy fogalmazott…",
+      "cim": "Szent János apostol és evangélista",
+      "lead": "December 27. János apostol, a szeretett tanítvány ünnepe. Csak Szent Pál fogható hozzá fogékonyság és a teológiai gondolkodás mélysége tekintetében. Jánosé a nagy szó: Isten a szeretet.",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Szent János apostol és evangélista",
+          "url": "https://magyarkurir.hu/hirek/szent-janos-apostol"
+        }
+      ]
+    },
+    {
+      "cim": "Útravaló – 2026. december 27., karácsony utáni 1. vasárnap, a Szent Család: Jézus, Mária és József",
+      "lead": "Napról napra közreadjuk a napi olvasmányokhoz, illetve az adott nap szentjéhez kapcsolódó gondolatokat az Adoremus liturgikus kiadványból. Decemberben Várnai Péter címzetes prépost ad útravalót.",
+      "forrasok": [
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Útravaló – 2026. december 27., karácsony utáni 1. vasárnap, a Szent Család: Jézus, Mária és József",
+          "url": "https://magyarkurir.hu/hirek/utravalo-2026-december-27-karacsony-utani-1-vasarnap-szent-csalad-jezus-maria-es-jozsef"
+        }
+      ]
+    },
+    {
+      "cim": "361. nap: Ítélet és bűnbánat",
+      "lead": "Korszak: Az Egyház Ima Mennyei Atyánk, dicsőítünk téged és hálát adunk neked. Köszönjük, hogy idevezettél minket és hálát adunk Szent Pál Filemonnak írt leveléért is. Jó voltál hozzánk, és betekintést engedtél a végső ítélet természetébe, valamint megmutattad azt is, hogy bármilyen szép is ez a világ, legbelül azért…",
       "forrasok": [
         {
           "nev": "Zarándok.ma",
-          "cim": "A békesség fejedelmének hűséges szolgája – Szent István első vértanú tanúságtétele",
-          "url": "https://zarandok.ma/a-bekesseg-fejedelmenek-huseges-szolgaja-szent-istvan-elso-vertanu-tanusagtetele/"
-        },
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Szent István első vértanú",
-          "url": "https://magyarkurir.hu/hirek/szent-istvan-elso-vertanu1226"
+          "cim": "361. nap: Ítélet és bűnbánat",
+          "url": "https://zarandok.ma/361-nap-itelet-es-bunbanat/"
         }
       ]
     },
     {
-      "cim": "Párhuzamos életrajzok – Beszélgetés Boldog Salkaházi Sára és Brenner János vértanúról Szombathelyen",
-      "lead": "A szombathelyi Martineum Felnőttképző Akadémián rendezett Lélek szava esték című programon december 15-én Boldog Salkaházi Sára és Boldog Brenner János életútja, a két vértanú sorsában megmutatkozó lelki párhuzamok kerültek a középpontba.",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Párhuzamos életrajzok – Beszélgetés Boldog Salkaházi Sára és Brenner János vértanúról Szombathelyen",
-          "url": "https://magyarkurir.hu/hirek/parhuzamos-eletrajzok-beszelgetes-boldog-salkahazi-sara-es-brenner-janos-vertanurol-szombathelyen"
-        }
-      ]
-    },
-    {
-      "cim": "Boldog 100. születésnapot, Micimackó! – 5 keresztény igazság, amit már egy évszázada tanít nekünk",
-      "lead": "A Százholdas Pagony telis-tele van nagyon különböző jellemekkel – a szorongó Malackától kezdve a fontoskodó Nyuszin át a mindentudó Bagolyig –, mégis, minden különbségük ellenére igazi közösséget alkotnak. Száz évvel ezelőtt – 1926. október 14-én – mutatta be először A. A. Milne író a világnak Micimackót, számos…",
+      "cim": "Napi ráhangoló: A hit gyógyítja családi kapcsolatainkat",
+      "lead": "Szent Család vasárnapja Ter 15,1-6;21,1-3; Zsid 11,8.11-12.17-19; Lk 2,22-40 „Mivel hitt, azért engedelmeskedett az, akit Ábrahámnak hívnak, hogy elköltözzék arra a helyre, amelyet örökségül kellett kapnia. Elköltözött, bár nem tudta, hová megy. Mivel hitt, azért nyert még a meddő Sára is erőt magzat foganására, még…",
       "forrasok": [
         {
           "nev": "Zarándok.ma",
-          "cim": "Boldog 100. születésnapot, Micimackó! – 5 keresztény igazság, amit már egy évszázada tanít nekünk",
-          "url": "https://zarandok.ma/micimacko-5-kereszteny-igazsag-amit-tanit-nekunk/"
+          "cim": "Napi ráhangoló: A hit gyógyítja családi kapcsolatainkat",
+          "url": "https://zarandok.ma/napi-rahangolo-a-hit-gyogyitja-csaladi-kapcsolatainkat/"
         }
       ]
     },
     {
-      "cim": "Váljunk új emberekké – Forsthoffer Ágnes karácsonyról, békéről és Ferenc pápa meglepetéséről",
-      "lead": "Advent idején Forsthoffer Ágnessel, az Országgyűlés elnökével találkoztunk, aki 2026. július 20-ától augusztus 18-áig ideiglenesen a köztársasági elnöki jogköröket gyakorolta. Vele beszélgettünk az életéről, munkájáról, szolgálatáról, meggyőződéséről, egy Ferenc pápához kötődő kedves személyes emlékéről és a karácsony…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "Váljunk új emberekké – Forsthoffer Ágnes karácsonyról, békéről és Ferenc pápa meglepetéséről",
-          "url": "https://magyarkurir.hu/hirek/valjunk-uj-emberekke-forsthoffer-agnes-karacsonyrol-bekerol-es-ferenc-papa-meglepeteserol"
-        }
-      ]
-    },
-    {
-      "cim": "360. nap: A mennyei imádás",
-      "lead": "Korszak: Az Egyház Ima Mennyei Atyánk, áldunk és dicsőítünk téged. Hálát adunk neked, hogy elvezettél minket a mai napig, a 360. napig. Kérünk, járj velünk továbbra is! Leginkább pedig azt kérjük, hogy vezess minket, hiszen a vezetésed nélkül, az igéd nélkül teljesen elveszettek vagyunk. Jézus nevében kérünk, segíts…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "360. nap: A mennyei imádás",
-          "url": "https://zarandok.ma/360-nap-a-mennyei-imadas/"
-        }
-      ]
-    },
-    {
-      "cim": "Napi ráhangoló: Karácsony, amely állásfoglalásra késztet",
-      "lead": "December 26., Szent István első vértanú ApCsel 6,8-10; 7,54-59; Mt 10,17-22 „Nem ti fogtok beszélni, hanem majd Atyátok Lelke szól belőletek.” Isten Szentlelke nem fél ünneprontónak látszani, és egy brutális kivégzés felidézésével a karácsonyi idillt egy szempillantás alatt összetörni. Nem akarja, hogy egy napra is…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "Napi ráhangoló: Karácsony, amely állásfoglalásra késztet",
-          "url": "https://zarandok.ma/napi-rahangolo-karacsony-amely-allasfoglalasra-kesztet/"
-        }
-      ]
-    },
-    {
-      "cim": "A remény a végtelen kezdete – Beszélgetés Halmai Tamással magyar költők karácsonyi verseiről",
-      "lead": "A magyar költészetben számtalan vers jelent meg a karácsonyról, költőinket mindig erősen foglalkoztatta a világot megváltó Szeretet-Isten, Jézus Krisztus születésének rendkívüli, semmi máshoz nem hasonlítható eseménye. A karácsony és az irodalom kapcsolatáról Halmai Tamás József Attila-díjas költővel, esszéistával…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "A remény a végtelen kezdete – Beszélgetés Halmai Tamással magyar költők karácsonyi verseiről",
-          "url": "https://magyarkurir.hu/hirek/a-remeny-vegtelen-kezdete-beszelgetes-halmai-tamassal-magyar-koltok-karacsonyi-verseirol"
-        }
-      ]
-    },
-    {
-      "cim": "Karácsony az Isten háta mögött – avagy két pap személyes gondolatai az ünnep valódi ajándékáról",
-      "lead": "Mi történik, ha karácsonykor sem változik meg mindaz, ami fáj, és a gondosan előkészített ünnep mögött is sötétség marad? Csepregi Róbert atya és Lőw Gergely atya személyes történeteken, a karácsony nehézségein és egy különleges lengyel szokáson keresztül vezetnek közelebb az ünnep valódi titkához: Isten akkor is…",
+      "cim": "Mély, igazi hitet kell mutatnunk az ateista, a pogány és az álkeresztény felé",
+      "lead": "Karácsonykor Jézus Krisztus születését ünnepeljük, aki nemcsak Isten közelségét hozta el az emberiségnek, hanem saját emberségünk újrafelfedezésére is hív bennünket. Alpek Gergely atya ünnepi gondolatai arra emlékeztetnek: a világ zajában, a megosztottság és az indulatok közepette sem szabad szem elől tévesztenünk a…",
       "forrasok": [
         {
           "nev": "777",
-          "cim": "Karácsony az Isten háta mögött – avagy két pap személyes gondolatai az ünnep valódi ajándékáról",
-          "url": "https://777blog.hu/2026/12/24/karacsony-az-isten-hata-mogott-avagy-ket-pap-szemelyes-gondolatai-az-unnep-valodi-ajandekarol/"
+          "cim": "Mély, igazi hitet kell mutatnunk az ateista, a pogány és az álkeresztény felé",
+          "url": "https://777blog.hu/2026/12/26/mely-igazi-hitet-kell-mutatnunk-az-ateista-a-pogany-es-az-alkereszteny-fele/"
         }
       ]
     },
     {
-      "cim": "Pizzaballa bíboros, jeruzsálemi latin pátriárka karácsonyi üzenete: Ne törődjünk bele!",
-      "lead": "Ne törődjünk bele! Ne adjuk meg magunkat a kétségbeesésnek! – áll Pierbattista Pizzaballa bíboros, jeruzsálemi latin pátriárka karácsonyi üzenetében, melyet a patriárkátus honlapján tett közzé december 22-én kedden. A ferences bíboros pátriárka üzenetében hangsúlyozza: „Jézus betlehemi születése megmutatja nekünk…",
+      "cim": "Leó pápa karácsonyi üzenete és Urbi et Orbi áldása: Ébredj fel, ember, mert Isten érted lett ember!",
+      "lead": "December 25-én pénteken délben XIV. Leó pápa a szentmise után a Szent Péter bazilika loggiájáról mondta el karácsonyi üzenetét és adott Urbi et Orbi áldást. Beszédében az emberi méltóság és felelősség újbóli tudatosítására hívott. Sorra vette a világunkat beborító sötétség megnyilvánulásait, különösen a gyermekek…",
       "forrasok": [
         {
           "nev": "Vatican News (magyar)",
-          "cim": "Pizzaballa bíboros, jeruzsálemi latin pátriárka karácsonyi üzenete: Ne törődjünk bele!",
-          "url": "https://www.vaticannews.va/hu/egyhaz/news/2026-12/pizzaballa-jeruzsalem-patriarka-karacsonyi-uzenet-beke-ero.html"
+          "cim": "Leó pápa karácsonyi üzenete és Urbi et Orbi áldása: Ébredj fel, ember, mert Isten érted lett ember!",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-karacsonyi-uzenet-urbi-et-orbi-aldas-sotetseg-feny-vilag.html"
         }
       ]
     }
@@ -139,9 +113,41 @@
           "url": "https://aleteia.org/2026/12/25/pope-leos-christmas-day-homily-and-photos/"
         },
         {
-          "nev": "National Catholic Reporter",
-          "cim": "At Christmas, Pope Leo leans into pro-human message",
-          "url": "https://www.ncronline.org/christmas-pope-leo-leans-pro-human-message"
+          "nev": "Catholic Herald",
+          "cim": "Obituary: Cardinal Justin Rigali dies at 91",
+          "url": "https://thecatholicherald.com/article/obituary-cardinal-justin-rigali"
+        },
+        {
+          "nev": "Vatican News",
+          "cim": "Pope Leo expresses gratitude for life of US Cardinal Justin Rigali",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mourns-cardinal-justin-rigali-death.html"
+        }
+      ]
+    },
+    {
+      "cim": "F1’s youngest champ brings his family to Pope Leo",
+      "lead": "Few 20-year-olds close out the year by handing a world-championship racing helmet to the pope. In fact, maybe no 20-year-old in history has done that. Yet on December 21, 2026, Italian Formula 1 sensation Kimi Antonelli walked into the Vatican with his parents, Marco and Veronica, and his younger sister, Maggie, for a…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "F1’s youngest champ brings his family to Pope Leo",
+          "url": "https://aleteia.org/2026/12/26/f1s-youngest-champ-brings-his-family-to-pope-leo/"
+        },
+        {
+          "nev": "Vatican News",
+          "cim": "Pope: St. Stephen’s martyrdom shows ‘God always brings good out of evil’",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-st-stephen-martyrdom-god-good-over-evil.html"
+        }
+      ]
+    },
+    {
+      "cim": "Pope Leo’s Christmas greetings and “urbi et orbi” blessing",
+      "lead": "As is tradition, Pope Leo gave his blessing for the City of Rome and the world (urbi et orbi) from the balcony of St. Peter’s Square this afternoon. During this solemn blessing, he offered his “Merry Christmas” greetings in Italian, French, English, German, Spanish, Portuguese, Polish, Latin, and even Arabic and…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "Pope Leo’s Christmas greetings and “urbi et orbi” blessing",
+          "url": "https://aleteia.org/2026/12/25/pope-leos-christmas-greetings-and-urbi-et-orbi-blessing/"
         },
         {
           "nev": "Catholic Herald",
@@ -151,111 +157,79 @@
       ]
     },
     {
-      "cim": "Jesus isn’t the only “saint” celebrated on Christmas",
-      "lead": "Unless you follow an extensive “Saint of the Day” calendar, you might be surprised to discover that the Solemnity of the Nativity of Our Lord is not the sole celebration listed for December 25. Of course, the significance of Christmas surpasses any other commemoration, but as many things in life, important events in a…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "Jesus isn’t the only “saint” celebrated on Christmas",
-          "url": "https://aleteia.org/2026/12/25/jesus-isnt-the-only-saint-celebrated-on-christmas/"
-        },
-        {
-          "nev": "Catholic Herald",
-          "cim": "The Catholic saint who proves there’s nothing so English as ‘Merry Christmas’",
-          "url": "https://thecatholicherald.com/article/the-catholic-saint-who-proves-there-s-nothing-so-english-as-merry-christmas"
-        }
-      ]
-    },
-    {
-      "cim": "Pope: Christmas awakens us from the slumber behind ‘so many tragedies’",
-      "lead": "During the traditional Christmas “Urbi et Orbi” message, Pope Leo XIV urges everyone to wake up “from the slumber of reason and responsibility” that lies at the root of the many forms of darkness shrouding the world today, and urges us to “rediscover the meaning of life and the grandeur of creation.” Read all",
+      "cim": "Pope at Angelus: ‘Our homes are privileged places of God’s presence'",
+      "lead": "On the feast of the Holy Family, Pope Leo XIV urges all of us to “reflect on the importance of living our faith within our families, and on the responsibility this entails for each of us.” Read all",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Pope: Christmas awakens us from the slumber behind ‘so many tragedies’",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html"
-        },
-        {
-          "nev": "Catholic Herald",
-          "cim": "The Catholic Herald’s favourite Christmas carols and songs",
-          "url": "https://thecatholicherald.com/article/the-catholic-herald-s-favourite-christmas-carols-and-songs"
+          "cim": "Pope at Angelus: ‘Our homes are privileged places of God’s presence'",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-our-homes-are-privileged-places-gods-presence.html"
         }
       ]
     },
     {
-      "cim": "Lord's Day Reflection: Filled with wisdom!",
-      "lead": "As the Church celebrates the Feast of the Holy Family of Jesus, Mary, and Joseph, Fr. Edmund Power reflects on the theme: “Filled with wisdom!\" Read all",
-      "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "Lord's Day Reflection: Filled with wisdom!",
-          "url": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-holy-family-sunday.html"
-        }
-      ]
-    },
-    {
-      "cim": "Almodóvar's 'Bitter Christmas' ends the cinematic year with a quiet bang",
-      "lead": "The prologue of John's Gospel declares \"the word became flesh and made his dwelling among us.\" In this movie, Raúl, a filmmaker, does the opposite: He takes flesh and turns it back into words.",
+      "cim": "Ratzinger Prize winner says differences between Benedict and Francis were 'exaggerated'",
+      "lead": "Notre Dame theologian John Cavadini speaks to NCR about synodality, the pre-Vatican II Latin Mass and the Augustinian thread connecting three pontificates.",
       "forrasok": [
         {
           "nev": "National Catholic Reporter",
-          "cim": "Almodóvar's 'Bitter Christmas' ends the cinematic year with a quiet bang",
-          "url": "https://www.ncronline.org/culture/almod-vars-bitter-christmas-ends-cinematic-year-quiet-bang"
+          "cim": "Ratzinger Prize winner says differences between Benedict and Francis were 'exaggerated'",
+          "url": "https://www.ncronline.org/vatican/ratzinger-prize-winner-says-differences-between-benedict-and-francis-were-exaggerated"
         }
       ]
     },
     {
-      "cim": "The eco-friendly touch in Pope Leo’s gift",
-      "lead": "In Italy, popes come and go, but panettone remains. Every December, cardinals and ordinary employees alike receive a Christmas package from the Sovereign Pontiff, the contents of which bear the mark of the giver, even over successive pontificates. To understand the origins of this tradition, one must look back to the…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "The eco-friendly touch in Pope Leo’s gift",
-          "url": "https://aleteia.org/2026/12/25/the-eco-friendly-touch-in-pope-leos-gift/"
-        }
-      ]
-    },
-    {
-      "cim": "Pope Leo issues Christmas Day 'wake-up call' for humanity amid AI advancements",
-      "lead": "\"Let us wake up, let us rise, and let us recover our awareness of what it means to be human and to act with humanity!\" the pontiff said.",
-      "forrasok": [
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "Pope Leo issues Christmas Day 'wake-up call' for humanity amid AI advancements",
-          "url": "https://www.ncronline.org/pope-leo-issues-christmas-day-wake-call-humanity-amid-ai-advancements"
-        }
-      ]
-    },
-    {
-      "cim": "Pope: Wars and injustices stem from ‘failure to recognize’ the face God chose",
-      "lead": "Reflecting on the birth of Jesus on Christmas Day, Pope Leo XIV urges everyone to contemplate how “the divine Child reminds us that, in the face of a culture that exalts efficiency and individual success, at the center of history there remains a human face asking to be gazed upon and loved.” Read all",
-      "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "Pope: Wars and injustices stem from ‘failure to recognize’ the face God chose",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-war-injustices-stem-from-failure-recognize-face-god-took-on.html"
-        }
-      ]
-    },
-    {
-      "cim": "Advent and Christmas lectionaries reveal the fullness of who Christ is",
-      "lead": "On Christmas, it is the Gospels that take center stage, each of them indispensable. The cosmic and the particular are intertwined in a way our minds cannot comprehend.",
-      "forrasok": [
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "Advent and Christmas lectionaries reveal the fullness of who Christ is",
-          "url": "https://www.ncronline.org/opinion/ncr-voices/advent-and-christmas-lectionaries-reveal-fullness-who-christ"
-        }
-      ]
-    },
-    {
-      "cim": "Chesterton’s Christmas: seeing the world turned upside down",
-      "lead": "The writer saw in Dickens’s celebration of Christmas something deeper than festivity: the enduring traditions of Christendom and the astonishing mystery of Bethlehem",
+      "cim": "‘Where grace was guide, and God did play the child’",
+      "lead": "St Bede looks forward to the day when God will wipe away the tears of the Holy Innocents and give them the voice of gladness",
       "forrasok": [
         {
           "nev": "Catholic Herald",
-          "cim": "Chesterton’s Christmas: seeing the world turned upside down",
-          "url": "https://thecatholicherald.com/article/chestertons-christmas-seeing-the-world-turned-upside-down"
+          "cim": "‘Where grace was guide, and God did play the child’",
+          "url": "https://thecatholicherald.com/article/where-grace-was-guide-and-god-did-play-the-child"
+        }
+      ]
+    },
+    {
+      "cim": "Liturgy as art",
+      "lead": "The Mass is more than a collection of prayers and ceremonies: like a great work of art, it has the power to move worshippers in ways that cannot easily be put into words",
+      "forrasok": [
+        {
+          "nev": "Catholic Herald",
+          "cim": "Liturgy as art",
+          "url": "https://thecatholicherald.com/article/liturgy-as-art"
+        }
+      ]
+    },
+    {
+      "cim": "Harry Potter fans should be troubled by HBO’s treatment of St Joan of Arc",
+      "lead": "HBO’s decision to turn St Joan of Arc into a witch is a bizarre addition to its Harry Potter reboot – and one that gets the history of a Catholic saint spectacularly wrong",
+      "forrasok": [
+        {
+          "nev": "Catholic Herald",
+          "cim": "Harry Potter fans should be troubled by HBO’s treatment of St Joan of Arc",
+          "url": "https://thecatholicherald.com/article/harry-potter-fans-should-be-troubled-by-hbo-s-treatment-of-st-joan-of-arc"
+        }
+      ]
+    },
+    {
+      "cim": "Archbishop Kulbokas: Missiles strike Kyiv as Christmas truce ends in Ukraine",
+      "lead": "Archbishop Visvaldas Kulbokas, Apostolic Nuncio to Ukraine, tells Vatican News about his recent visit to Zaporizhzhia, where he spent Christmas Eve with the Latin-rite Catholic community and celebrated Christmas Day with the Greek Catholic community. Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Archbishop Kulbokas: Missiles strike Kyiv as Christmas truce ends in Ukraine",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ukraine-apostolic-nuncio-kulbokas-christmas-truce-ended.html"
+        }
+      ]
+    },
+    {
+      "cim": "Cardinal Brislin echoes Pope Leo’s call to protect children",
+      "lead": "In his homily on Christmas Day in Johannesburg, the South African Cardinal called for prayers for children affected by war, violence and exploitation, echoing Pope Leo XIV’s appeal for humanity to awaken to its responsibility towards the most vulnerable. Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Cardinal Brislin echoes Pope Leo’s call to protect children",
+          "url": "https://www.vaticannews.va/en/africa/news/2026-12/cardinal-brislin-echoes-pope-leo-s-call-to-protect-children.html"
         }
       ]
     }
