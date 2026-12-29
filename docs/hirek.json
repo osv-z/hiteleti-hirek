@@ -1,7 +1,39 @@
 {
-  "datum": "2026-12-28",
-  "generalva": "2026-12-28T14:38+01:00",
+  "datum": "2026-12-29",
+  "generalva": "2026-12-29T14:00+01:00",
   "hazai": [
+    {
+      "cim": "XIV. Leó pápa üzenete a Łódź városában tartott 49. Taizéi Európai Találkozóra",
+      "lead": "A Szentatya december 17-én kelt és Pietro Parolin bíboros államtitkár által aláírt hivatalos üzenete a találkozó mottójára – „Ki vagy te?” – épül, és az alábbi főbb gondolatokat fogalmazza meg a fiataloknak: Keresztény identitás és küldetés, a remény tanúi, a találkozó gyümölcseinek továbbadása és végül köszönet a…",
+      "forrasok": [
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "XIV. Leó pápa üzenete a Łódź városában tartott 49. Taizéi Európai Találkozóra",
+          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-uzenet-taize-lodz-lengyel-ifjusagi-talalkozo-ki-vagy-te.html"
+        },
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Elkezdődött a 49. taizéi európai ifjúsági találkozó Łódźban – XIV. Leó pápa is üzenetet küldött",
+          "url": "https://magyarkurir.hu/hirek/elkezdodott-49-taizei-europai-ifjusagi-talalkozo-od-ban-xiv-leo-papa-is-uzenetet-kuldott"
+        }
+      ]
+    },
+    {
+      "cim": "Max, a kis csau-csau, aki beköltözött a pápai háztartásba – a Vatikán tisztázta, kié valójában a kutya",
+      "lead": "Az elmúlt napokban valóságos kis szenzációvá vált egy fehér, bozontos kutyakölyök története a nemzetközi sajtóban. A közösségi médiában és az olasz híradásokban is egyre többször bukkant fel Max, a hat hónapos csau-csau, akiről hamar elterjedt, hogy XIV. Leó pápa új négylábú kedvence. A kutyát állítólag a pápai…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "Max, a kis csau-csau, aki beköltözött a pápai háztartásba – a Vatikán tisztázta, kié valójában a kutya",
+          "url": "https://zarandok.ma/max-kutya-bekoltozott-a-papai-haztartasba-vatikan/"
+        },
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Max, a pápai háztartásba befogadott csaucsau kiskutya",
+          "url": "https://magyarkurir.hu/hirek/max-papai-haztartasba-befogadott-csaucsau-kiskutya"
+        }
+      ]
+    },
     {
       "cim": "A szentebb családokért - Molnár Tamás atya elmélkedése Szent Család vasárnapjára",
       "lead": "A vasárnapi elmélkedések szokásos csütörtöki napja helyett, hiszen ekkor volt Szenteste-napja, előbb megvártuk a Gyermek karácsonyi születését, ezért most, Szent Család ünnepén adjuk közre Tamás atya gondolatait, mely nyitottan szól mindazoknak, akiket a Család ünnepe örömben ér, de szól azoknak is, akiknek a családi…",
@@ -13,117 +45,122 @@
         },
         {
           "nev": "Magyar Kurír",
-          "cim": "Elhunyt Bencik Tamás atya",
-          "url": "https://magyarkurir.hu/hirek/elhunyt-bencik-tamas-atya"
+          "cim": "Bemutatkozik a Vatikáni Rádió magyar szerkesztőségének új munkatársa, Molnár Tamás atya",
+          "url": "https://magyarkurir.hu/hirek/bemutatkozik-vatikani-radio-magyar-szerkesztosegenek-uj-munkatarsa-molnar-tamas-atya"
         }
       ]
     },
     {
-      "cim": "Leó pápa Szent Család vasárnapján: Otthonaink Isten jelenlétének kiváltságos helyei",
-      "lead": "Egymást váltják az ünnepnapok az idei Karácsony táján, így a tegnapi, szombati Szent István vértanú diakónus emléknapját most a Szent Család vasárnapja követte. Az Örök Város tele van turistákkal és zarándokokkal, így most is szépen megtelt a Szent Péter tér, hogy a hívek lássák Szent Péter utódát és hallják a…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "Leó pápa Szent Család vasárnapján: Otthonaink Isten jelenlétének kiváltságos helyei",
-          "url": "https://zarandok.ma/leo-papa-szent-csalad-vasarnapjan-otthonaink-isten-jelenletenek-kivaltsagos-helyei/"
-        },
-        {
-          "nev": "Vatican News (magyar)",
-          "cim": "Leó pápa Úrangyala imája Szent Család vasárnapján: a megváltás jelei a hétköznapokban",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-urangyala-szent-csalad-vasarnap-jelei-a-hetkoznapokban.html"
-        }
-      ]
-    },
-    {
-      "cim": "A szeretet nyelvén – Hallássérült hívekkel ünnepelt szentmisét karácsonykor Mohos Gábor püspök",
-      "lead": "Karácsony másnapján, december 26-án ismét a budapest-tabáni Alexandriai Szent Katalin-templomban gyűltek össze a siket és nagyothalló hívek. A közösség tagjai örömmel üdvözölték egymást, ki jelnyelven, ki hangzó nyelven. Az eseményről Lauer Tamás állandó diakónus, az Esztergom-Budapesti Főegyházmegye…",
+      "cim": "Karácsony története mindannyiunk életében játszódik – Pásztorjáték a veszprémi főszékesegyházban",
+      "lead": "December 24-én a veszprémi Szent Mihály-főszékesegyházban a hagyományos pásztorjáték keretében a Padányi Katolikus Iskola és a Szilágyi Keresztény Iskola diákjai elevenítették meg Jézus Krisztus születésének történetét. Az előadást követően Udvardy György veszprémi érsek szeretettel és hálával köszönte meg a gyermekek…",
       "forrasok": [
         {
           "nev": "Magyar Kurír",
-          "cim": "A szeretet nyelvén – Hallássérült hívekkel ünnepelt szentmisét karácsonykor Mohos Gábor püspök",
-          "url": "https://magyarkurir.hu/hirek/a-szeretet-nyelven-hallasserult-hivekkel-unnepelt-szentmiset-karacsonykor-mohos-gabor-puspok"
+          "cim": "Karácsony története mindannyiunk életében játszódik – Pásztorjáték a veszprémi főszékesegyházban",
+          "url": "https://magyarkurir.hu/hirek/karacsony-tortenete-mindannyiunk-eleteben-jatszodik-pasztorjatek-veszpremi-foszekesegyhazban"
         }
       ]
     },
     {
-      "cim": "Mirko Štefković nagybecskereki megyéspüspök karácsonyi üzenete",
-      "lead": "Az alábbiakban Mirko Štefković nagybecskereki megyéspüspök karácsonyi üzenetét teljes terjedelmében közöljük.",
+      "cim": "Az Új Ember december 6-ai száma",
+      "lead": "A tartalomból: Találkozás Korzenszky Richárd bencés szerzetessel Az egyházi iskolák új nézőpontból Marton Zsolt püspök üzenete a családoknak Megjelent Salvatore Cernuzio Ferenc pápáról szóló könyvének magyar fordítása Adventi elcsendesedésre ajánljuk A Az Új Ember december 6-ai száma bejegyzés először a Magyar Kurír…",
+      "forrasok": [
+        {
+          "nev": "Új Ember",
+          "cim": "Az Új Ember december 6-ai száma",
+          "url": "https://ujember.hu/az-uj-ember-december-6-ai-szama/"
+        }
+      ]
+    },
+    {
+      "cim": "Az MI elvégezte az egyetemet, de kié a diploma? – A felsőoktatás új válsága",
+      "lead": "A The Pillar nevű katolikus portál egy mesterséges intelligenciával kapcsolatos, rendkívül érdekes cikkre hívja fel a figyelmet. A New York Times 2026. december 14-i számában megjelent, „I Enrolled an A.I. Agent in College. It Just Graduated.” („Beírattam egy MI-ügynököt az egyetemre. Most diplomázott.”) című cikkben…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "Az MI elvégezte az egyetemet, de kié a diploma? – A felsőoktatás új válsága",
+          "url": "https://zarandok.ma/mi-elvegezte-az-egyetemet-de-kie-a-diploma/"
+        }
+      ]
+    },
+    {
+      "cim": "Kovács Gergely érsek és Kerekes László segédpüspök karácsonyi üzenete",
+      "lead": "Kovács Gergely gyulafehérvári érsek, a romániai örmény katolikus ordinariátus apostoli kormányzója és Kerekes László gyulafehérvári segédpüspök karácsonyi üzenetét olvashatják.",
       "forrasok": [
         {
           "nev": "Magyar Kurír",
-          "cim": "Mirko Štefković nagybecskereki megyéspüspök karácsonyi üzenete",
-          "url": "https://magyarkurir.hu/hirek/mirko-tefkovi-nagybecskereki-megyespuspok-karacsonyi-uzenete-160989"
+          "cim": "Kovács Gergely érsek és Kerekes László segédpüspök karácsonyi üzenete",
+          "url": "https://magyarkurir.hu/hirek/kovacs-gergely-ersek-es-kerekes-laszlo-segedpuspok-karacsonyi-uzenete-161067"
         }
       ]
     },
     {
-      "cim": "Mindig az ünnepelt legyen a középpontban – Találkozás Franco Annoni amatőr betlehemkészítővel",
-      "lead": "Az olasz Franco Annoni és magyar felesége, Enikő ötvenhét éve házasok. Születésükkor csak matematikai valószínűsége volt annak, hogy egyszer majd egymásra találnak, de esetükben igazolódott az örök igazság: Isten útjai kifürkészhetetlenek.",
+      "cim": "Az újrakezdés reménye a szeretetből fakad – Fogvatartottakkal ünnepelt Székely János Szombathelyen",
+      "lead": "Székely János szombathelyi megyéspüspök december 22-én, kedden szentmisét mutatott be a Szombathelyi Országos Büntetés-végrehajtási Intézet kápolnájában. A liturgián, amelyen az egyházmegye főpásztora a keresztség szentségében részesített egy elítéltet, huszonhét fogvatartott vett részt.",
       "forrasok": [
         {
           "nev": "Magyar Kurír",
-          "cim": "Mindig az ünnepelt legyen a középpontban – Találkozás Franco Annoni amatőr betlehemkészítővel",
-          "url": "https://magyarkurir.hu/hirek/mindig-az-unnepelt-legyen-kozeppontban-latogatas-franco-annoni-betlehemkeszito-muhelyeben"
+          "cim": "Az újrakezdés reménye a szeretetből fakad – Fogvatartottakkal ünnepelt Székely János Szombathelyen",
+          "url": "https://magyarkurir.hu/hirek/az-ujrakezdes-remenye-szeretetbol-fakad-fogvatartottakkal-unnepelt-szekely-janos-szombathelyen"
         }
       ]
     },
     {
-      "cim": "Két Magyarországgal szomszédos országba látogat XIV. Leó pápa 2027-ben",
-      "lead": "Horvátországba és Szlovéniába is apostoli látogatást tesz XIV. Leó pápa 2027 májusában. A május 15–17. közötti út során a Szentatya két olyan közép-európai országba érkezik, amelyekkel Magyarországot szoros történelmi és egyházi kapcsolatok fűzik össze. A Szentszék tájékoztatása szerint a pápa május 15–16-án…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "Két Magyarországgal szomszédos országba látogat XIV. Leó pápa 2027-ben",
-          "url": "https://zarandok.ma/leo-papa-latogatas-2-magyarorszaggal-szomszedos-orszag/"
-        }
-      ]
-    },
-    {
-      "cim": "362. nap: A Napba öltözött asszony",
-      "lead": "Korszak: Az Egyház Ima Mennyei Atyánk, dicsérünk téged. Hálát adunk neked. Ismét köszönjük neked a te igédet. Köszönjük a zsidókhoz írt levelet is. Kérünk, nyisd meg értelmünket, világosíts meg minket, hogy megértsük, amit olvasunk, megértsük, amit hallunk! Kérünk, készítsd elő szívünket! Készítsd elő szívünket az…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "362. nap: A Napba öltözött asszony",
-          "url": "https://zarandok.ma/362-nap-a-napba-oltozott-asszony/"
-        }
-      ]
-    },
-    {
-      "cim": "Napi ráhangoló: A hit gyógyítja családi kapcsolatainkat",
-      "lead": "Szent Család vasárnapja Ter 15,1-6;21,1-3; Zsid 11,8.11-12.17-19; Lk 2,22-40 „Mivel hitt, azért engedelmeskedett az, akit Ábrahámnak hívnak, hogy elköltözzék arra a helyre, amelyet örökségül kellett kapnia. Elköltözött, bár nem tudta, hová megy. Mivel hitt, azért nyert még a meddő Sára is erőt magzat foganására, még…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "Napi ráhangoló: A hit gyógyítja családi kapcsolatainkat",
-          "url": "https://zarandok.ma/napi-rahangolo-a-hit-gyogyitja-csaladi-kapcsolatainkat/"
-        }
-      ]
-    },
-    {
-      "cim": "Leó pápa részvéttávirata Justin Rigali bíboros, nyugalmazott philadelphiai érsek halálára",
-      "lead": "Justin Francis Rigali bíboros, Philadelphia nyugalmazott érseke Szent Karácsony napján, 91 éves korában hunyt el az Egyesült Államokban, a Missouri állambeli St. Louisban. A Szentatya szomorúságának és együttérzésének adott hangot Justin Rigali bíboros, Philadelphia nyugalmazott érsekének halálhírére. Olvasd el mindet",
+      "cim": "Mozambik: támadás érte a manliai keresztény közösséget – több mint 30 halott",
+      "lead": "„34 lefejezett férfit találtunk meg, a többiek sorsáról viszont nincs tudomásunk. Ez történik jelenleg. Kilenc éve élünk ebben a helyzetben” – jelentette ki vasárnap a Szent Család ünnepére tartott homíliájában António Juliasse püspök, a Pemba-i egyházmegye apostoli kormányzója, akit nemrég Beira érsekévé neveztek ki…",
       "forrasok": [
         {
           "nev": "Vatican News (magyar)",
-          "cim": "Leó pápa részvéttávirata Justin Rigali bíboros, nyugalmazott philadelphiai érsek halálára",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-reszvettavirat-justin-rigali-biboros-philadelphia-ersek.html"
+          "cim": "Mozambik: támadás érte a manliai keresztény közösséget – több mint 30 halott",
+          "url": "https://www.vaticannews.va/hu/egyhaz/news/2026-12/mozambik-tamadas-dzsihadista-manlia-kereszteny-kozosseg-halottak.html"
         }
       ]
     },
     {
-      "cim": "A vértanúk életszentsége a remény és a megtérés fénye – Leó pápa Úrangyala imája",
-      "lead": "Jézus születése új történetet nyit meg mindannyiunk számára, Karácsonykor Isten nekünk ajándékozza a Megváltót. Szent István első vértanú tanúskodik erről a megújulásról: Krisztus szeretetének ereje győzedelmeskedik az erőszak és a halál felett – tanította katekézisében Leó pápa István diakónus ünnepén. Olvasd el…",
+      "cim": "Fridolin Ambongo kinshasai bíboros a pusztító árvizekről: Felelősség és megelőzés",
+      "lead": "A Kongói Demokratikus Köztársaságban a 17 millió lakosú fővárost, Kinshasát sújtó pusztító esőzések, valamint az azokat követő földcsuszamlások és földomlások nyomán a város bíboros-érseke mély fájdalmát fejezi ki az ismétlődő emberi tragédiák miatt, és felelősségre vonja a kormányzatot, rámutatva a strukturális…",
       "forrasok": [
         {
           "nev": "Vatican News (magyar)",
-          "cim": "A vértanúk életszentsége a remény és a megtérés fénye – Leó pápa Úrangyala imája",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-urangyala-szent-istvan-vertanu-eletszentseg-remeny-megteres.html"
+          "cim": "Fridolin Ambongo kinshasai bíboros a pusztító árvizekről: Felelősség és megelőzés",
+          "url": "https://www.vaticannews.va/hu/egyhaz/news/2026-12/ambongo-biboros-kinshasa-arviz-aldozatok-felelosseg-megelozes.html"
         }
       ]
     }
   ],
   "nemzetkozi": [
+    {
+      "cim": "Cuban and US Bishops appeal for peace and dialogue following US strike",
+      "lead": "The Bishops of Cuba and the United States urge their governments to pursue dialogue and safeguard the welfare of the Cuban people, as the Cuban Bishops recall Pope Leo XIV’s appeal to avoid violence and further suffering. Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Cuban and US Bishops appeal for peace and dialogue following US strike",
+          "url": "https://www.vaticannews.va/en/church/news/2026-12/cuba-united-states-bishops-appeal-peace-after-us-strike.html"
+        },
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "US launches military strike on Cuba after global appeals for peace",
+          "url": "https://www.ncronline.org/news/us-launches-military-strike-cuba-after-global-appeals-peace"
+        }
+      ]
+    },
+    {
+      "cim": "US raid targets military facility and naval shipyard in Cuba",
+      "lead": "The United States launches a strike on a military facility and naval shipyard in the port of Havana, targeting what Washington describes as Cuba’s offensive drone and missile program. The Holy See is closely following the situation in Cuba. Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "US raid targets military facility and naval shipyard in Cuba",
+          "url": "https://www.vaticannews.va/en/world/news/2026-12/us-military-attack-targets-shipyard-havana-cuba.html"
+        },
+        {
+          "nev": "Catholic Herald",
+          "cim": "US strikes Cuba’s military facilities amid escalating tensions",
+          "url": "https://thecatholicherald.com/article/us-strikes-cuba-s-military-facilities-amid-escalating-tensions"
+        }
+      ]
+    },
     {
       "cim": "Is the Coventry Carol a Christmas Song?",
       "lead": "Whenever people ask for my favorite Christmas Carol, I used to enthusiastically respond how much I love “Lullay, Lully,” by Philip Stopford. I thought it was very beautiful. I still do. But after a while I realized that it’s a somewhat strange choice. It isn’t that the hymn isn’t gorgeous, but that I’d thought it was…",
@@ -141,111 +178,79 @@
       ]
     },
     {
-      "cim": "Archbishop Kulbokas: Missiles strike Kyiv as Christmas truce ends in Ukraine",
-      "lead": "Archbishop Visvaldas Kulbokas, Apostolic Nuncio to Ukraine, tells Vatican News about his recent visit to Zaporizhzhia, where he spent Christmas Eve with the Latin-rite Catholic community and celebrated Christmas Day with the Greek Catholic community. Read all",
+      "cim": "Pope expresses condolences following death of Cardinal Julián Herranz",
+      "lead": "The Spanish cardinal, former president of the Pontifical Council for Legislative Texts, died on Tuesday, 29 December. The Pope will preside over his funeral Mass in St Peter’s Basilica on Wednesday. Read all",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Archbishop Kulbokas: Missiles strike Kyiv as Christmas truce ends in Ukraine",
-          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ukraine-apostolic-nuncio-kulbokas-christmas-truce-ended.html"
-        },
-        {
-          "nev": "Catholic Herald",
-          "cim": "Russia strikes Kyiv an hour after Christmas ceasefire ends",
-          "url": "https://thecatholicherald.com/article/russia-strikes-kyiv-an-hour-after-christmas-ceasefire-ends"
+          "cim": "Pope expresses condolences following death of Cardinal Julián Herranz",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-telegram-condolences-death-cardinal-herranz.html"
         }
       ]
     },
     {
-      "cim": "Our homes are places of God’s presence: Pope Leo",
-      "lead": "Pope Leo led the midday Angelus this Sunday in St. Peter’s Square, as he did yesterday, inviting the faithful to reflect on today’s Feast of the Holy Family. As the Gospel reading recounts Jesus’ presentation in the Temple, Pope Leo reflected on Jesus’ identity is revealed through an “ordinary scene from everyday…",
+      "cim": "Top 10 New Years resolutions from monks and nuns",
+      "lead": "January 1st – time to dust off those resolutions! No, really this year will be different. I’ll keep it. Really. It’s easy to make resolutions in late December or early January. Hard to keep them in February. Before entering the monastery, I’d occasionally try to improve aspects of my life. Usually with mixed success…",
       "forrasok": [
         {
           "nev": "Aleteia",
-          "cim": "Our homes are places of God’s presence: Pope Leo",
-          "url": "https://aleteia.org/2026/12/27/our-homes-are-places-of-gods-presence-pope-leo/"
-        },
-        {
-          "nev": "Vatican News",
-          "cim": "Pope at Angelus: ‘Our homes are privileged places of God’s presence'",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-our-homes-are-privileged-places-gods-presence.html"
+          "cim": "Top 10 New Years resolutions from monks and nuns",
+          "url": "https://aleteia.org/2026/12/29/top-10-new-years-resolutions-from-monks-and-nuns/"
         }
       ]
     },
     {
-      "cim": "Priestly formation and evangelization, with Cardinal Thomas Collins",
-      "lead": "JD is joined by Archbishop Emeritus Cardinal Thomas Collins of Toronto.",
-      "forrasok": [
-        {
-          "nev": "The Pillar",
-          "cim": "Priestly formation and evangelization, with Cardinal Thomas Collins",
-          "url": "https://www.pillarcatholic.com/p/priestly-formation-and-evangelization"
-        }
-      ]
-    },
-    {
-      "cim": "John Paul II Foundation honors Vilnius hospice for care of the sick",
-      "lead": "The John Paul II Vatican Foundation announces that the Blessed Father Michał Sopoćko Hospice in Vilnius, the only hospice center in Lithuania, established and run by Sr. Michaela Rak ZSJM, has been named the recipient of the 2026 Pope John Paul II Vatican Award. Read all",
-      "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "John Paul II Foundation honors Vilnius hospice for care of the sick",
-          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ohn-paul-ii-vatican-foundation-honors-vilnius-hospice-for-its.html"
-        }
-      ]
-    },
-    {
-      "cim": "Well, there is a dog in the Vatican, but …",
-      "lead": "No, “Max” is not Pope Leo XIV’s dog, the Holy See Press Office clarified when contacted by I.MEDIA on December 28, 2026. On Sunday, the Italian press had reported the presence of a white Chow Chow at the Vatican, alongside the nuns who attend to the Pope at the Apostolic Palace. The Vatican Governorate’s website…",
+      "cim": "How to help the Church in Cuba",
+      "lead": "Bishop Arturo González Amador of Santa Clara, president of Cuba’s bishops’ conference, calls the situation on the island “catastrophic”, and he says he cannot forget seeing a mother with a baby a few months old searching for food in the garbage. In their Christmas message, the Cuban bishops wrote that “Cuba is sick.”…",
       "forrasok": [
         {
           "nev": "Aleteia",
-          "cim": "Well, there is a dog in the Vatican, but …",
-          "url": "https://aleteia.org/2026/12/28/well-there-is-a-dog-in-the-vatican-but/"
+          "cim": "How to help the Church in Cuba",
+          "url": "https://aleteia.org/2026/12/29/how-to-help-the-church-in-cuba/"
         }
       ]
     },
     {
-      "cim": "Zimbabwe: Families in Binga reflect on how to deal with drugs and substance abuse among young people",
-      "lead": "As the Catholic Church celebrated the Feast of the Holy Family of Nazareth, married couples reflected on the thorny issue of drug and substance abuse in families, but especially among young people. This was the case in Binga, Hwange Diocese, Zimbabwe, when some families took time, after Holy Mass, to discuss and…",
-      "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "Zimbabwe: Families in Binga reflect on how to deal with drugs and substance abuse among young people",
-          "url": "https://www.vaticannews.va/en/africa/news/2026-12/zimbabwe-families-in-binga-reflect-on-how-to-deal-with-drugs-an.html"
-        }
-      ]
-    },
-    {
-      "cim": "The story of the Maltese pilgrimages to Lourdes",
-      "lead": "Since early years of Christianity, people have always sought the refuge and the intercession of Our Lady. The Maltese are well known for their deep Catholic faith and their centuries-old devotion to the Blessed Virgin. The whole nation is living evidence of the 2,000-year-old history of Christianity from its origins…",
+      "cim": "7 little-known Catholic traditions to try in 2027",
+      "lead": "New Year’s resolutions tend to follow a familiar pattern. We promise to exercise more, eat less chocolate, get organized and finally sort out that cupboard we’ve been avoiding since 2019. By February, the cupboard is still a disaster, and the chocolate has somehow found its way back into our lives. But what if we…",
       "forrasok": [
         {
           "nev": "Aleteia",
-          "cim": "The story of the Maltese pilgrimages to Lourdes",
-          "url": "https://aleteia.org/2026/12/28/the-story-of-the-maltese-pilgrimages-to-lourdes/"
+          "cim": "7 little-known Catholic traditions to try in 2027",
+          "url": "https://aleteia.org/2026/12/29/7-little-known-catholic-traditions-to-try-in-2027/"
         }
       ]
     },
     {
-      "cim": "Leo and China: What did 2026 show us about the Sino-Vatican relationship?",
-      "lead": "If anything, the pace of the Vatican’s rapprochement with Beijing has accelerated under Leo XIV’s reign",
-      "forrasok": [
-        {
-          "nev": "Catholic Herald",
-          "cim": "Leo and China: What did 2026 show us about the Sino-Vatican relationship?",
-          "url": "https://thecatholicherald.com/article/leo-and-china-what-did-2026-show-us-about-the-sino-vatican-relationship"
-        }
-      ]
-    },
-    {
-      "cim": "Lesotho: Sister turns beekeeping into source of hope, livelihood, care for creation",
-      "lead": "Through JMM Beekeeping, Sr. Julia ‘Masina Mafike, a member of the Handmaids of Christ the Priest (HCP), is empowering women and young people, creating livelihood opportunities and promoting environmental protection through beekeeping. What began as an initiative to support fellow sisters has grown into an enterprise…",
+      "cim": "Mozambique: More than 30 Christians killed in attack on Manlia community",
+      "lead": "Archbishop António Juliasse denounces the killing of 34 Christians in northern Mozambique, where communities have endured nine years of jihadist violence. Read all",
       "forrasok": [
         {
           "nev": "Vatican News",
-          "cim": "Lesotho: Sister turns beekeeping into source of hope, livelihood, care for creation",
-          "url": "https://www.vaticannews.va/en/church/news/2026-12/sisters-project-202-lesotho-beekeeping-hope-livelihoods.html"
+          "cim": "Mozambique: More than 30 Christians killed in attack on Manlia community",
+          "url": "https://www.vaticannews.va/en/church/news/2026-12/mozambique-more-than-30-christians-killed-in-attack-on-manlia.html"
+        }
+      ]
+    },
+    {
+      "cim": "Max, a puppy welcomed into the papal household",
+      "lead": "An anonymous gift intended for Pope Leo XIV, a six-month-old Chow Chow named Max has been entrusted to the care of the entire papal household. Vatican News clarifies the circumstances of his arrival and publishes authentic photographs of the puppy. Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Max, a puppy welcomed into the papal household",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/max-puppy-welcomed-into-the-papal-household.html"
+        }
+      ]
+    },
+    {
+      "cim": "The Christmas mystery of ongoing incarnation",
+      "lead": "The 12 days of Christmas \"can help us understand why body, time and place matter so deeply in our own experience, too,\" writes Yolanda Chavez.",
+      "forrasok": [
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "The Christmas mystery of ongoing incarnation",
+          "url": "https://www.ncronline.org/opinion/christmas-mystery-ongoing-incarnation"
         }
       ]
     }
