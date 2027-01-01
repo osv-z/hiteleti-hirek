@@ -1,53 +1,20 @@
 {
-  "datum": "2026-12-31",
-  "generalva": "2026-12-31T13:40+01:00",
+  "datum": "2027-01-01",
+  "generalva": "2027-01-01T14:08+01:00",
   "hazai": [
     {
-      "cim": "„Nem találunk szavakat” – Székely János gondolatai a zalaszentbalázsi gyilkosság kapcsán",
-      "lead": "„Végetlen fájdalom, fölháborodás, döbbenet…” – Székely János szombathelyi megyéspüspök, a Magyar Katolikus Püspöki Konferencia elnöke videóüzenetben mondta el gondolatait a zalaszentbalázsi tragédia kapcsán, kifejezve részvétét a Katolikus Egyház nevében a meggyilkolt kislány családja és a magyarországi roma közösség…",
+      "cim": "Leó pápa szilveszter este meglátogatta a Szent Péter téren felállított betlehemet",
+      "lead": "December 31-én, szilveszter este a vatikáni Szent Péter-bazilikában XIV. Leó vezette Szűz Mária, Isten anyja főünnepének első esti dicséretét, amelyet az év végi hálaadás hagyományos Te Deum himnuszának eléneklése követett. Majd miután a Madonna del Pilerio Mária-ikon előtt imádkozott és homíliát mondott a Szentatya…",
       "forrasok": [
         {
-          "nev": "777",
-          "cim": "„Nem találunk szavakat” – Székely János gondolatai a zalaszentbalázsi gyilkosság kapcsán",
-          "url": "https://777blog.hu/2026/12/31/nem-talalunk-szavakat-szekely-janos-gondolatai-a-zalaszentbalazsi-gyilkossag-kapcsan/"
+          "nev": "Magyar Kurír",
+          "cim": "Leó pápa szilveszter este meglátogatta a Szent Péter téren felállított betlehemet",
+          "url": "https://magyarkurir.hu/hirek/leo-papa-szilveszter-este-meglatogatta-szent-peter-teren-felallitott-betlehemet"
         },
         {
-          "nev": "Magyar Kurír",
-          "cim": "Nem találunk szavakat – Székely János, az MKPK elnöke a zalaszentbalázsi tragédiáról",
-          "url": "https://magyarkurir.hu/hirek/nem-talalunk-szavakat-szekely-janos-az-mkpk-elnoke-zalaszentbalazsi-tragediarol"
-        }
-      ]
-    },
-    {
-      "cim": "„Dani atya, majd viszem a kislányomat a templomba” – így emlékezik a zalaszentbalázsi plébános az elhunyt Barbarára",
-      "lead": "Megtörten és teljes döbbenettel nyilatkozott a 777-nek Roca Daniel Celestin atya, Zalaszentbalázs plébánosa azt követően, hogy kedden este egy 9 éves kislány életét oltotta ki a szomszédja. Daniel atya többször is találkozott a kislánnyal, akiről a ma esti szentmisében is megemlékeznek. Roca Daniel Celestin…",
-      "forrasok": [
-        {
-          "nev": "777",
-          "cim": "„Dani atya, majd viszem a kislányomat a templomba” – így emlékezik a zalaszentbalázsi plébános az elhunyt Barbarára",
-          "url": "https://777blog.hu/2026/12/31/dani-atya-majd-viszem-a-kislanyomat-a-templomba-igy-emlekezik-a-zalaszentbalazsi-plebanos-az-elhunyt-barbarara/"
-        }
-      ]
-    },
-    {
-      "cim": "Elhunyt Felipe Arizmendi Esquivel bíboros – Leó pápa: A bennszülöttek atyja volt",
-      "lead": "Egy héten belül a harmadik bíborost gyászolja az anyaszentegyház. Karácsony napján Justin Francis Rigali bíboros, nyugalmazott philadelphiai érsek, december 29-én kedden Julián Herranz Casado kuriális bíboros, majd ugyanaznap Felipe Arizmendi Esquivel mexikói bíboros hunyt el. Leó pápa gyásztáviratában „a…",
-      "forrasok": [
-        {
           "nev": "Vatican News (magyar)",
-          "cim": "Elhunyt Felipe Arizmendi Esquivel bíboros – Leó pápa: A bennszülöttek atyja volt",
-          "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-reszvettavirat-felipe-arizmendi-esquivel-biboros-mexiko-hit.html"
-        }
-      ]
-    },
-    {
-      "cim": "A szolidaritás a határokon is átível – A Kolping-szervezet karácsonykor is a rászorulók mellett áll",
-      "lead": "Karácsony közeledtével Románia több településén összefogtak a Romániai Kolping Szervezet tagjai és önkéntesei, hogy élelmiszert, tisztálkodási szereket és a gyermekeknek szánt édességeket tartalmazó csomagokat készítsenek és osszanak szét – derül ki a temesvári egyházmegye oldalán december 22-én közzétett…",
-      "forrasok": [
-        {
-          "nev": "Magyar Kurír",
-          "cim": "A szolidaritás a határokon is átível – A Kolping-szervezet karácsonykor is a rászorulók mellett áll",
-          "url": "https://magyarkurir.hu/hirek/a-szolidaritas-hatarokon-is-ativel-kolping-szervezet-karacsonykor-is-raszorulok-mellett-all"
+          "cim": "Leó pápa megtekintette a Szent Péter téren felállított betlehemi jászlat",
+          "url": "https://www.vaticannews.va/hu/papa/news/2027-01/papa-vesperas-jaszol-megtekintese-hivek-koszontese-szent-peter.html"
         }
       ]
     },
@@ -59,203 +26,221 @@
           "nev": "Vatican News (magyar)",
           "cim": "Leó pápa homíliája Herranz bíboros temetésén: alázattal és hűséggel szolgálta az Egyházat",
           "url": "https://www.vaticannews.va/hu/papa/news/2026-12/papa-herranz-biboros-temetes-szolgalat-alazat-huseg-egyhaz.html"
+        },
+        {
+          "nev": "Magyar Kurír",
+          "cim": "XIV. Leó pápa Julián Herranz Casado bíboros temetésén: Alázattal és hűséggel szolgálta az Egyházat",
+          "url": "https://magyarkurir.hu/hirek/xiv-leo-papa-julian-herranz-casado-biboros-temetesen-alazattal-es-huseggel-szolgalta-az-egyhazat"
         }
       ]
     },
     {
-      "cim": "Egy fiú, aki hazajár a templomba – Szládik Marcell élete a szentségek és a harangszó vonzásában",
-      "lead": "Életéről, megtéréséről, a templomok és a harangszók iránti szeretetéről mesélt nekünk a huszonnégy éves Szládik Marcell. Reformátusnak keresztelték, felnőttként tért meg, lektorként és sekrestyésként szolgál a monori plébánián.",
+      "cim": "Leó pápa az Istenanya vigília vesperásán: Mária szemével tekintsünk a világra!",
+      "lead": "Az év utolsó napján este öt órakor imádkozták a vatikáni Szent Péter bazilikában az újévi Istenanya ünnep vigíliájának vesperás imádságát, melyet Leó pápa vezetett. Az Egyházat Isten Igéje újra és újra arra hívja, hogy gondolkodásmódját és ítélkezését annak a logikája szerint alakítsa át, aki azért üresedett ki, hogy…",
+      "forrasok": [
+        {
+          "nev": "Vatican News (magyar)",
+          "cim": "Leó pápa az Istenanya vigília vesperásán: Mária szemével tekintsünk a világra!",
+          "url": "https://www.vaticannews.va/hu/papa/news/2027-01/papa-istenanya-unnep-vesperas-maria-szemevel-tekintsunk-vilagra.html"
+        },
+        {
+          "nev": "Magyar Kurír",
+          "cim": "Leó pápa üzenete a béke 60. világnapjára",
+          "url": "https://magyarkurir.hu/hirek/leo-papa-uzenete-beke-60-vilagnapjara"
+        }
+      ]
+    },
+    {
+      "cim": "Jézus a mélységekben közösséget vállal az emberrel – Püspöki szentmise a kaposvári börtönben",
+      "lead": "Ősszel és az adventi időszakban is folytatódott a missziós szolgálat a Somogy Megyei Büntetés-végrehajtási Intézetben. A keresztény közösségek és önkéntesek szolgálatukkal Isten szeretetének, irgalmának és az újrakezdés reményének örömhírét igyekeztek elvinni a fogvatartottakhoz. December 28-án Varga László kaposvári…",
       "forrasok": [
         {
           "nev": "Magyar Kurír",
-          "cim": "Egy fiú, aki hazajár a templomba – Szládik Marcell élete a szentségek és a harangszó vonzásában",
-          "url": "https://magyarkurir.hu/hirek/harangszo-szladik"
+          "cim": "Jézus a mélységekben közösséget vállal az emberrel – Püspöki szentmise a kaposvári börtönben",
+          "url": "https://magyarkurir.hu/hirek/jezus-melysegekben-kozosseget-vallal-az-emberrel-puspoki-szentmise-kaposvari-bortonben"
         }
       ]
     },
     {
-      "cim": "A sivatagi atyák mondásai – csendes bölcsesség, amely a ma emberéhez is szól",
-      "lead": "Egy olyan világban, ahol a zaj, a sebesség, a közösségi háló és a szüntelen bizonyítási kényszer uralkodik, kevés olyan mű annyira meghökkentő és egyúttal mélységesen aktuális, mint A sivatagi atyák mondásai. Ezek a főként a 4-5. században összegyűjtött és leírt szövegek rövid történeteket, tanácsokat, spirituális…",
-      "forrasok": [
-        {
-          "nev": "Zarándok.ma",
-          "cim": "A sivatagi atyák mondásai – csendes bölcsesség, amely a ma emberéhez is szól",
-          "url": "https://zarandok.ma/sivatagi-atyak-bolcsesseg-ma-emberehez-is-szol/"
-        }
-      ]
-    },
-    {
-      "cim": "Jezsuita lelkiség az erdélyi hétköznapokban",
-      "lead": "Erdélyben aktív a Szent Ignác-i lelkiségű laikus közösség, a Keresztény Élet Közössége (KÉK), amelynek tagjai abban segítik egymást, hogy az imádság és az istenkapcsolat ne különüljön el a hétköznapoktól. Rendszeresen alakulnak újabb csoportok, a közös táborokba pedig a családtagok is bekapcsolódnak.",
+      "cim": "Az élet igéje – 2027. január",
+      "lead": "Az egész világon milliók olvassák és igyekeznek tettekre váltani – Chiara Lubich, a Fokoláre Mozgalom alapítója kezdeményezése szerint – az adott hónapra kiválasztott bibliai mondatot és a hozzáfűzött magyarázatot, amely széles körben hatással van az egyének és a közösségek életére.",
       "forrasok": [
         {
           "nev": "Magyar Kurír",
-          "cim": "Jezsuita lelkiség az erdélyi hétköznapokban",
-          "url": "https://magyarkurir.hu/hirek/jezsuita-lelkiseg-az-erdelyi-hetkoznapokban"
+          "cim": "Az élet igéje – 2027. január",
+          "url": "https://magyarkurir.hu/hirek/az-elet-igeje-2026-december-20261222140546"
         }
       ]
     },
     {
-      "cim": "365. nap: A kezdet és a vég",
-      "lead": "Korszak: Az Egyház Ima Mennyei Atyánk, hála és köszönet neked mindenért Jézus nevében. Ámen. Az Atya, a Fiú és a Szentlélek nevében. Ámen. Elmélkedés Nos, megérkeztünk az út végéhez. Az utolsó közös olvasmányunkból az új ég és az új föld ígéretére szeretném ráirányítani a figyelmeteket. Mivel Isten mindent helyreállít…",
+      "cim": "Erdő Péter levelet írt, és a meggyilkolt kilencéves Barbaráért s családjáért imádkozott Esztergomban",
+      "lead": "December 31-én, az esztendő utolsó napján Erdő Péter bíboros, prímás volt az év végi hálaadó szentmise főcelebránsa az esztergomi Nagyboldogasszony- és Szent Adalbert-főszékesegyházban. A homíliát Török Csaba kanonok, a bazilika plébánosa mondta.",
       "forrasok": [
         {
-          "nev": "Zarándok.ma",
-          "cim": "365. nap: A kezdet és a vég",
-          "url": "https://zarandok.ma/365-nap-a-kezdet-es-a-veg/"
+          "nev": "Magyar Kurír",
+          "cim": "Erdő Péter levelet írt, és a meggyilkolt kilencéves Barbaráért s családjáért imádkozott Esztergomban",
+          "url": "https://magyarkurir.hu/hirek/erdo-peter-levelet-irt-es-meggyilkolt-kilenceves-barbaraert-es-csaladjaert-imadkozott-esztergomban"
         }
       ]
     },
     {
-      "cim": "Napi ráhangoló: Egyedül Krisztusban van megváltásunk",
-      "lead": "December 30. 1Jn 2,12-17; Lk 2,36-40 „Ő is odajött ugyanabban az órában, dicsérte az Urat, és beszélt róla mindazoknak, akik várták Izrael megváltását.” Simeon után Izrael másik igazáról, Anna prófétaasszonyról olvasunk a mai Evangéliumban. Két dolgot is magunkkal vihetünk ebből a jelenetből. Az első, hogy az Úrról…",
+      "cim": "Ki húzza meg a ravaszt? – XIV. Leó pápa a gépekre bízott háborúról és a politika felelősségéről a béke 60. világnapján",
+      "lead": "Egy algoritmus másodpercek alatt kijelöli a célpontot, de ki felel azért, ami ezután történik? XIV. Leó pápa újévi üzenetében a mesterséges intelligencia katonai alkalmazásának veszélyeire figyelmeztet: élet és halál kérdésében nem dönthet gép az ember helyett. A technológiát nem démonizálja, a fegyverkezési versenyt…",
       "forrasok": [
         {
           "nev": "Zarándok.ma",
-          "cim": "Napi ráhangoló: Egyedül Krisztusban van megváltásunk",
-          "url": "https://zarandok.ma/napi-rahangolo-egyedul-krisztusban-van-megvaltasunk/"
+          "cim": "Ki húzza meg a ravaszt? – XIV. Leó pápa a gépekre bízott háborúról és a politika felelősségéről a béke 60. világnapján",
+          "url": "https://zarandok.ma/ki-huzza-meg-a-ravaszt-xiv-leo-papa-a-gepekre-bizott-haborurol-es-a-politika-felelossegerol-a-beke-60-vilagnapjan/"
+        }
+      ]
+    },
+    {
+      "cim": "1. nap: Isten megismerése és szeretete",
+      "lead": "Isten hozott! Fábry Kornél atya vagyok. A Katekizmus egy év alatt podcastet hallgatod, ahol megismerjük Istennek a Szentírásban kinyilatkoztatott jóságos tervét, amit a katolikus hit szent hagyománya őriz és az Egyház ad tovább számunkra. A Katekizmus egy év alatt podcastet a Zarándok.ma készíti az Ascension-nel…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "1. nap: Isten megismerése és szeretete",
+          "url": "https://zarandok.ma/1-nap-isten-megismerese-es-szeretete/"
+        }
+      ]
+    },
+    {
+      "cim": "Napi ráhangoló: Legyünk áldássá az új esztendőben!",
+      "lead": "Január 1. – Szűz Mária, Isten Anyja Szám 6,22-27; Gal 4,4-7; Lk 2,16-21 „Hívják le Izrael fiaira a nevem, és én megáldom őket.” Amikor Isten felénk fordítja arcát, az elismerést jelent, a létezésben való megerősítést. Ez az elismerés nem elsősorban gyatra jótetteinknek szól, hanem nekünk magunknak: felbátorít, hogy ne…",
+      "forrasok": [
+        {
+          "nev": "Zarándok.ma",
+          "cim": "Napi ráhangoló: Legyünk áldássá az új esztendőben!",
+          "url": "https://zarandok.ma/napi-rahangolo-legyunk-aldassa-az-uj-esztendoben/"
+        }
+      ]
+    },
+    {
+      "cim": "10 újévi fogadalom szerzetesektől és apácáktól",
+      "lead": "Azok, akik Istennek szentelt életet élnek, másként közelítik meg az újévi fogadalmakat, mint gondolnánk. Sokat tanulhatunk tőlük a következetesség, céltudatosság, priorizálás és öngondoskodás területein is. Az újév mindig hoz magával egy kis izgalmat, azt a bizonyos „tiszta lap-érzést”, ami gyakran arra sarkall…",
+      "forrasok": [
+        {
+          "nev": "777",
+          "cim": "10 újévi fogadalom szerzetesektől és apácáktól",
+          "url": "https://777blog.hu/2026/12/31/10-ujevi-fogadalom-szerzetesektol-es-apacaktol/"
         }
       ]
     }
   ],
   "nemzetkozi": [
     {
-      "cim": "Pope urges US, Cuba to put Cuban people's well-being first following missile strike",
-      "lead": "Pope Leo XIV said he has been following the situation in Cuba with \"deep concern\" and urged the U.S. and Cuba to \"avert any initiative that could further worsen the difficult conditions of a people already severely tested by a profound economic crisis.\"",
-      "forrasok": [
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "Pope urges US, Cuba to put Cuban people's well-being first following missile strike",
-          "url": "https://www.ncronline.org/pope-urges-us-cuba-put-cuban-peoples-well-being-first-following-missile-strike"
-        },
-        {
-          "nev": "Vatican News",
-          "cim": "Pope Leo calls Cuba and US to dialogue for the good of the Cuban people",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeal-cuba-us-attack-peace-population-dialogue.html"
-        },
-        {
-          "nev": "Catholic Herald",
-          "cim": "Pope Leo appeals for dialogue between US and Cuba",
-          "url": "https://thecatholicherald.com/article/pope-leo-appeals-for-dialogue-between-us-and-cuba"
-        }
-      ]
-    },
-    {
-      "cim": "Max the Chow-Chow joins the papal household, Vatican says",
-      "lead": "Editor’s note: This article updates and corrects yesterday’s report on the Chow-Chow seen at the Vatican. The earlier piece placed the dog’s arrival after the papal trip to Peru and described him as entrusted to the nuns of the papal household. A fuller account has since been published by Vatican News, and it is…",
+      "cim": "Pope Leo’s 2026 in nine numbers",
+      "lead": "Many trips, speeches, and Masses, but no canonizations… On this December 31, 2026, I.MEDIA takes a look at the intense activity of Pope Leo XIV over the past 12 months — the first full calendar year of his pontificate — through the numbers. The number of speeches by Pope Leo XIV recorded by the Holy See in 2026. He…",
       "forrasok": [
         {
           "nev": "Aleteia",
-          "cim": "Max the Chow-Chow joins the papal household, Vatican says",
-          "url": "https://aleteia.org/2026/12/29/max-the-chow-chow-joins-the-papal-household-vatican-says/"
-        },
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "The ministry of Max, papal dog (or dog of the papal household)",
-          "url": "https://www.ncronline.org/opinion/guest-voices/ministry-max-papal-dog-or-dog-papal-household"
-        }
-      ]
-    },
-    {
-      "cim": "Pope remembers Cardinal Herranz as a humble and faithful servant of the Church",
-      "lead": "At the funeral Mass of Cardinal Julián Herranz Casado in St Peter’s Basilica, Pope Leo XIV pays tribute to the late Cardinal’s lifelong service to the Church, highlighting his humility, dedication and unwavering faith. The Cardinal died in Rome on 29 December at the age of 96. Read all",
-      "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "Pope remembers Cardinal Herranz as a humble and faithful servant of the Church",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-remembers-cardinal-herranz-as-a-humble-and-faithful-servant.html"
-        },
-        {
-          "nev": "National Catholic Reporter",
-          "cim": "Pope Leo begins to put his own imprint on the College of Cardinals",
-          "url": "https://www.ncronline.org/opinion/pope-leo-begins-put-his-own-imprint-college-cardinals"
-        }
-      ]
-    },
-    {
-      "cim": "Leo XIV urges Washington and Havana to resume dialogue",
-      "lead": "The welfare of the Cuban people “must be at the center of every consideration and must guide every decision,” Pope Leo XIV insisted as he took the floor again, in Italian, at the end of the general audience on December 30, 2026, in the Vatican’s Paul VI Hall. With relations between Cuba and the United States…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "Leo XIV urges Washington and Havana to resume dialogue",
-          "url": "https://aleteia.org/2026/12/30/leo-xiv-urges-washington-and-havana-to-resume-dialogue/"
-        },
-        {
-          "nev": "Catholic Herald",
-          "cim": "Cuban bishops call for peace and dialogue after US airstrike on Havana",
-          "url": "https://thecatholicherald.com/article/cuban-bishops-call-for-peace-and-dialogue-after-us-airstrike-on-havana"
-        }
-      ]
-    },
-    {
-      "cim": "Pope Leo summarizes Vatican II teaching on priesthood",
-      "lead": "Pope Leo continued his general audience series on Vatican II this December 30. Today’s reflection focused on the decree about the ministry and life of priests. The Holy Father noted how the decree “expresses the awareness that the priestly ministry is confronted with ‘pastoral and human circumstances which very often…",
-      "forrasok": [
-        {
-          "nev": "Aleteia",
-          "cim": "Pope Leo summarizes Vatican II teaching on priesthood",
-          "url": "https://aleteia.org/2026/12/30/pope-leo-summarizes-vatican-ii-teaching-on-priesthood/"
+          "cim": "Pope Leo’s 2026 in nine numbers",
+          "url": "https://aleteia.org/2026/12/31/pope-leos-2026-in-nine-numbers/"
         },
         {
           "nev": "Vatican News",
-          "cim": "Pope at Audience: Priests must approach contemporary world with wisdom",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-general-audience-priests-ministry-mission-vatican-ii.html"
+          "cim": "Pope Leo XIV’s 2026: A voice for peace and unity in a wounded world",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-2026-year-in-review-unity-peace.html"
         }
       ]
     },
     {
-      "cim": "The path of dialogue, despite everything",
-      "lead": "Our Editorial Director takes a look back at the year drawing to a close through the words of Pope Leo XIV. Read all",
-      "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "The path of dialogue, despite everything",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/editorial-tornielli-pope-leo-xiv-year-2026.html"
-        }
-      ]
-    },
-    {
-      "cim": "Mozambique: Church comes to aid of 1,800 people fleeing violence in Nipepe",
-      "lead": "As around 1,800 people flee armed attacks in northern Mozambique’s Niassa Province, the Archbishop of Nampula, Inácio Saúre, mobilises the archdiocesan Caritas to assist displaced families seeking refuge in the neighbouring province. Read all",
-      "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "Mozambique: Church comes to aid of 1,800 people fleeing violence in Nipepe",
-          "url": "https://www.vaticannews.va/en/church/news/2026-12/mozambique-church-comes-to-aid-of-1-800-people-fleeing-violence.html"
-        }
-      ]
-    },
-    {
-      "cim": "Haiti marks holidays amid humanitarian crisis and gang violence",
-      "lead": "As Haiti continues to grapple with widespread violence and a prolonged humanitarian crisis, Annalisa Costanzo, AVSI’s Country Representative in Haiti, reflects on the challenges facing displaced families and the solidarity shown by local communities during the Christmas season. Read all",
-      "forrasok": [
-        {
-          "nev": "Vatican News",
-          "cim": "Haiti marks holidays amid humanitarian crisis and gang violence",
-          "url": "https://www.vaticannews.va/en/world/news/2026-12/haiti-marks-christmas-amid-humanitarian-crisis-gang-violence.html"
-        }
-      ]
-    },
-    {
-      "cim": "What the Parable of the Talents teaches us about AI regulation",
-      "lead": "The growing political appetite for AI regulation risks protecting established technology companies at the expense of competition, innovation and individual liberty",
+      "cim": "Why Catholics celebrate Mary, Mother of God on New Year's Day",
+      "lead": "Why does the Church celebrate Mary on January 1, and what does her title as Mother of God actually mean?",
       "forrasok": [
         {
           "nev": "Catholic Herald",
-          "cim": "What the Parable of the Talents teaches us about AI regulation",
-          "url": "https://thecatholicherald.com/article/what-the-parable-of-the-talents-teaches-us-about-ai-regulation"
+          "cim": "Why Catholics celebrate Mary, Mother of God on New Year's Day",
+          "url": "https://thecatholicherald.com/article/why-catholics-celebrate-mary-mother-of-god-on-new-year-s-day"
         }
       ]
     },
     {
-      "cim": "Dreading the New Year? Say this prayer at midnight",
-      "lead": "As December draws to a close, there’s an enormous amount of pressure to feel excited about the year ahead. Everywhere we look, people are making plans, setting goals, and announcing that this will be their best year yet. But what if you’re not particularly looking forward to it? Perhaps the past year has left you…",
+      "cim": "All things are held in his care — every story, every name",
+      "lead": "Here is the full translation of Pope Leo’s reflections from before and after the midday Angelus of this January 1, 2027. ~ Dear brothers and sisters, good morning and happy New Year! Today, the first day of January, on the Solemnity of Mary, Mother of God, the liturgy recalls the ancient priestly blessing that…",
       "forrasok": [
         {
           "nev": "Aleteia",
-          "cim": "Dreading the New Year? Say this prayer at midnight",
-          "url": "https://aleteia.org/2026/12/31/dreading-the-new-year-say-this-prayer-at-midnight/"
+          "cim": "All things are held in his care — every story, every name",
+          "url": "https://aleteia.org/2027/01/01/all-things-are-held-in-his-care-every-story-every-name/"
+        }
+      ]
+    },
+    {
+      "cim": "“Welcome, brothers and sisters, to the year of the Lord’s favor”",
+      "lead": "The Holy Father, Pope Leo XVI, celebrated Mass in St. Peter’s Basilica on the morning of January 1, 2027, the Solemnity of Mary, Mother of God. Here is a full translation of his homily. A photo gallery is at the end. ~ Dear brothers and sisters, On this first day of the new year, the liturgy brings the Octave of…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "“Welcome, brothers and sisters, to the year of the Lord’s favor”",
+          "url": "https://aleteia.org/2027/01/01/welcome-brothers-and-sisters-to-the-year-of-the-lords-favor/"
+        }
+      ]
+    },
+    {
+      "cim": "53 dialogue processes seek to restore peace around the world",
+      "lead": "A research centre in Catalonia, Spain, studies the causes of armed conflicts that shake communities in so many countries, with the aim of strengthening efforts not only to bring hostilities to an end but also to prevent renewed fighting or new outbreaks of violence. Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "53 dialogue processes seek to restore peace around the world",
+          "url": "https://www.vaticannews.va/en/world/news/2027-01/53-dialogue-processes-seek-to-restore-peace-around-world.html"
+        }
+      ]
+    },
+    {
+      "cim": "60th World Day of Peace: Full text of Leo’s 2027 message",
+      "lead": "Here is the full text of the Message of Pope Leo XIV for the 60th World Day of Peace, January 1, 2027. ~ “Disarming Technology, Serving Peace: Politics as Preventive Responsibility” At the dawn of a New Year, I wish to extend my heartfelt good wishes to all people, families and nations, as well as to Heads of State…",
+      "forrasok": [
+        {
+          "nev": "Aleteia",
+          "cim": "60th World Day of Peace: Full text of Leo’s 2027 message",
+          "url": "https://aleteia.org/2027/01/01/60th-world-day-of-peace-full-text-of-leos-2027-message/"
+        }
+      ]
+    },
+    {
+      "cim": "Pope appeals for safeguarding of Christian communities in northern Mozambique",
+      "lead": "Following the Angelus prayer on New Year’s Day, Pope Leo XIV expresses his sorrow over recent attacks against Christian communities in northern Mozambique and appeals to authorities to protect the right to life and religious freedom. Meanwhile, the country’s bishops call for an immediate end to the violence. Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Pope appeals for safeguarding of Christian communities in northern Mozambique",
+          "url": "https://www.vaticannews.va/en/pope/news/2027-01/pope-appeals-for-protection-of-christian-communities-mozambique.html"
+        }
+      ]
+    },
+    {
+      "cim": "Pope at Angelus: With Mary, let us say ‘yes’ to God’s gift of peace",
+      "lead": "On the Solemnity of Mary, Mother of God, and the 60th World Day of Peace, Pope Leo XIV recalls that peace is already God’s gift to humanity and invites the faithful to bear witness in their everyday lives to the new story that began with Christ. Read all",
+      "forrasok": [
+        {
+          "nev": "Vatican News",
+          "cim": "Pope at Angelus: With Mary, let us say ‘yes’ to God’s gift of peace",
+          "url": "https://www.vaticannews.va/en/pope/news/2027-01/pope-at-angelus-with-mary-let-us-say-yes-to-god-s-gift.html"
+        }
+      ]
+    },
+    {
+      "cim": "How do we find peace when so many are suffering?",
+      "lead": "For the World Day of Peace, Pope Leo asks us \"to tend to peace the way we would a fire on a cold night — patiently and with whatever dry wood we can find, even while the wind howls outside,\" writes NCR's Scott Warden.",
+      "forrasok": [
+        {
+          "nev": "National Catholic Reporter",
+          "cim": "How do we find peace when so many are suffering?",
+          "url": "https://www.ncronline.org/opinion/ncr-voices/how-do-we-find-peace-when-so-many-are-suffering"
+        }
+      ]
+    },
+    {
+      "cim": "Fewer than half of Church of England’s national staff disclose Christian faith",
+      "lead": "Figures presented to the Church of England’s General Synod show that 48 per cent of staff employed by its National Church Institutions disclosed that they were Christian, while 4 per cent were ordained clergy",
+      "forrasok": [
+        {
+          "nev": "Catholic Herald",
+          "cim": "Fewer than half of Church of England’s national staff disclose Christian faith",
+          "url": "https://thecatholicherald.com/article/fewer-than-half-of-church-of-england-s-national-staff-disclose-christian-faith"
         }
       ]
     }
